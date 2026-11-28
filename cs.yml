@@ -83,7 +83,6 @@ app:
       loadingFailed: "Stahování se nezdařilo, zkontrolujte prosím své připojení k internetu"
       loadingFailedTitle: "Načítání se nezdařilo"
       loadingFailedSubtitle: "Zkontrolujte prosím své připojení k internetu a zkuste to znovu"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Zkuste to znovu"
       updating: "Aktualizuji..."
       installing: "Instaluji..."
@@ -196,9 +195,11 @@ app:
           contentInvalid: ~
     notRated: ~
     loggingEnabledInAdvancedTab: ~
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -250,6 +251,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -284,6 +292,16 @@ app:
       yamlParseError: ~
       yamlInvalidKey: ~
       yamlTypeMismatch: ~
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: ~
       unsavedChangesMessage: ~
       unsavedChangesLeave: ~

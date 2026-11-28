@@ -83,7 +83,6 @@ app:
       loadingFailed: "불러오는 데 실패했습니다, 인터넷 연결을 확인해주세요"
       loadingFailedTitle: "불러오기 실패"
       loadingFailedSubtitle: "인터넷 연결을 확인하고 다시 시도해주세요"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "다시 시도"
       updating: "업데이트 중..."
       installing: "설치 중..."
@@ -190,9 +189,11 @@ app:
           contentInvalid: ~
     notRated: "이 모드는 아직 평점이 없습니다"
     loggingEnabledInAdvancedTab: "이 모드의 [고급] 탭에서 디버그 로깅이 활성화됨"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -244,6 +245,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -278,6 +286,16 @@ app:
       yamlParseError: "YAML 구문분석 오류: {{error}}"
       yamlInvalidKey: "YAML의 올바르지 않은 키: '{{key}}'(은)는 잘못된 키입니다"
       yamlTypeMismatch: "'{{key}}'의 유형이 일치하지 않음: {{expected}}(이)가 와야 하는데 {{actual}}이(가) 있습니다"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "저장하지 않은 설정"
       unsavedChangesMessage: "저장하지 않은 변경 내용이 있습니다. 변경 내용을 버리시겠어요?"
       unsavedChangesLeave: "변경 내용 버리기"

@@ -83,7 +83,6 @@ app:
       loadingFailed: "লোড করা ব্যর্থ হয়েছে, অনুগ্রহ করে আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন"
       loadingFailedTitle: "লোড করা ব্যর্থ হয়েছে"
       loadingFailedSubtitle: "অনুগ্রহ করে ইন্টারনেট সংযোগ পরীক্ষা করে পুনরায় চেষ্টা করুন"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "পুনরায় চেষ্টা করুন"
       updating: "আপডেট হচ্ছে..."
       installing: "ইনস্টল হচ্ছে..."
@@ -192,9 +191,11 @@ app:
           contentInvalid: ~
     notRated: "এই মডটিতে এখনো রেটিং দেওয়া হয়নি"
     loggingEnabledInAdvancedTab: "মডের অ্যাডভান্সড ট্যাবে ডিবাগ লগিং চালু করা রয়েছে"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -246,6 +247,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -280,6 +288,16 @@ app:
       yamlParseError: "YAML পার্স ত্রুটি: {{error}}"
       yamlInvalidKey: "YAML-এ অকার্যকর কি (Key): '{{key}}' একটি বৈধ সেটিংস নয়"
       yamlTypeMismatch: "'{{key}}'-এর জন্য টাইপ মেলেনি: প্রত্যাশিত {{expected}}, কিন্তু পাওয়া গেছে {{actual}}"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "অসংরক্ষিত সেটিংস"
       unsavedChangesMessage: "আপনার কিছু সেটিংস পরিবর্তন সেভ করা হয়নি। আপনি কি নিশ্চিত যে এগুলো বাতিল করতে চান?"
       unsavedChangesLeave: "পরিবর্তন বাতিল করুন"

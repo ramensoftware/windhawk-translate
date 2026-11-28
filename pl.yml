@@ -83,7 +83,6 @@ app:
       loadingFailed: "Ładowanie zakończyło się niepowodzeniem, sprawdź swoje połączenie internetowe"
       loadingFailedTitle: "Ładowanie zakończyło się niepowodzeniem"
       loadingFailedSubtitle: "Sprawdź swoje połączenie internetowe i spróbuj ponownie"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Spróbuj ponownie"
       updating: "Aktualizowanie..."
       installing: "Instalowanie..."
@@ -196,9 +195,11 @@ app:
           contentInvalid: ~
     notRated: "Ten mod nie został jeszcze oceniony"
     loggingEnabledInAdvancedTab: "Logi debugowania są włączone w karcie Zaawansowane moda"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -250,6 +251,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -284,6 +292,16 @@ app:
       yamlParseError: "Błąd parsowania YAML: {{error}}"
       yamlInvalidKey: "Nieprawidłowy klucz w YAML: '{{key}}' nie jest poprawnym ustawieniem"
       yamlTypeMismatch: "Niezgodność typu dla '{{key}}': oczekiwano {{expected}}, a otrzymano {{actual}}"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "Niezapisane ustawienia"
       unsavedChangesMessage: "Masz niezapisane zmiany ustawień. Czy na pewno chcesz je porzucić?"
       unsavedChangesLeave: "Porzuć zmiany"

@@ -83,7 +83,6 @@ app:
       loadingFailed: "ไม่สามารถโหลดได้ โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณ"
       loadingFailedTitle: "ไม่สามารถโหลดได้"
       loadingFailedSubtitle: "โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณและลองอีกครั้ง"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "ลองอีกครั้ง"
       updating: "กำลังอัปเดต..."
       installing: "กำลังติดตั้ง..."
@@ -190,9 +189,11 @@ app:
           contentInvalid: ~
     notRated: ~
     loggingEnabledInAdvancedTab: ~
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -244,6 +245,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -278,6 +286,16 @@ app:
       yamlParseError: ~
       yamlInvalidKey: ~
       yamlTypeMismatch: ~
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: ~
       unsavedChangesMessage: ~
       unsavedChangesLeave: ~

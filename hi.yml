@@ -83,7 +83,6 @@ app:
       loadingFailed: "लोडिंग विफल, कृपया अपना इंटरनेट कनेक्शन जांचें"
       loadingFailedTitle: "लोडिंग विफल"
       loadingFailedSubtitle: "कृपया अपना इंटरनेट कनेक्शन जांचें और फिर से प्रयास करें"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "फिर से प्रयास करें"
       updating: "अपडेट हो रहा है..."
       installing: "स्थापित हो रहा है..."
@@ -192,9 +191,11 @@ app:
           contentInvalid: ~
     notRated: ~
     loggingEnabledInAdvancedTab: ~
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -246,6 +247,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -280,6 +288,16 @@ app:
       yamlParseError: ~
       yamlInvalidKey: ~
       yamlTypeMismatch: ~
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: ~
       unsavedChangesMessage: ~
       unsavedChangesLeave: ~

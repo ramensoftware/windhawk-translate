@@ -83,7 +83,6 @@ app:
       loadingFailed: "Gagal dimuat, silahkan periksa koneksi internet anda"
       loadingFailedTitle: "Gagal dimuat"
       loadingFailedSubtitle: "Silahkan periksa koneksi internet anda dan coba lagi"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Coba lagi"
       updating: "Memperbarui..."
       installing: "Memasang..."
@@ -190,9 +189,11 @@ app:
           contentInvalid: ~
     notRated: ~
     loggingEnabledInAdvancedTab: ~
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -244,6 +245,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -278,6 +286,16 @@ app:
       yamlParseError: ~
       yamlInvalidKey: ~
       yamlTypeMismatch: ~
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: ~
       unsavedChangesMessage: ~
       unsavedChangesLeave: ~

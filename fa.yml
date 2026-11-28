@@ -83,7 +83,6 @@ app:
       loadingFailed: "بارگذاری ناموفق بود، لطفاً اتصال اینترنت خود را بررسی کنید"
       loadingFailedTitle: "بارگذاری ناموفق"
       loadingFailedSubtitle: "لطفاً اتصال اینترنت خود را بررسی کرده و دوباره تلاش کنید"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "تلاش مجدد"
       updating: "در حال بروزرسانی..."
       installing: "در حال نصب..."
@@ -192,9 +191,11 @@ app:
           contentInvalid: ~
     notRated: "به این ماد هنوز امتیازی داده نشده است"
     loggingEnabledInAdvancedTab: "ثبت وقایع دیباگ در زبانه پیشرفته ماد فعال است"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -246,6 +247,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -280,6 +288,16 @@ app:
       yamlParseError: "خطای پردازش YAML: {{error}}"
       yamlInvalidKey: "کلید نامعتبر در YAML: '{{key}}' یک تنظیم معتبر نیست"
       yamlTypeMismatch: "عدم تطابق نوع برای '{{key}}': انتظار می‌رفت {{expected}} باشد، اما {{actual}} دریافت شد"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "تنظیمات ذخیره نشده"
       unsavedChangesMessage: "شما تغییرات ذخیره نشده‌ای در تنظیمات دارید. آیا مطمئن هستید که می‌خواهید آن‌ها را نادیده بگیرید؟"
       unsavedChangesLeave: "نادیده گرفتن تغییرات"

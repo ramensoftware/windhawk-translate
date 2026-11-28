@@ -83,7 +83,6 @@ app:
       loadingFailed: "Yuklash muvaffaqiyatsiz tugadi, internet ulanishini tekshiring"
       loadingFailedTitle: "Yuklash muvaffaqiyatsiz tugadi"
       loadingFailedSubtitle: "Iltimos, internet ulanishingizni tekshiring va qaytadan urinib ko‘ring"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Qaytadan urinish"
       updating: "Yangilanmoqda..."
       installing: "O‘rnatilmoqda..."
@@ -192,9 +191,11 @@ app:
           contentInvalid: ~
     notRated: "Ushbu mod hali baholanmagan"
     loggingEnabledInAdvancedTab: "Nosozliklarni tuzatish jurnali modning kengaytirilgan sozlamalarida yoqilgan"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -246,6 +247,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -280,6 +288,16 @@ app:
       yamlParseError: "YAML tahlil xatosi: {{error}}"
       yamlInvalidKey: "YAML'da noto‘g‘ri kalit: '{{key}}' haqiqiy sozlama emas"
       yamlTypeMismatch: "'{{key}}' uchun tur mos kelmadi: {{expected}} kutilgan edi, lekin {{actual}} olindi"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "Saqlanmagan sozlamalar"
       unsavedChangesMessage: "Sizda saqlanmagan sozlamalar bor. Ularni bekor qilishga ishonchingiz komilmi?"
       unsavedChangesLeave: "O‘zgarishlarni bekor qilish"

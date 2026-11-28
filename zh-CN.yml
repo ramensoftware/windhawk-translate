@@ -83,7 +83,6 @@ app:
       loadingFailed: "加载失败，请检查您的网络连接"
       loadingFailedTitle: "加载失败"
       loadingFailedSubtitle: "请检查您的网络连接并重试"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "请重试"
       updating: "更新中..."
       installing: "安装中..."
@@ -190,9 +189,11 @@ app:
           contentInvalid: "回复包含无法发布的字符"
     notRated: "此模组暂无评分"
     loggingEnabledInAdvancedTab: "已在模组的高级选项卡中启用调试日志"
+    sourceHashMismatch: ~
     nuked:
       badge: "已被模组目录禁用"
       title: "已被 Windhawk 模组目录禁用"
+      versionUnavailable: ~
       restoredByUpdate: "更新至最新版本即可恢复模组。"
       staysDisabled: "问题解决后才能启用此模组。"
   modDetails:
@@ -244,6 +245,13 @@ app:
       pickColor: "选择颜色"
       browseFile: "浏览文件"
       browseFolder: "浏览文件夹"
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: "点击设置快捷键"
       hotkeyNotSet: "未设置"
       hotkeyPressKey: "请按下快捷键…"
@@ -278,6 +286,16 @@ app:
       yamlParseError: "YAML 解析错误：{{error}}"
       yamlInvalidKey: "YAML 中的键无效：'{{key}}' 不是有效的设置项"
       yamlTypeMismatch: "'{{key}}' 类型不匹配：预期 {{expected}}，但得到 {{actual}}"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "未保存的设置"
       unsavedChangesMessage: "您有未保存的设置更改。确定要放弃它们吗？"
       unsavedChangesLeave: "放弃更改"

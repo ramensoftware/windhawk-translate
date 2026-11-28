@@ -83,7 +83,6 @@ app:
       loadingFailed: "載入失敗，請檢查您的網路連線"
       loadingFailedTitle: "載入失敗"
       loadingFailedSubtitle: "請檢查您的網路連線後再試一次"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "重試"
       updating: "正在更新..."
       installing: "正在安裝..."
@@ -190,9 +189,11 @@ app:
           contentInvalid: ~
     notRated: "此 Mod 暫無評分"
     loggingEnabledInAdvancedTab: "已在 Mod 的進階分頁中啟用偵錯記錄"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -244,6 +245,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -278,6 +286,16 @@ app:
       yamlParseError: "YAML 解析錯誤：{{error}}"
       yamlInvalidKey: "YAML 中的鍵無效：'{{key}}' 不是有效的設定項"
       yamlTypeMismatch: "'{{key}}' 類型不符：預期 {{expected}}，但得到 {{actual}}"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "未儲存的設定"
       unsavedChangesMessage: "您有未儲存的設定變更。確定要放棄它們嗎？"
       unsavedChangesLeave: "放棄變更"

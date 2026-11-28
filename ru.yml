@@ -83,7 +83,6 @@ app:
       loadingFailed: "Загрузка не удалась, пожалуйста, проверьте ваше соединение с интернетом"
       loadingFailedTitle: "Загрузка не удалась"
       loadingFailedSubtitle: "Пожалуйста, проверьте ваше соединение с интернетом и попытайтесь снова"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Попробовать ещё раз"
       updating: "Обновление..."
       installing: "Установка..."
@@ -196,9 +195,11 @@ app:
           contentInvalid: ~
     notRated: "Эта модификация ещё не была оценена"
     loggingEnabledInAdvancedTab: "Логирование включено на вкладке модификации «Дополнительно»"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -250,6 +251,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -284,6 +292,16 @@ app:
       yamlParseError: "Ошибка разбора YAML: {{error}}"
       yamlInvalidKey: "Неправильный ключ в YAML: '{{key}}' не является корректной настройкой"
       yamlTypeMismatch: "Несоответствие типов для '{{key}}': ожидалось {{expected}}, но получено {{actual}}"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "Несохранённые настройки"
       unsavedChangesMessage: "У вас имеются несохранённые изменения настроек. Вы уверены, что хотите отменить их?"
       unsavedChangesLeave: "Отменить изменения"

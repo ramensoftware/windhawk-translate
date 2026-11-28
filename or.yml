@@ -83,7 +83,6 @@ app:
       loadingFailed: "ଲୋଡ୍ ହେବାରେ ବିଫଳ ହେଲା, ଦୟାକରି ଆପଣଙ୍କର ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ"
       loadingFailedTitle: "ଲୋଡ୍ ହେବାରେ ବିଫଳ"
       loadingFailedSubtitle: "ଦୟାକରି ଆପଣଙ୍କର ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ"
       updating: "ଅପଡେଟ୍ ହେଉଛି..."
       installing: "ଇନଷ୍ଟଲ୍ ହେଉଛି..."
@@ -192,9 +191,11 @@ app:
           contentInvalid: ~
     notRated: "ଏହି ମଡ୍‌କୁ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ରେଟିଂ ମିଳିନାହିଁ"
     loggingEnabledInAdvancedTab: "ମଡ୍‌ର ଆଡଭାନ୍ସଡ୍ ଟ୍ୟାବ୍‌ରେ ଡିବଗ୍ ଲଗିଂ ସକ୍ରିୟ ଅଛି"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -246,6 +247,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -280,6 +288,16 @@ app:
       yamlParseError: "YAML ପାର୍ସ ତ୍ରୁଟି: {{error}}"
       yamlInvalidKey: "YAML ରେ ଅବୈଧ କି (Key): '{{key}}' ଏକ ବୈଧ ସେଟିଂ ନୁହେଁ"
       yamlTypeMismatch: "'{{key}}' ପାଇଁ ଟାଇପ୍ ମେଳ ଖାଉ ନାହିଁ: {{expected}} ଆଶା କରାଯାଉଥିଲା, କିନ୍ତୁ {{actual}} ମିଳିଲା"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "ସେଭ୍ ହୋଇନଥିବା ସେଟିଙ୍ଗସ"
       unsavedChangesMessage: "ଆପଣଙ୍କର କିଛି ସେଟିଙ୍ଗସ ସେଭ୍ ହୋଇନାହିଁ। ଆପଣ ନିଶ୍ଚିତ କି ଏହାକୁ ଛାଡିବାକୁ ଚାହାଁନ୍ତି?"
       unsavedChangesLeave: "ପରିବର୍ତ୍ତନଗୁଡ଼ିକୁ ହଟାନ୍ତୁ"

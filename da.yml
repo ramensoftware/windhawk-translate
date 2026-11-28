@@ -83,7 +83,6 @@ app:
       loadingFailed: "Indlæsning fejlede, tjek din internetforbindelse"
       loadingFailedTitle: "Indlæsning fejlede"
       loadingFailedSubtitle: "Tjek venligst din internetforbindelse og prøv igen"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Prøv igen"
       updating: "Opdaterer..."
       installing: "Installerer..."
@@ -192,9 +191,11 @@ app:
           contentInvalid: ~
     notRated: ~
     loggingEnabledInAdvancedTab: ~
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -246,6 +247,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -280,6 +288,16 @@ app:
       yamlParseError: ~
       yamlInvalidKey: ~
       yamlTypeMismatch: ~
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: ~
       unsavedChangesMessage: ~
       unsavedChangesLeave: ~

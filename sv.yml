@@ -83,7 +83,6 @@ app:
       loadingFailed: "Det gick inte att ladda, kontrollera din internetanslutning"
       loadingFailedTitle: "Det gick inte att ladda"
       loadingFailedSubtitle: "Kontrollera din internetanslutning och försök igen"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Försök igen"
       updating: "Uppdaterar..."
       installing: "Installerar..."
@@ -192,9 +191,11 @@ app:
           contentInvalid: ~
     notRated: "Den här modden har inte betygsatts ännu"
     loggingEnabledInAdvancedTab: "Felsökningsloggning är aktiverad i fliken Avancerat"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -246,6 +247,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -280,6 +288,16 @@ app:
       yamlParseError: "YAML-tolkningsfel: {{error}}"
       yamlInvalidKey: "Ogiltig nyckel i YAML: '{{key}}' är inte en giltig inställning"
       yamlTypeMismatch: "Typmatchningsfel för '{{key}}': förväntade {{expected}}, men fick {{actual}}"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "Osparade inställningar"
       unsavedChangesMessage: "Du har osparade inställningsändringar. Är du säker på att du vill ignorera dem?"
       unsavedChangesLeave: "Ignorera ändringar"

@@ -83,7 +83,6 @@ app:
       loadingFailed: "Помилка завантаження, будь ласка, перевірте своє інтернет-з'єднання"
       loadingFailedTitle: "Не вдалося завантажити"
       loadingFailedSubtitle: "Будь ласка, перевірте своє інтернет-з'єднання та спробуйте ще раз"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Спробуйте ще раз"
       updating: "Оновлення..."
       installing: "Встановлення..."
@@ -196,9 +195,11 @@ app:
           contentInvalid: ~
     notRated: "Цей мод ще не отримав оцінку"
     loggingEnabledInAdvancedTab: "Журнал налагодження увімкнено в вкладці Додаткові налаштування мода"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -250,6 +251,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -284,6 +292,16 @@ app:
       yamlParseError: "Помилка розбору YAML: {{error}}"
       yamlInvalidKey: "Недійсний ключ у YAML: '{{key}}' не є коректним налаштуванням"
       yamlTypeMismatch: "Невідповідність типів для “{{key}}”: очікувалося {{expected}}, а отримано {{actual}}"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "Незбережені налаштування"
       unsavedChangesMessage: "У вас є незбережені зміни налаштувань. Ви впевнені, що хочете їх скасувати?"
       unsavedChangesLeave: "Скасувати зміни"

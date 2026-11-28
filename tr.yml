@@ -83,7 +83,6 @@ app:
       loadingFailed: "Yükleme başarısız, lütfen internet bağlantınızı kontrol edin"
       loadingFailedTitle: "Yükleme başarısız"
       loadingFailedSubtitle: "Lütfen internet bağlantınızı kontrol edin ve tekrar deneyin"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Tekrar dene"
       updating: "Güncelleniyor..."
       installing: "Yükleniyor..."
@@ -192,9 +191,11 @@ app:
           contentInvalid: ~
     notRated: "Henüz değerlendirilmemiş"
     loggingEnabledInAdvancedTab: "Hata ayıklama günlüğü modun gelişmiş sekmesinde etkin"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -246,6 +247,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -280,6 +288,16 @@ app:
       yamlParseError: "YAML Ayrıştırma Hatası: {{error}}"
       yamlInvalidKey: "YAML içinde geçersiz anahtar: '{{key}}' geçerli bir ayar değil"
       yamlTypeMismatch: "'{{key}}' için tür uyuşmazlığı: {{expected}} bekleniyordu, ancak {{actual}} alındı"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "Kaydedilmemiş Değişiklikler"
       unsavedChangesMessage: "Kaydedilmemiş değişiklikler var. Ayrılmak istiyor musunuz?"
       unsavedChangesLeave: "Ayrıl"

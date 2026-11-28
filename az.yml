@@ -83,7 +83,6 @@ app:
       loadingFailed: "Yükləmə uğursuz oldu, lütfən internet bağlantınızı yoxlayın"
       loadingFailedTitle: "Yükləmə uğursuz oldu"
       loadingFailedSubtitle: "Lütfən internet bağlantınızı yoxlayın və yenidən cəhd edin"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Yenidən cəhd et"
       updating: "Yenilənir..."
       installing: "Quraşdırılır..."
@@ -192,9 +191,11 @@ app:
           contentInvalid: ~
     notRated: "Hələ qiymətləndirilməyib"
     loggingEnabledInAdvancedTab: "Sazlama jurnalı modun genişləndirilmiş bölməsində aktivdir"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -246,6 +247,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -280,6 +288,16 @@ app:
       yamlParseError: "YAML ayrışdırma xətası: {{error}}"
       yamlInvalidKey: "YAML içində yanlış açar: '{{key}}' etibarlı parametr deyil"
       yamlTypeMismatch: "'{{key}}' üçün növ uyğunsuzluğu: {{expected}} gözlənilirdi, lakin {{actual}} alındı"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "Saxlanılmamış dəyişikliklər"
       unsavedChangesMessage: "Saxlanılmamış dəyişikliklər var. Çıxmaq istəyirsiniz?"
       unsavedChangesLeave: "Çıx"

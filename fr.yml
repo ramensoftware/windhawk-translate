@@ -83,7 +83,6 @@ app:
       loadingFailed: "Échec du chargement. Vérifiez votre connexion Internet"
       loadingFailedTitle: "Échec du chargement"
       loadingFailedSubtitle: "Vérifiez votre connexion Internet et réessayez"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Réessayer"
       updating: "Mise à jour…"
       installing: "Installation…"
@@ -194,9 +193,11 @@ app:
           contentInvalid: ~
     notRated: "Ce mod n’a pas encore été évalué"
     loggingEnabledInAdvancedTab: "Le journal de débogage est activé dans l’onglet Avancé du mod"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -248,6 +249,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -282,6 +290,16 @@ app:
       yamlParseError: "Erreur d’analyse YAML : {{error}}"
       yamlInvalidKey: "Clé YAML invalide : '{{key}}' n’est pas un paramètre valide"
       yamlTypeMismatch: "Incompatibilité de type pour '{{key}}' : {{expected}} attendu, {{actual}} obtenu"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "Paramètres non enregistrés"
       unsavedChangesMessage: "Vous avez des modifications non enregistrées. Êtes-vous sûr de vouloir les ignorer ?"
       unsavedChangesLeave: "Ignorer les modifications"

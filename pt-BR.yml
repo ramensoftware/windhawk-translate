@@ -83,7 +83,6 @@ app:
       loadingFailed: "Falha ao carregar, verifique sua conexão"
       loadingFailedTitle: "Falha no carregamento"
       loadingFailedSubtitle: "Por favor, verifique sua conexão e tente novamente"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Tente novamente"
       updating: "Atualizando..."
       installing: "Instalando..."
@@ -194,9 +193,11 @@ app:
           contentInvalid: ~
     notRated: "Este Mod ainda não foi avaliado"
     loggingEnabledInAdvancedTab: "O registro de depuração está ativado na aba Avançado do Mod"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -248,6 +249,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -282,6 +290,16 @@ app:
       yamlParseError: "Erro de análise YAML: {{error}}"
       yamlInvalidKey: "Chave inválida em YAML: '{{key}}' não é uma definição válida"
       yamlTypeMismatch: "Incompatibilidade de tipos para '{{key}}': esperado {{expected}}, mas obtido {{actual}}"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "Configurações não salvas"
       unsavedChangesMessage: "Há alterações nas configurações que não foram salvas. Tem certeza de que deseja descartá-las?"
       unsavedChangesLeave: "Descartar alterações"

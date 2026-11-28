@@ -83,7 +83,6 @@ app:
       loadingFailed: "読み込みに失敗しました。インターネット接続を確認してください。"
       loadingFailedTitle: "読み込みに失敗"
       loadingFailedSubtitle: "インターネット接続を確認してもう一度お試しください。"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "再試行"
       updating: "更新中..."
       installing: "インストール中..."
@@ -190,9 +189,11 @@ app:
           contentInvalid: ~
     notRated: "この Mod はまだ評価されていません"
     loggingEnabledInAdvancedTab: "デバッグログは Mod の高度タブで有効になっています"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -244,6 +245,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -278,6 +286,16 @@ app:
       yamlParseError: "YAML 解析エラー: {{error}}"
       yamlInvalidKey: "YAML 内の無効なキー: 「{{key}}」は有効な設定ではありません"
       yamlTypeMismatch: "「{{key}}」のタイプが一致しません: 期待されるタイプは「{{expected}}」ですが、実際は「{{actual}}」です"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "保存されていない設定"
       unsavedChangesMessage: "設定が保存されていません。変更を破棄しますか？"
       unsavedChangesLeave: "変更を破棄"

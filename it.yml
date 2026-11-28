@@ -83,7 +83,6 @@ app:
       loadingFailed: "Caricamento fallito, per favore controlla la tua connessione Internet"
       loadingFailedTitle: "Caricamento fallito"
       loadingFailedSubtitle: "Per favore controlla la tua connessione Internet e prova di nuovo"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Riprova"
       updating: "Aggiornamento..."
       installing: "Installazione..."
@@ -194,9 +193,11 @@ app:
           contentInvalid: "La risposta contiene caratteri che non possono essere pubblicati"
     notRated: "Questa mod non è ancora stata valutata"
     loggingEnabledInAdvancedTab: "La registrazione di debug è abilitata nella scheda Avanzate della mod"
+    sourceHashMismatch: ~
     nuked:
       badge: "Disabilitata dal catalogo"
       title: "Disabilitata dal catalogo delle mod di Windhawk"
+      versionUnavailable: ~
       restoredByUpdate: "L'aggiornamento all'ultima versione ripristina la mod."
       staysDisabled: "La mod non può essere abilitata finché il problema non viene risolto."
   modDetails:
@@ -248,6 +249,13 @@ app:
       pickColor: "Scegli un colore"
       browseFile: "Seleziona un file"
       browseFolder: "Seleziona una cartella"
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: "Fai clic per impostare una scorciatoia"
       hotkeyNotSet: "Non impostata"
       hotkeyPressKey: "Premi una scorciatoia..."
@@ -282,6 +290,16 @@ app:
       yamlParseError: "Errore di analisi YAML: {{error}}"
       yamlInvalidKey: "Chiave non valida in YAML: '{{key}}' non è un'impostazione valida"
       yamlTypeMismatch: "Tipo non corrispondente per '{{key}}': previsto {{expected}}, ricevuto {{actual}}"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "Impostazioni non salvate"
       unsavedChangesMessage: "Hai modifiche alle impostazioni non salvate. Sei sicuro di volerle scartare?"
       unsavedChangesLeave: "Scarta modifiche"

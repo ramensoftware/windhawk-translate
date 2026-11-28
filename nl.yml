@@ -83,7 +83,6 @@ app:
       loadingFailed: "Laden mislukt, controleer je internetverbinding"
       loadingFailedTitle: "Laden mislukt"
       loadingFailedSubtitle: "Controleer je internetverbinding en probeer het opnieuw"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Opnieuw proberen"
       updating: "Bezig met updaten…"
       installing: "Bezig met installeren…"
@@ -192,9 +191,11 @@ app:
           contentInvalid: ~
     notRated: "Deze mod is nog niet beoordeeld."
     loggingEnabledInAdvancedTab: "Debug loggen is ingeschakeld in het 'Geavanceerd' tabblad van de mod."
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -246,6 +247,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -280,6 +288,16 @@ app:
       yamlParseError: "YAML-parseerfout: {{error}}"
       yamlInvalidKey: "Ongeldige sleutel in YAML: '{{key}}' is geen geldige instelling"
       yamlTypeMismatch: "Type komt niet overeen voor '{{key}}': verwachte {{expected}}, maar kreeg {{actual}}"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "Niet-opgeslagen instellingen"
       unsavedChangesMessage: "Je hebt niet-opgeslagen instellingswijzigingen. Wil je deze echt negeren?"
       unsavedChangesLeave: "Wijzigingen negeren"

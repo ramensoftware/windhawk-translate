@@ -83,7 +83,6 @@ app:
       loadingFailed: "Innlastingen mislyktes, sjekk internettilkoblingen din"
       loadingFailedTitle: "Innlastingen mislyktes"
       loadingFailedSubtitle: "Sjekk internettilkoblingen din og prøv på nytt"
-      sourceHashMismatchSubtitle: ~
       tryAgain: "Prøv igjen"
       updating: "Oppdaterer..."
       installing: "Installerer..."
@@ -192,9 +191,11 @@ app:
           contentInvalid: ~
     notRated: "Denne modden har ikke blitt vurdert ennå"
     loggingEnabledInAdvancedTab: "Feilsøkingslogging er aktivert i Avansert-fanen til modden"
+    sourceHashMismatch: ~
     nuked:
       badge: ~
       title: ~
+      versionUnavailable: ~
       restoredByUpdate: ~
       staysDisabled: ~
   modDetails:
@@ -246,6 +247,13 @@ app:
       pickColor: ~
       browseFile: ~
       browseFolder: ~
+      colorExpected: ~
+      pathExpected: ~
+      integerExpected: ~
+      numberExpected: ~
+      numberExpectedBetween: ~
+      numberExpectedAtLeast: ~
+      numberExpectedAtMost: ~
       hotkeyEmpty: ~
       hotkeyNotSet: ~
       hotkeyPressKey: ~
@@ -280,6 +288,16 @@ app:
       yamlParseError: "YAML-parsefeil: {{error}}"
       yamlInvalidKey: "Ugyldig nøkkel i YAML: '{{key}}' er ikke en gyldig innstilling"
       yamlTypeMismatch: "Typekonflikt for '{{key}}': forventet {{expected}}, men fikk {{actual}}"
+      yamlExpectedBoolean: ~
+      yamlExpectedInt32: ~
+      yamlExpectedIntegerBetween: ~
+      yamlExpectedIntegerAtLeast: ~
+      yamlExpectedIntegerAtMost: ~
+      yamlExpectedNumberBetween: ~
+      yamlExpectedNumberAtLeast: ~
+      yamlExpectedNumberAtMost: ~
+      yamlExpectedColor: ~
+      yamlExpectedPath: ~
       unsavedChangesTitle: "Ulagrede innstillinger"
       unsavedChangesMessage: "Du har ulagrede endringer i innstillingene. Er du sikker på at du vil forkaste dem?"
       unsavedChangesLeave: "Forkast endringer"
