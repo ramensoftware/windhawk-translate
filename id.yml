@@ -66,7 +66,7 @@ tray:
   TASKDLG_TASK_UNINITIALIZING: "Menginisialisasi ulang..."
   TASKDLG_PROCESS_SUSPENDED: "(ditangguhkan)"
   TOOLKITDLG_TITLE: "Toolkit Windhawk"
-  TOOLKITDLG_EXPLANATION_CRASH: ~
+  TOOLKITDLG_EXPLANATION_CRASH: "Sistem tidak stabil terdeteksi, yang mungkin disebabkan oleh salah satu mod Windhawk. Windhawak yang ada atau menjalankan ulang dalam safe mode akan membantu untuk memperbaiki masalah."
   TOOLKITDLG_BUTTON_OPEN: "&Buka Windhawk"
   TOOLKITDLG_BUTTON_LOADED_MODS: "Mod &dimuat"
   TOOLKITDLG_BUTTON_EXIT: "T&utup Windhawk"
@@ -399,7 +399,7 @@ app:
     notCompiled: "Mod harus di kompilasi"
     compile: "Kompilasi Mod"
     compilationFailed: "Kompilasi gagal"
-    stopCompilation: ~
+    stopCompilation: "Hentikan kompilasi"
     preview: "Pratinjau Mod"
     showLogOutput: "Tampilkan Log Output"
     exit: "Tutup Mode Penyuntingan"
