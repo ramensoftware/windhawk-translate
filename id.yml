@@ -139,7 +139,7 @@ app:
     external: "Mod eksternal: belum ditinjau. Gunakan dengan resikomu sendiri."
     noDescription: "(tidak ada deskripsi)"
     users_other: "{{formattedCount}} pengguna"
-     reviews_other: "{{formattedCount}} ulasan"
+    reviews_other: "{{formattedCount}} ulasan"
     reviews:
       label: "Ulasan"
       title: "Ulasan untuk {{name}}"
@@ -161,7 +161,7 @@ app:
         newest: "Terbaru"
       form:
         name: "Nama"
-         email: "Surel"
+        email: "Surel"
         emailHint: "Tidak ditampilkan secara publik"
         contentHint: "Formatting markdown didukung"
         submit: "Post"
@@ -362,7 +362,7 @@ app:
       patternsMatchCriticalSystemProcesses:
         title: "Pertimbangkan pola daftar inklusi untuk proses sistem kritis"
         description: "Pada umumnya, Windhawk hanya memuat mods di proses sistem kritis jika proses tidak termasuk dengan pattern,  misalnya <0>critical.exe</0>, bukan <0>*</0> or <0>*.exe</0>. Untuk lebih lanjut tentang detail tentang proses sistem kritis, silahkan menuju ke <1>dokumentasi</1>."
-       userScope:
+      userScope:
         title: "Pisahkan konfigurasi untuk pengguna saat ini"
         description: "Aktifkan opsi ini untuk mengkonfigurasi pengaturan mod, jika diaktifkan dan opsi lainnya di tab ini akan dipisahkan untuk pengguna Windows saat ini, tanpa mempengaruhi pengguna lainnya."
         currentUser: "Pengguna saat ini: {{userName}}"
@@ -555,7 +555,8 @@ app:
     dontAutoShowToolkit:
       title: "Otomatis jangan tampilkan dialog toolkit"
       description: "Secara default, Windhawk otomatis menampilkan dialog toolkit ketika mendeteksi taskbar tidak bisa diakses, baik karena ketidakstabilan sistem atau karena alasan lain. Dialog toolkit mengizinkan untuk menutup Windhawk, beralih ke mode aman, dan buat tindakan lain. Dialog toolkit juga bisa ditampilkan dengan pintasan keyboard Ctrl+Win+W."
-     title: "Nonaktifkan pintasan keyboard dialog toolkit"
+    disableToolkitHotkey:
+      title: "Nonaktifkan pintasan keyboard dialog toolkit"
       description: "Secara default, dialog toolkit bisa ditampilkan dengan menekan tombol Ctrl+Win+W di pintasan keyboard. Aktifkan opsi ini untuk keluar dari pintasan yang tidak terdaftar, sebagai contoh jika ada konflik dengan program lain."
     modInitDialogDelay:
       title: "Penundaan dialog inisialisasi mod"
