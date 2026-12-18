@@ -66,7 +66,7 @@ tray:
   TASKDLG_TASK_UNINITIALIZING: "正在反初始化…"
   TASKDLG_PROCESS_SUSPENDED: "（已挂起）"
   TOOLKITDLG_TITLE: "Windhawk 工具箱"
-  TOOLKITDLG_EXPLANATION_CRASH: "检测到系统不稳定，可能是某个 Windhawk 模组所致。建议退出或以安全模式重启 Windhawk。"
+  TOOLKITDLG_EXPLANATION_CRASH: "检测到系统不稳定，可能是某个 Windhawk 模组所致。退出 Windhawk 或以安全模式重启可能有助于解决问题。"
   TOOLKITDLG_BUTTON_OPEN: "打开 Windhawk(&O)"
   TOOLKITDLG_BUTTON_LOADED_MODS: "已加载的模组(&M)"
   TOOLKITDLG_BUTTON_EXIT: "退出 Windhawk(&X)"
@@ -294,8 +294,8 @@ app:
       yamlExpectedNumberBetween: "{{min}} 到 {{max}} 之间的数值"
       yamlExpectedNumberAtLeast: "不小于 {{min}} 的数值"
       yamlExpectedNumberAtMost: "不大于 {{max}} 的数值"
-      yamlExpectedColor: "空字符串（\"\"）或 {{layout}} 格式的颜色值"
-      yamlExpectedPath: "空字符串（\"\"）或绝对路径"
+      yamlExpectedColor: "空字符串或 {{layout}} 格式的颜色值"
+      yamlExpectedPath: "空字符串或绝对路径"
       unsavedChangesTitle: "设置尚未保存"
       unsavedChangesMessage: "设置更改尚未保存。确定要放弃这些更改吗？"
       unsavedChangesLeave: "放弃更改"
@@ -312,7 +312,7 @@ app:
     code:
       title: "源代码"
       noData: "缺少模组源代码。"
-      collapseExtra: "折叠 README 和设置"
+      collapseExtra: "收起 README 和设置"
       copy: "复制源代码"
       copied: "已复制"
       editor:
@@ -379,16 +379,16 @@ app:
       newSource: "所选版本的源代码"
       expandLines_other: "展开隐藏的 {{count}} 行"
     external:
-      unlisted: "此模组已不在列表中。它仍会运行，但不再提供更新。"
+      unlisted: "此模组已不在外部模组列表中。它仍会运行，但不再提供更新。"
       viewSubmission: "在 GitHub 上查看提交内容"
       switchToCatalog: "切换到模组库版本"
       switchTitle: "将 {{mod}} 切换到模组库版本"
       switchNote: "Windhawk 模组库现已收录此模组。模组库版本将替换外部版本，并保留模组设置。"
       switchOk: "切换"
       replaceCatalog: "替换模组库版本"
-      replaceCatalogNote: "当前安装的版本来自模组库。所选版本将替换当前版本，并保留模组设置。"
+      replaceCatalogNote: "当前安装的是模组库版本。外部版本将替换当前版本，并保留模组原有设置。"
       replaceExternal: "替换外部版本"
-      replaceExternalNote: "将用所选版本替换已安装的外部版本，并保留模组设置。"
+      replaceExternalNote: "当前安装的是外部版本。模组库版本将替换当前版本，并保留模组原有设置。"
   modUpdates:
     bar:
       message_other: "有 {{count}} 个模组可更新"
@@ -499,7 +499,7 @@ app:
     language:
       title: "语言"
       description: "选择 Windhawk 的显示语言。"
-      contribute: "<0>协助改进翻译</0>。"
+      contribute: "<0>参与翻译</0>。"
       credits: "简体中文翻译由<0>Shifeng Zhao 和 Kevin Wang</0>提供。"
       creditsLink: "mailto:1193008599@qq.com,wmk153024@gmail.com"
     theme:
@@ -638,7 +638,7 @@ app:
         doneWithFailuresTitle: "导入结束，部分操作失败"
         doneSubtitle: "已安装 {{installed}} 个，跳过 {{skipped}} 个，失败 {{failed}} 个。"
         abortedTitle: "导入已取消"
-        abortedSubtitle: "导入已取消，已处理 {{done}} 个模组，共 {{total}} 个。其余模组未导入。导入中断不会撤销已完成的安装和覆盖操作。"
+        abortedSubtitle: "导入已取消，已处理 {{done}} 个模组，共 {{total}} 个。其余模组未导入。取消前所做的更改未撤销。"
         failedTitle: "导入失败"
         failedSubtitle: "无法完成导入。请查看错误详情。"
   about:
@@ -725,7 +725,7 @@ app:
       links: "链接"
       language: "语言"
       toggleTheme: "切换浅色或深色主题"
-      contributeTranslation: "协助改进翻译"
+      contributeTranslation: "参与翻译"
     home:
       tagline: "Windows 和应用程序的个性化市场"
       getInvolved: "参与社区"
@@ -737,7 +737,7 @@ app:
       robust: "稳定可靠"
       robustDescription: "Windhawk 将稳定性和性能放在首位。它可以一直在后台运行，对系统的影响微乎其微。"
       simple: "简单易用"
-      simpleDescription: "使用 Windhawk 无需精通电脑。即使是功能复杂的模组，也只需点击几下就能安装，还能通过直观的设置按需调整。"
+      simpleDescription: "使用 Windhawk 无需精通电脑。功能强大的模组也只需点击几下就能安装，还能通过直观的设置按需调整。"
       transparent: "公开透明"
       transparentDescription: "Windhawk 提供的模组都以源代码形式发布。您可以查看代码，核对模组的实际行为是否与说明一致。"
     modDetails:
