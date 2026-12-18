@@ -500,8 +500,10 @@ app:
       title: "语言"
       description: "选择 Windhawk 的显示语言。"
       contribute: "<0>参与翻译</0>。"
-      credits: "简体中文翻译由<0>Shifeng Zhao 和 Kevin Wang</0>提供。"
+      credits: "简体中文翻译由 <0>Shifeng Zhao、Kevin Wang</0> 和 <1>Huaye Zhao</1> 提供，<2>keflag</2> 也作出了贡献。"
       creditsLink: "mailto:1193008599@qq.com,wmk153024@gmail.com"
+      creditsLink1: "mailto:zhaohuaye54@gmail.com"
+      creditsLink2: "https://github.com/keflag"
     theme:
       title: "主题"
       description: "主题可设为“浅色”“深色”或“跟随系统”。"
@@ -532,7 +534,7 @@ app:
     advancedSettings: "高级设置"
     hideTrayIcon:
       title: "隐藏托盘图标"
-      description: "如需退出 Windhawk，请先关闭此选项。"
+      description: "如需从托盘退出 Windhawk，请先关闭此选项。"
     alwaysCompileModsLocally:
       title: "始终在本地编译模组"
       description: "默认情况下，如果 Windhawk 服务器上有模组的预编译二进制文件，Windhawk 就会下载该文件。开启后，所有模组都将在本地编译。"
@@ -611,7 +613,7 @@ app:
       import:
         title: "导入用户数据"
         trustTitle: "请谨慎操作"
-        trustDescription: "导入时，文件中的所有模组都会在您的电脑上安装并运行，效果与手动安装相同。恶意模组可能会损坏电脑或侵犯您的隐私，请只导入您信任的文件。"
+        trustDescription: "导入时，所选模组都会在您的电脑上安装并运行，效果与手动安装相同。恶意模组可能会损坏电脑或侵犯您的隐私，请只导入您信任的文件。"
         importButton: "导入"
         overwriteWarning_other: "所选模组中有 {{count}} 个已安装，导入时将覆盖这些模组。"
         installedUnknownWarning: "无法检查哪些模组已安装，部分模组可能会在没有提示的情况下被覆盖。"
@@ -645,7 +647,7 @@ app:
     title: "Windhawk v{{version}}"
     beta: "Beta 版"
     subtitle: "Windows 和应用程序的个性化市场"
-    credit: "<0>{{author}}团队倾情巨献</0>"
+    credit: "由 <0>{{author}}</0> 开发"
     update:
       title: "有可用更新"
       subtitle: "建议更新 Windhawk，获取包含新功能和问题修复的最新版本"
