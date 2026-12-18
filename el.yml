@@ -62,8 +62,8 @@ tray:
   TASKDLG_STATUS_UNLOADED: "Εκφορτώθηκε"
   TASKDLG_TASK_INITIALIZING: "Αρχικοποίηση..."
   TASKDLG_TASK_LOADING_SYMBOLS: "Φόρτωση συμβόλων..."
-  TASKDLG_TASK_WAITING_FOR_SYMBOLS: ~
-  TASKDLG_TASK_UNINITIALIZING: ~
+  TASKDLG_TASK_WAITING_FOR_SYMBOLS: "Αναμονή για σύμβολα..."
+  TASKDLG_TASK_UNINITIALIZING: "Αποαρχικοποίηση..."
   TASKDLG_PROCESS_SUSPENDED: "(ανεστάλη)"
   TOOLKITDLG_TITLE: "Εργαλειοθήκη Windhawk"
   TOOLKITDLG_EXPLANATION_CRASH: "Εντοπίστηκε αστάθεια συστήματος, η οποία μπορεί να προκλήθηκε από ένα από τα mod του Windhawk. Η έξοδος από το Windhawk ή η επανεκκίνηση του σε ασφαλή λειτουργία μπορεί να βοηθήσει στην επίλυση του προβλήματος."
@@ -87,8 +87,8 @@ app:
       updating: "Ενημέρωση..."
       installing: "Εγκατάσταση..."
       compiling: "Μετατροπή σε .exe..."
-      canceling: ~
-      loggingEnabled: ~
+      canceling: "Ακύρωση..."
+      loggingEnabled: "Η διόρθωση εισόδου είναι ενεργή"
     contextMenu:
       cut: "Αποκοπή"
       copy: "Αντιγραφή"
@@ -96,35 +96,35 @@ app:
       selectAll: "Επιλογή όλων"
     actions:
       cancel: "Άκυρο"
-      close: ~
+      close: "Κλείσιμο"
       save: "Αποθήκευση"
       update: "Ενημέρωση"
-      download: ~
+      download: "Κατέβασμα"
     modAuthor:
       title: "Δημιουργός του Mod"
       homepage: "Αρχική σελίδα"
       github: "GitHub"
       twitter: "X (Twitter)"
   errors:
-    commandFailed: ~
+    commandFailed: "Έγινε κάποιο σφάλμα"
   appHeader:
     home: "Κεντρική"
     explore: "Περιήγηση"
     settings: "Ρυθμίσεις"
     about: "Σχετικά"
   logPane:
-    title: ~
-    clear: ~
-    wrapOn: ~
-    wrapOff: ~
-    autoScrollOn: ~
-    autoScrollOff: ~
+    title: "Αρχεία καταγραφής σφαλμάτων"
+    clear: "Καθαρισμός εξόδου"
+    wrapOn: "Ενεργοποίηση αναδίπλωσης κειμένου"
+    wrapOff: "απενεργοποίηση αναδίπλωσης κειμένου"
+    autoScrollOn: "Ενεργοποίηση αυτόματου scroll"
+    autoScrollOff: "Απενεργοποίηση αυτόματου scroll"
   mod:
     updateAvailable: "Διαθέσιμη ενημέρωση"
     installed: "Εγκατεστημένο"
     details: "?Λεπτομέρειες"
-    downgrade: ~
-    install: "Εγκαθιστώ"
+    downgrade: "Υποβάθμιση"
+    install: "Εγκατάσταση"
     compile: "Μετατροπή σε .exe"
     disable: "Απενεργοποίηση"
     enable: "Ενεργοποίηση"
@@ -136,79 +136,79 @@ app:
     donate: ~
     notCompiled: "Το Mod πρέπει να μεταγλωττιστεί"
     editedLocally: "Το Mod επεξεργάστηκε τοπικά"
-    external: ~
+    external: "Εξωτερικό mod: μη αξιολογημένο. Χρήση με δικό σας ρίσκο."
     noDescription: "(καμία περιγραφή)"
     users_one: "{{formattedCount}} χρήστης"
     users_other: "{{formattedCount}} χρήστες"
-    reviews_one: ~
-    reviews_other: ~
+    reviews_one: "βαθμολογία"
+    reviews_other: "βαθμολογίες"
     reviews:
-      label: ~
-      title: ~
-      none: ~
-      showMore: ~
-      loadFailed: ~
-      write: ~
-      reply: ~
-      collapse: ~
-      expand: ~
-      vote: ~
-      voted: ~
-      voteFailed: ~
-      undo: ~
-      undoFailed: ~
+      label: "Αξιολογήσεις"
+      title: "Αξιολόγηση για {{name}}"
+      none: "Χωρίς αξιολόγηση ακόμη"
+      showMore: "Δείξε περισσότερα"
+      loadFailed: "Οι αξιολογήσεις δε μποόρεσαν να φορτωθούν"
+      write: "Γράψτε μία νέα αξιολόγηση"
+      reply: "Απάντηση"
+      collapse: "Απόκρυψη αξιολογήσης του {{name}}"
+      expand: "Επέκταση αξιολογήσης του {{name}}"
+      vote: "χρήσιμο"
+      voted: "Βρήκατε αυτή την αξιολόγηση χρήσιμη"
+      voteFailed: "Η αξιολόγηση δε μπορεί να καταχωρηθεί"
+      undo: "Κάντε κλικ ξανά για αναίρεση"
+      undoFailed: "Η αναίρεση απέτυχε"
       sort:
-        label: ~
-        top: ~
-        newest: ~
+        label: "Ταξινόμηση ανά"
+        top: "Κορυφαίο"
+        newest: "Νεότερο"
       form:
-        name: ~
-        email: ~
-        emailHint: ~
-        contentHint: ~
-        submit: ~
-        nameRequired: ~
-        nameTooLong: ~
-        emailInvalid: ~
+        name: "Όνομα"
+        email: "Ηλ. Ταχυδρομείο"
+        emailHint: "Δεν εμφανίζεται δημόσια"
+        contentHint: "Υποστηρίζεται η μορφοποίηση Markdown"
+        submit: "Δημοσίευση"
+        nameRequired: "Παρακαλώ γράψτε το όνομά σας"
+        nameTooLong: "Το όνομα είναι πολύ μεγάλο"
+        emailInvalid: "Παρακαλώ δώστε μία έγκυρη διεύθυνση Ηλ. Ταχυδρομείου"
         review:
-          purpose: ~
-          content: ~
-          version: ~
-          posted: ~
-          failed: ~
-          contentRequired: ~
-          contentTooShort: ~
-          contentTooLong: ~
-          contentInvalid: ~
+          purpose: "Μοιραστείτε την εμπειρία σας με το mod, για να βοηθήσετε άλλους να αποφασίσουν αν θα το εγκαταστήσουν. Εντοπίσατε κάποιο σφάλμα ή έχετε κάποια ιδέα για νέα λειτουργία; Παρακαλούμε <0>ανοίξτε ένα ζήτημα (issue) στο GitHub</0>."
+          content: "Βαθμολογία"
+          version: "Έκδοση"
+          posted: "Ευχαριστούμε – η κριτική σας θα εμφανιστεί αφού ελεγχθεί."
+          failed: "Η κριτική δε μπορεί να δημοσιευθεί"
+          contentRequired: "Παρακαλώ γράψτε την αξιολόγησή σας"
+          contentTooShort: "Παρακαλώ προσθέστε περισσότερες λεπτομέρειες για να κάνετε την αξιολόγηση πιο χρήσιμη , ή αλλιώς βαθμολογήστε το mod ή ψηφίστε μία αξιολόγηση με την οποία συμφωνείτε"
+          contentTooLong: "Η αξιολόγηση είναι πολύ μεγάλη"
+          contentInvalid: "Η αξιολόγηση περιέχει χαρακτήρες που δε μπορούν να εμφανιστούν"
         reply:
-          content: ~
-          version: ~
-          posted: ~
-          failed: ~
-          contentRequired: ~
-          contentTooShort: ~
-          contentTooLong: ~
-          contentInvalid: ~
-    notRated: ~
-    loggingEnabledInAdvancedTab: ~
-    sourceHashMismatch: ~
+          content: "Απάντηση"
+          version: "Απάντηση με την έκδοση {{version}} εγκατεστημένη"
+          posted: "Ευχαριστούμε - η απάντηση θα εμφανιστεί μόλις ελεγχθεί"
+          failed: "Η απάντηση δε μπορεί να αναρτηθεί"
+          contentRequired: "Παρακαλώ γράψτε την αξιολόγησή σας"
+          contentTooShort: "αρακαλώ προσθέστε περισσότερες λεπτομέρειες για να κάνετε την αξιολόγηση πιο χρήσιμη ή αλλιώς ψηφίστε για την αξιολόγηση αν συμφωνείτε με αυτή"
+          contentTooLong: "Η απάντηση είναι πολύ μεγάλη"
+          contentInvalid: "Η αξιολόγηση περιέχει χαρακτήρες που δε μπορούν να εμφανιστούν"
+    notRated: "Αυτό το mod δεν έχει αξιολογηθεί ακόμη"
+    loggingEnabledInAdvancedTab: "Η καταγραφή σφαλμάτων είναι ενεργοποιημένη στην καρτέλα για προχωρημένους του mod"
+    sourceHashMismatch: "Ο κατεβασμένος κώδικας δεν ταιριάζει με την έκδοση mod στη λίστα. Ο εκδότης μπορεί να την έχει αναβαθμίσει ή αφαιρέσει."
     nuked:
-      badge: ~
-      title: ~
-      versionUnavailable: ~
-      restoredByUpdate: ~
-      staysDisabled: ~
+      badge: "Ανενεργό στον κατάλογο"
+      title: "Ανενεργό στον κατάλογο mod του Windhawk"
+      versionUnavailable: "Η έκδοση του mod έχει απενεργοποιηθεί και δε μπορεί να εμφανιστεί."
+      restoredByUpdate: "Ενημερώνεται στην τελευταία έκδοση ανάκτησης του mod."
+      staysDisabled: "Το mod δε μπορεί να ενεργοποιηθεί μέχρι να επιλυθεί το θέμα"
   modDetails:
     header:
       installedVersion: "Εγκατεστημένη έκδοση"
       latestVersion: "Τελευταία έκδοση"
       loading: "φόρτωση..."
       loadingFailed: "η φόρτωση απέτυχε"
-      otherVersions: ~
-      selectedVersion: ~
+      otherVersions: "Άλλες εκδόσεις"
+      selectedVersion: "Επιλεγμένη: {{version}}"
       modId: "Αναγνωριστικό mod"
-      modVersion: "ΈκδοσηMod"
-      lastUpdated: ~
+      modVersion: "Έκδοση Mod"
+      lastUpdated: "Ενημερώθηκε τελευταία"
       processes:
         all: "Όλες οι διαδικασίες"
         allBut: "Όλα αλλά {{list}}"
@@ -216,126 +216,126 @@ app:
         tooltip:
           targets: "Στοχευμένες διαδικασίες"
           excluded: "Εξαιρείται"
-          customListsNote: ~
-          patternsMatchCriticalSystemProcessesNote: ~
+          customListsNote: "Οι καθορισμένες λίστες συμπερίληψης/εξαίρεσης που ορίστηκαν για αυτό το mod στην καρτέλα για προχωρημένους"
+          patternsMatchCriticalSystemProcessesNote: "Τα μοτίβα λίστας συμπερίληψης λαμβάνονται υπόψη για κρίσιμες διαδικασίες συστήματος για αυτό το mod (ορίζεται στην καρτέλα Για προχωρημένους)"
     userConfig:
-      label: ~
-      tooltip: ~
-      unknownUserName: ~
+      label: "Διαμόρφωση χρήστη"
+      tooltip: "Οι ρυθμίσεις και η διαμόρφωση αυτού του mod εφαρμόζονται μόνο στον τρέχοντα χρήστη: {{userName}}"
+      unknownUserName: "(άγνωστο)"
     version:
-      title: ~
-      preRelease: ~
-      select: ~
+      title: "Επιλογή έκδοσης"
+      preRelease: "προεπισκόπηση"
+      select: "Επιλογή"
     updates:
-      disableForVersion: ~
-      disableAll: ~
-      allow: ~
+      disableForVersion: "Αγνόησε την έκδοση {{version}}"
+      disableAll: "Ποτέ προσφορά ενημερώσεων"
+      allow: "Να επιτρέπονται οι ενημερώσεις"
     details:
       title: "Λεπτομέρειες"
       noData: "Οι λεπτομέρειες του Mod λείπουν."
     modLink:
-      openInBrowser: ~
-      copyLink: ~
-      copied: ~
-      share: ~
-      linkCopied: ~
+      openInBrowser: "Άνοιγμα στον browser"
+      copyLink: "Αντιγραφή συνδέσμου"
+      copied: "Αντιγραμμένο"
+      share: "Μοιραστείτε"
+      linkCopied: "Ο σύνδεσμος αντιγράφηκε"
     settings:
       title: "Ρυθμίσεις"
       noData: "Δεν υπάρχουν διαθέσιμες ρυθμίσεις mod."
       saveButton: "Αποθήκευση ρυθμίσεων"
       sampleValue: "Δείγμα τιμής"
-      pickColor: ~
-      browseFile: ~
-      browseFolder: ~
-      colorExpected: ~
-      pathExpected: ~
-      integerExpected: ~
-      numberExpected: ~
-      numberExpectedBetween: ~
-      numberExpectedAtLeast: ~
-      numberExpectedAtMost: ~
-      hotkeyEmpty: ~
-      hotkeyNotSet: ~
-      hotkeyPressKey: ~
-      hotkeyClear: ~
-      hotkeyEdit: ~
-      hotkeyKey: ~
-      hotkeyStoredAs: ~
-      hotkeyNotRecorded: ~
-      hotkeyCaptureUnavailable: ~
+      pickColor: "Επιλογή χρώματος"
+      browseFile: "Αναζήτηση για ένα αρχείο"
+      browseFolder: "Αναζήτηση για ένα φάκελο"
+      colorExpected: "Βάλτε ένα χρώμα για {{layout}}, ή αφήστε το κενό"
+      pathExpected: "Εισαγάγετε μια ακριβή διαδρομή ή αφήστε την άδεια"
+      integerExpected: "Εισαγάγετε έναν ακέραιο αριθμό από {{min}} έως {{max}}"
+      numberExpected: "Βάλτε έναν αριθμό"
+      numberExpectedBetween: "Βάλτε έναν αριθμό από {{min}} ως {{max}}"
+      numberExpectedAtLeast: "Βάλτε έναν ελάχιστο αριθμό"
+      numberExpectedAtMost: "Βάλτε ένα μέγιστο αριθμό"
+      hotkeyEmpty: "Κλικ για καθορισμό συντόμευσης"
+      hotkeyNotSet: "Δεν καθορίστηκε"
+      hotkeyPressKey: "Πατήστε μία συντόμευση"
+      hotkeyClear: "Διαγραφή"
+      hotkeyEdit: "Επεξεργασία συντόμευσης"
+      hotkeyKey: "Πλήκτρο"
+      hotkeyStoredAs: "Αποθηκεύθηκε ως"
+      hotkeyNotRecorded: "Δεν καταγράφηκε κάποια συντόμευση"
+      hotkeyCaptureUnavailable: "Η συντόμευση δε μπορεί να καταγραφεί"
       arrayItemAdd: "Προσθήκη νέου στοιχείου"
-      arrayItemMoveUp: ~
-      arrayItemMoveDown: ~
+      arrayItemMoveUp: "Μετακίνηση στοιχείου πάνω"
+      arrayItemMoveDown: "Μετακίνηση στοιχείου κάτω"
       arrayItemRemove: "Αφαίρεση στοιχείου"
-      arrayItemCollapse: ~
-      arrayItemExpand: ~
-      arrayItemNumber: ~
-      arrayItemsRemoveAll: ~
-      arrayItemsRemoveAllConfirm: ~
-      nonDefault: ~
-      unsaved: ~
-      nonDefaultUnsaved: ~
-      descriptionOf: ~
-      resetToDefault: ~
-      resetToDefaultValue: ~
-      resetToDefaultOf: ~
-      resetToDefaultValueOf: ~
-      resetAll: ~
-      resetAllConfirm: ~
-      yamlMode: ~
-      uiMode: ~
-      yamlInvalid: ~
-      yamlParseError: ~
-      yamlInvalidKey: ~
-      yamlTypeMismatch: ~
-      yamlExpectedBoolean: ~
-      yamlExpectedInt32: ~
-      yamlExpectedIntegerBetween: ~
-      yamlExpectedIntegerAtLeast: ~
-      yamlExpectedIntegerAtMost: ~
-      yamlExpectedNumberBetween: ~
-      yamlExpectedNumberAtLeast: ~
-      yamlExpectedNumberAtMost: ~
-      yamlExpectedColor: ~
-      yamlExpectedPath: ~
-      unsavedChangesTitle: ~
-      unsavedChangesMessage: ~
-      unsavedChangesLeave: ~
-      unsavedChangesStay: ~
-      readOnlyPreview: ~
-      compactView: ~
-      wordWrap: ~
-      expand: ~
-      collapse: ~
-      expandSetting: ~
-      collapseSetting: ~
-      foldedItems_one: ~
-      foldedItems_other: ~
-      foldedSettings_one: ~
-      foldedSettings_other: ~
+      arrayItemCollapse: "Σύμπτυξηυξη στοιχείων/ου {{number}}"
+      arrayItemExpand: "Επέκταση στοιχείων/ου {{number}}"
+      arrayItemNumber: "Στοιχείο/α {{number}}"
+      arrayItemsRemoveAll: "Αφαίρεση όλων των στοιχείων"
+      arrayItemsRemoveAllConfirm: "Θέλετε σίγουρα να διαγράψετε όλα τα στοιχεία αυτής της ρύθμισης"
+      nonDefault: "Όχι προεπιλογή"
+      unsaved: "Μη αποθηκευμένο/α"
+      nonDefaultUnsaved: "Όχι προεπιλογή, μη αποθηκευμένο/α"
+      descriptionOf: "Περιγραφή του {{name}}"
+      resetToDefault: "Επαναφορά στην προεπιλογή"
+      resetToDefaultValue: "Επαναφορά στην προεπιλογή: {{value}}"
+      resetToDefaultOf: "Επαναφορά {{name}} στην προεπιλογή"
+      resetToDefaultValueOf: "Επαναφορά του {{name}} στην προεπιλογή: {{value}}"
+      resetAll: "Επαναφορά όλων στις προεπιλογές"
+      resetAllConfirm: "Θέλετε σίγουρα να επαναφέρετε όλες τις ρυθμίσεις στις προεπιλογές ?"
+      yamlMode: "Μορφή κειμένου"
+      uiMode: "Οπτική μορφή"
+      yamlInvalid: "Λάθος μορφή YAML"
+      yamlParseError: "Σφάλμα ανάλυσης YAML: {{error}}"
+      yamlInvalidKey: "Μη έγκυρο κλειδί στη YAML: Το '{{key}}' δεν είναι έγκυρη ρύθμιση"
+      yamlTypeMismatch: "Αναντιστοιχία τύπου για '{{key}}': αναμενόταν {{expected}}, αλλά ήταν {{actual}}"
+      yamlExpectedBoolean: "{{val1}}, {{val2}}, {{val3}} or {{val4}}"
+      yamlExpectedInt32: "Ακέραιος 32-bit"
+      yamlExpectedIntegerBetween: "Ακέραιος μεταξύ {{min}} και {{max}}"
+      yamlExpectedIntegerAtLeast: "Ελάχιστος ακέραιος {{min}}"
+      yamlExpectedIntegerAtMost: "Μέγιστος ακέραιος {{max}}"
+      yamlExpectedNumberBetween: "Αριθμός μεταξύ {{min}} και {{max}}"
+      yamlExpectedNumberAtLeast: "Ελάχιστος αριθμός {{min}}"
+      yamlExpectedNumberAtMost: "Μέγιστος αριθμός {{max}}"
+      yamlExpectedColor: "κενό ή {{layout}} χρώμα"
+      yamlExpectedPath: "κενή ή απόλυτη διαδρομή"
+      unsavedChangesTitle: "Με αποθηκευμένες ρυθμίσεις"
+      unsavedChangesMessage: "Έχετε μη αποθηκευμένες ρυθμίσεις. Θέλετε σίγουρα να τις απορρίψετε ?"
+      unsavedChangesLeave: "Απόρριψη αλλαγών"
+      unsavedChangesStay: "Συνέχεια επεξεργασίας"
+      readOnlyPreview: "Αυτή είναι μία προεπισκόπηση των ρυθμίσεων του mod. Εγκαταστήστε το mod Install the mod για να το ρυθμίσετε."
+      compactView: "Συμπαγής εμφάνιση"
+      wordWrap: "Αναδίπλωση λέξης"
+      expand: "Επέκταση"
+      collapse: "Σύμπτυξη"
+      expandSetting: "Επέκταση {{name}}"
+      collapseSetting: "Σύμπτυξη {{name}}"
+      foldedItems_one: "{{count}} στοιχείο"
+      foldedItems_other: "{{count}} στοιχεία"
+      foldedSettings_one: "{{count}} ρύθμιση"
+      foldedSettings_other: "{{count}} ρυθμίσεις"
     code:
       title: "Πηγαίος κώδικας"
       noData: "Η πηγή mod λείπει."
       collapseExtra: "Σύμπτυξη Readme και Ρυθμίσεων"
-      copy: ~
-      copied: ~
+      copy: "Αντιγραφή του πηγαίου κώδικα"
+      copied: "Αντιγράφηκε"
       editor:
-        find: ~
-        next: ~
-        previous: ~
-        matchCase: ~
-        regexp: ~
-        byWord: ~
-        close: ~
-        currentMatch: ~
-        onLine: ~
-        goToLine: ~
-        go: ~
-        controlCharacter: ~
+        find: "Εύρεση"
+        next: "Επόμενο"
+        previous: "Προηγούμενο"
+        matchCase: "Ταίριασμα κεφαλαίων"
+        regexp: "Regex"
+        byWord: "Ολόκληρη τη λέξη"
+        close: "Κλείσιμο"
+        currentMatch: "Τρέχον ταίριασμα"
+        onLine: "στη γραμμή"
+        goToLine: "Πήγαινε στη γραμμή"
+        go: "Πήγαινε"
+        controlCharacter: "Χαρακτήρας ελέγχου"
     changelog:
       title: "Καταγραφή αλλαγών"
       loadingFailed: "Η φόρτωση του αρχείου καταγραφής αλλαγών απέτυχε <0>Click here</0> να το δείτε στο GitHub."
-      olderEntries: ~
+      olderEntries: "Παλιότερες καταχωρήσεις"
     advanced:
       title: "Για Προχωρημένους"
       debugLogging:
@@ -365,192 +365,192 @@ app:
         title: "Εξετάστε τα μοτίβα λίστας συμπερίληψης για κρίσιμες διαδικασίες συστήματος"
         description: "Από προεπιλογή, το Windhawk φορτώνει mods μόνο σε κρίσιμες διεργασίες συστήματος εάν η διαδικασία περιλαμβάνεται χωρίς πρότυπα, e.g. <0>critical.exe</0>, not <0>*</0> or <0>*.exe</0>. Για περισσότερες λεπτομέρειες σχετικά με τις κρίσιμες διαδικασίες του συστήματος, ανατρέξτε <1>στην τεκμηρίωση</1>."
       userScope:
-        title: ~
+        title: "Διαφορετική διαμόρφωση για τον τρέχοντα χρήστη"
         description: ~
-        currentUser: ~
-        confirmTitle: ~
-        confirmDescription: ~
-        confirmDescriptionOthers: ~
-        confirmOk: ~
-        delete: ~
-        deleteConfirm: ~
-        deleteConfirmOk: ~
+        currentUser: "Τρέχον χρήστης: {{userName}}"
+        confirmTitle: "Χρήση ξεχωριστής διαμόρφωσης για τον τρέχοντα χρήστη ?"
+        confirmDescription: "Οι ρυθμίσεις του mod, η κατάσταση ενεργοποίησής του και οι άλλες επιλογές σε αυτήν την καρτέλα θα ισχύουν μόνο για τον τρέχοντα χρήστη των Windows. Η καθολική διαμόρφωση αντιγράφεται ως σημείο εκκίνησης."
+        confirmDescriptionOthers: "Οι άλλοι χρήστες θα συνεχίσουν να χρησιμοποιούν την καθολική διαμόρφωση και, όσο αυτή η επιλογή είναι ενεργοποιημένη, οι αλλαγές σε αυτήν δεν θα επηρεάζουν τον τρέχοντα χρήστη. Το mod θα επαναφορτωθεί στα προγράμματα που εκτελούνται από τον τρέχοντα χρήστη."
+        confirmOk: "Χρήση ξεχωριστής διαμόρφωσης"
+        delete: "Διαγραφή της διαμόρφωσης του τρέχοντα χρήστη"
+        deleteConfirm: "Είστε βέβαιοι ότι θέλετε να διαγράψετε τη διαμόρφωση του τρέχοντος χρήστη για αυτό το mod; Οι ρυθμίσεις και οι επιλογές του θα χαθούν και θα χρησιμοποιηθεί η καθολική διαμόρφωση."
+        deleteConfirmOk: "Διαγραφή διαμόρφωσης"
     changes:
       title: "Τελευταίες αλλαγές έκδοσης"
       noData: "Η εγκατεστημένη έκδοση είναι πανομοιότυπη με την επιλεγμένη έκδοση."
       splitView: "Διαίρεση προβολής"
-      oldSource: ~
-      newSource: ~
+      oldSource: "Εγκατεστημένος πηγαίος κώδικας"
+      newSource: "Πηγαίος κώδικας προς εγκατάσταση"
       expandLines_one: "Ανάπτυξη μιας κρυφής γραμμής"
       expandLines_other: "Ανάπτυξη {{count}} κρυφών γραμμών"
     external:
-      unlisted: ~
-      viewSubmission: ~
-      switchToCatalog: ~
-      switchTitle: ~
-      switchNote: ~
-      switchOk: ~
-      replaceCatalog: ~
-      replaceCatalogNote: ~
-      replaceExternal: ~
-      replaceExternalNote: ~
+      unlisted: "Αυτό το mod δεν περιλαμβάνεται πλέον στη λίστα. Συνεχίζει να λειτουργεί, αλλά δεν παρέχονται ενημερώσεις για αυτό."
+      viewSubmission: "Δείτε την υποβολή στο GitHub"
+      switchToCatalog: "Εναλλαγή στην έκδοση του καταλόγου"
+      switchTitle: "Εναλλαγή του {{mod}} στην έκδοση του καταλόγου"
+      switchNote: "Ο κατάλογος mod του Windhawk περιλαμβάνει πλέον αυτό το mod. Η έκδοση από τον κατάλογο θα αντικαταστήσει την εξωτερική έκδοση, ενώ οι ρυθμίσεις του mod θα διατηρηθούν."
+      switchOk: "Εναλλαγή"
+      replaceCatalog: "Αντικατάσταση της έκδοσης καταλόγου"
+      replaceCatalogNote: "Η έκδοση αυτού του mod που προέρχεται από τον κατάλογο είναι εγκατεστημένη. Αυτή η έκδοση θα την αντικαταστήσει και οι ρυθμίσεις του mod θα διατηρηθούν."
+      replaceExternal: "Αντικατάσταση της εξωτερικής έκδοσης"
+      replaceExternalNote: "Η εξωτερική έκδοση αυτού του mod είναι εγκατεστημένη. Αυτή η έκδοση θα την αντικαταστήσει και οι ρυθμίσεις του mod θα διατηρηθούν."
   modUpdates:
     bar:
-      message_one: ~
-      message_other: ~
-      openButton: ~
-    title: ~
-    selectAll: ~
+      message_one: "Μία ενημέρωση είναι διαθέσιμη για αυτό το mod"
+      message_other: "Ενημερώσεις είναι διαθέσιμες για {{count}} mods"
+      openButton: "Εμφάνιση ενημερώσεων"
+    title: "Ενημέρωση mods"
+    selectAll: "Επιλογή όλων"
     columns:
-      mod: ~
-      installed: ~
-      new: ~
-    sourceFailed: ~
-    updateButton_one: ~
-    updateButton_other: ~
-    runningStatus: ~
+      mod: "Mod"
+      installed: "Εγκατεστημένο/α"
+      new: "Νέο"
+    sourceFailed: "Δε μπορεί να φορτωθεί η ενημέρωση αυτού του mod"
+    updateButton_one: "Ενημέρωση ενός mod"
+    updateButton_other: "Ενημέρωση {{count}} mods"
+    runningStatus: "Ενημερώνεται το mod {{current}} από τα {{total}}"
     modStatus:
-      updated: ~
-      failed: ~
-      aborted: ~
-    doneTitle: ~
-    doneWithFailuresTitle: ~
-    doneSubtitle: ~
-    abortedTitle: ~
-    abortedSubtitle: ~
-    failedTitle: ~
-    failedSubtitle: ~
+      updated: "Ενημερωμένο"
+      failed: "Αποτυχημένο"
+      aborted: "Δεν ενημερώθηκε"
+    doneTitle: "Η ενημέρωση ολοκληρώθηκε"
+    doneWithFailuresTitle: "Η ενημέρωση τελείωσε με προβλήματα"
+    doneSubtitle: "{{updated}} ενημερώθηκαν, {{failed}} απέτυχαν."
+    abortedTitle: "Οι ενημερώσεις ακυρώθηκαν"
+    abortedSubtitle: "Η ενημέρωση ακυρώθηκε στο {{done}} από {{total}} mods. Τα υπόλοιπα έμειναν ως είχαν."
+    failedTitle: "Η ενημέρωση απέτυχε"
+    failedSubtitle: "Η ενημέρωση δε μπορεί να ολοκληρωθεί. Η κωδικοποίηση ενός mod σε αυτό τον υπολογιστή απαιτεί τα εργαλεία ανάπτυξης, τα οποία δεν είναι εγκατεστημένα.Εγκαταστήστε τα και εκτελέστε ξανά την ενημέρωση."
   modSelection:
-    selected_one: ~
-    selected_other: ~
-    selectMod: ~
-    selectAll: ~
-    clear: ~
-    enableCount_one: ~
-    enableCount_other: ~
-    disableCount_one: ~
-    disableCount_other: ~
-    removeCount_one: ~
-    removeCount_other: ~
-    nothingToEnable: ~
-    nothingToDisable: ~
-    removeConfirm_one: ~
-    removeConfirm_other: ~
-    removeConfirmOk: ~
+    selected_one: "{{count}} mod επιλεγμένα"
+    selected_other: "{{count}} mods επιλεγμένα"
+    selectMod: "Επιλογή {{name}}"
+    selectAll: "Επιλογή όλων"
+    clear: "Διαγραφή επιλογής"
+    enableCount_one: "Ενεργοποίηση {{count}} mod"
+    enableCount_other: "Ενεργοποίση {{count}} mods"
+    disableCount_one: "Απενεργοποίηση {{count}} mod"
+    disableCount_other: "Απενεργοποίηση {{count}} mods"
+    removeCount_one: "Αφαίρεση {{count}} mod"
+    removeCount_other: "Αφαίρεση {{count}} mods"
+    nothingToEnable: "Κανένα από τα επιλεγμένα mods δε μπορεί να ενεργοποιηθεί"
+    nothingToDisable: "Κανένα από τα επιλεγμένα mods δε μπορεί να απενεργοποιηθεί"
+    removeConfirm_one: "Είστε σίγουρος ότι θέλετε να αφαιρεθεί το επιλεγμένο mod ?"
+    removeConfirm_other: "Είστε σίγουρος ότι θέλετε να αφαιρεθούν τα επιλεγμένα {{count}} mods ?"
+    removeConfirmOk: "Αφαίρεση mods"
   modGroups:
-    moveToGroup: ~
-    moveTitle_one: ~
-    moveTitle_other: ~
-    moveOk: ~
-    noGroup: ~
-    newGroup: ~
-    groupName: ~
-    nameTaken: ~
-    selectGroup: ~
-    expandGroup: ~
-    collapseGroup: ~
-    groupActions: ~
-    modCount_one: ~
-    modCount_other: ~
-    empty: ~
-    moveUp: ~
-    moveDown: ~
-    rename: ~
-    renameTitle: ~
-    renameOk: ~
-    delete: ~
-    deleteConfirm_one: ~
-    deleteConfirm_other: ~
-    deleteConfirmEmpty: ~
-    deleteOk: ~
+    moveToGroup: "Μετακίνηση στο γκρουπ"
+    moveTitle_one: "Μετακίνηση ενός στο γκρουπ"
+    moveTitle_other: "Μετακίνηση {{count}} mods σε ένα γκρουπ"
+    moveOk: "Μετακίνηση"
+    noGroup: "Χωρίς γκρουπ"
+    newGroup: "Νέο γκρουπ"
+    groupName: "Όνομα γκρουπ"
+    nameTaken: "Ένα γκρουπ με το ίδιο όνομα υπάρχει ήδη"
+    selectGroup: "Επιλογή {{name}}"
+    expandGroup: "Επέκταση {{name}}"
+    collapseGroup: "Σύμπτυξη {{name}}"
+    groupActions: "Ενέργειες για {{name}}"
+    modCount_one: "{{count}} mod"
+    modCount_other: "{{count}} mods"
+    empty: "Χωρίς mod σε αυτό το γκρουπ"
+    moveUp: "Μετακίνηση γκρουπ πάνω"
+    moveDown: "Μετακίνηση γκρουπ κάτω"
+    rename: "Μετονομασία γκρουπ"
+    renameTitle: "Μετονομασία γκρουπ"
+    renameOk: "Μετονομασία"
+    delete: "Διαγραφή γκρουπ"
+    deleteConfirm_one: "Διαγραφή αυτού του γκρουπ ? Ένα mod θα επανέλθει χωρίς γκρουπ."
+    deleteConfirm_other: "Διαγραφή αυτού του γκρουπ ? {{count}} mods θα επανέλθουν χωρίς γκρουπ."
+    deleteConfirmEmpty: "Διαγραφή αυτού του γκρουπ ?"
+    deleteOk: "Διαγραφή γκρουπ"
   modSearch:
     placeholder: "Αναζήτηση για mods..."
-    placeholderWithHint: ~
-    autoFocus: ~
-    noResults: ~
+    placeholderWithHint: "Αναζήτηση για mods... πατήστε '/' για to focus"
+    autoFocus: "Αυτόματη εστίαση"
+    noResults: "Δεν υπάρχουν mods με τα τρέχοντα φίλτρα"
   home:
-    browse: "Περιήγηση για Mods"
+    browse: "Αναζήτηση για mods"
     filter:
-      enabled: ~
-      disabled: ~
-      updateAvailable: ~
-      clearFilters: ~
+      enabled: "Ενεργοποιημένα mods"
+      disabled: "Απενεργοποιημένα mods"
+      updateAvailable: "Mods με διαθέσιμη ενημέρωση"
+      clearFilters: "Διαγραφή φίλτρων"
     installedMods:
-      title: "Εγκατεστημένα Mods"
-      noMods: "Δεν έχουν εγκατασταθεί mods"
+      title: "Εγκατεστημένα mods"
+      noMods: "Δεν υπάρχουν εγκατεστημένα mods"
       grid:
-        name: ~
-        description: ~
-        author: ~
-        version: ~
-        status: ~
+        name: "Όνομα"
+        description: "Περιγραφή"
+        author: "Εκδότης"
+        version: "Έκδοση"
+        status: "Κατάσταση"
     featuredMods:
-      title: "Αναβαθμισμένα Mods"
-      noMods: "Δεν υπάρχουν αναβαθμισμένα mods που να μην έχουν εγκατασταθεί ακόμα"
-      explore: "Εξερεύνηση άλλων Mods"
+      title: "Προβεβλημένα mods"
+      noMods: "Δεν υπάρχουν προβεβλημένα mods που δεν έχουν εγκατασταθεί ακόμη"
+      explore: "Εξερευνήστε άλλα mods"
   explore:
     search:
-      popularAndTopRated: "Δημοφιλής και κορυφαία βαθμολογία"
-      trending: ~
-      popular: "Δημοφιλία"
-      topRated: "Κορυφαία βαθμολογία"
-      newest: "Νεότερο"
-      lastUpdated: "Τελευταία ενημέρωση"
+      popularAndTopRated: "Δημοφιλή και με κορυφαία βαθμολογία"
+      trending: "Trending"
+      popular: "Δημοφιλή"
+      topRated: "Με κορυφαία βαθμολογία"
+      newest: "Νεότερα"
+      lastUpdated: "Ενημερώθηκαν τελευταία"
       alphabeticalOrder: "Αλφαβητική σειρά"
     filter:
-      installationStatus: ~
-      installed: ~
-      notInstalled: ~
+      installationStatus: "Κατάσταση εγκατάστασης"
+      installed: "Εγκατεστημένα"
+      notInstalled: "Μη εγκατεστημένα"
       source:
-        title: ~
-        catalog: ~
-        external: ~
-      author: ~
-      process: ~
-      showMore: ~
-      clearFilters: ~
-    externalCatalogError: ~
+        title: "Πηγή"
+        catalog: "Κατάλογος"
+        external: "Εξωτερικά"
+      author: "Εκδότης author"
+      process: "Διαδικασία στόχος"
+      showMore: "Περισσότερα..."
+      clearFilters: "Καθαρισμός φίλτρων"
+    externalCatalogError: "Εξωτερικά mods δε μπορούν να φορτωθούν. Μόνο τα mods καταλόγου είναι στη λίστα."
   settings:
     language:
-      title: "Γλώσσα"
-      description: "Επιλέξτε τη γλώσσα εμφάνισης που προτιμάτε για το Windhawk."
-      contribute: "<0>Συνεισφέρετε σε μια νέα μετάφραση</0>."
-      credits: "Ελληνική μετάφραση από <0>Σπύρος Κρικέλης-Βόλος</0>."
-      creditsLink: "E-mail:skrikelis@sch.gr"
+      title: "Γλώασα"
+      description: "Επιλέξτε την προεπιλεγμένη γλώσσα για το Windhawk."
+      contribute: "<0>Προσθέστε μία νέα μετάφραση</0>."
+      credits: "Μετάφραση στα Αγγλικά από τον <0>John Smith</0>."
+      creditsLink: "mailto:john.smith@example.com"
     theme:
-      title: ~
-      description: ~
-      dark: ~
-      light: ~
-      system: ~
+      title: "Θέμα"
+      description: "Επιλέξτε ένα φωτεινό ή σκοτεινό χρώμα, ή ακολουθήστε την ρύθμιση του συστήματος."
+      dark: "Σκοτεινό"
+      light: "Φωτεινό"
+      system: "Σύστημα"
     updates:
       title: "Έλεγχος για ενημερώσεις"
-      description: "Ελέγχετε περιοδικά για νέες εκδόσεις του Windhawk και των εγκατεστημένων mods."
+      description: "Αυτόματος έλεγχος και ειδοποίηση για νέες εκδόσεις του Windhawk και των εγκατεστημένων mods."
     runAtStartup:
-      title: ~
-      description: ~
-      replaceTitle: ~
-      replaceDescription: ~
-      replaceQuestion: ~
-      replaceOk: ~
+      title: "Εκτέλεση κατά την εκκίνηση"
+      description: "Εκκίνηση του Windhawk στο παρασκήνιο κατά την είσοδό σας στα Windows. Σε αντίθεση με τις άλλες επιλογές της φορητής έκδοσης, αυτή δεν αποθηκεύεται στον φάκελο του Windhawk: δημιουργεί μία συντόμευση στον φάκελο Εκκίνησης των Windows."
+      replaceTitle: "Αντικατάσταση της συντόμευσης εκκίνησης ?"
+      replaceDescription: "Ο φάκελος εκκίνησης των Windows έχει ήδη μία συντόμευση του Windhawk, και ξεκινά ένα διαφορετικό αρχείο."
+      replaceQuestion: "Αντικατάσταση αυτής με μία συντόμευση που να ξεκινά αυτό το αντίγραφο του Windhawk ?"
+      replaceOk: "Αντικατάσταση"
     devMode:
       title: "Λειτουργία προγραμματιστή"
       description: "Εμφάνιση ενεργειών για προγραμματιστές, όπως δημιουργία και τροποποίηση mods."
     showExternalMods:
-      title: ~
-      description: ~
-      warningTitle: ~
-      warningNotReviewed: ~
-      warningRisk: ~
-      warningResponsibility: ~
-      warningOk: ~
+      title: "Εμφάνιση εξωτερικών mods (πειραματικό)"
+      description: "Εμφάνιση των mods που περιμένουν αξιολόγηση στον κατάλογο των mods."
+      warningTitle: "Εμφάνιση των mods που δεν έχουν καμία αξιολόγηση ?"
+      warningNotReviewed: "Τα εξωτερικά mods έχουν υποβληθεί στο Windhawk και περιμένουν για αξιολόγηση. Κανείς δεν έχει αξιολογήσει τον κώδικά τους."
+      warningRisk: "Ένα mod τρέχει μέσα σε άλλα προγράμματα με τα δικαιώματά σας, και μπορούν να κάνουν οτιδήποτε μπορούν."
+      warningResponsibility: "Είστε υπεύθυνος για οποιοδήποτε εξωτερικό mod εγκαθιστάτε. Εγκαταστήστε μόνο mods εκδοτών που εμπιστεύεστε με τον υπολογιστή σας."
+      warningOk: "Εμφάνιση εξωτερικών mods."
     advancedSettings: "Ρυθμίσεις για προχωρημένους"
     hideTrayIcon:
       title: "Απόκρυψη εικονιδίου παρασκηνίου"
       description: "Θα πρέπει να απενεργοποιήσετε αυτήν την επιλογή για να βγείτε από το Windhawk."
     alwaysCompileModsLocally:
-      title: ~
-      description: ~
+      title: "Αποθήκευση των mods πάντα τοπικά"
+      description: "Από προεπιλογή, το Windhawk κατεβάζει προ-κωδικοποιημένα δυαδικά mods από τον server του Windhawk όταν είναι διαθέσιμα. Ενεργοποιήστε αυτή την επιλογή για να γίνεται η κωδικοποίηση πάντα τοπικά."
     requireElevation:
       title: "Απαιτείται κλιμάκωση UAC για τη λειτουργία του Windhawk"
       description: "Το Windhawk απαιτεί δικαιώματα διαχειριστή, αλλά για έναν υπολογιστή ενός χρήστη, η λήψη της προτροπής UAC κάθε φορά μπορεί να είναι ενοχλητική, οπότε ο Windhawk το παρακάμπτει. Ενεργοποιήστε αυτήν την επιλογή για να απαιτείται κλμάκωση UAC για την εκτέλεση του Windhawk."
@@ -558,8 +558,8 @@ app:
       title: "Να μην εμφανίζεται αυτόματα το παράθυρο διαλόγου της εργαλειοθήκης"
       description: "Από προεπιλογή, το Windhawk εμφανίζει αυτόματα το παράθυρο διαλόγου της εργαλειοθήκης όταν εντοπίζει ότι η γραμμή εργασιών δεν είναι προσβάσιμη, είτε λόγω αστάθειας του συστήματος είτε για άλλο λόγο. Το παράθυρο διαλόγου εργαλειοθήκης επιτρέπει την έξοδο από το Windhawk, τη μετάβαση σε ασφαλή λειτουργία και να κάνει άλλες παρεμβάσεις. Ο διάλογος της εργαλειοθήκης μπορεί επίσης να εμφανιστεί με τη συντόμευση πληκτρολογίου Ctrl+Win+W."
     disableToolkitHotkey:
-      title: ~
-      description: ~
+      title: "Απενεργοποίηση της συντόμευσης πληκτρολογίου για το παράθυρο διαλόγου των εργαλείων"
+      description: "Από προεπιλογή, το παράθυρο διαλόγου της εργαλειοθήκης μπορεί να εμφανιστεί με τη συντόμευση Ctrl+Win+W. Ενεργοποιήστε αυτή την επιλογή για να αφήσετε τη συντόμευση απενεργοποιημένη, για παράδειγμα εάν έρχεται σε διένεξη με άλλο πρόγραμμα."
     modInitDialogDelay:
       title: "Καθυστέρηση διαλόγου προετοιμασίας Mod"
       description: "Όριο χιλιοστών του δευτερολέπτου αναμονής πριν εμφανιστεί το παράθυρο διαλόγου προόδου για την προετοιμασία του mod."
@@ -567,10 +567,10 @@ app:
       title: "Πιο σύνθετες ρυθμίσεις"
       restartNotice: "Το Windhawk θα επανεκκινηθεί για να εφαρμοστούν οι ρυθμίσεις."
       saveButton: "Αποθήκευση και επανεκκίνηση του Windhawk"
-      unsavedChangesTitle: ~
-      unsavedChangesMessage: ~
-      unsavedChangesLeave: ~
-      unsavedChangesStay: ~
+      unsavedChangesTitle: "Μη αποθηκευμένες ρυθμίσεις"
+      unsavedChangesMessage: "Έχετε μη αποθηκευμένες ρυθμίσεις. Θέλετε σίγουρα να τις απορρίψετε ?"
+      unsavedChangesLeave: "Απόρριψη αλλαγών"
+      unsavedChangesStay: "Συνέχεια επεξεργασίας"
     loggingVerbosity:
       appLoggingTitle: "Βελτίωση καταγραφής του Windhawk"
       engineLoggingTitle: "Λεπτομέρειες καταγραφής κινητήρα Windhawk"
@@ -592,71 +592,71 @@ app:
       processListPlaceholder: "Ονόματα/διαδρομές διεργασίας, ανά μία γραμμή, για παράδειγμα:"
       invalidCharactersWarning: "Η λίστα διεργασιών περιέχει μη έγκυρους χαρακτήρες που θα αφαιρεθούν: {{invalidCharacters}}"
     userData:
-      title: ~
-      description: ~
-      exportAction: ~
-      importAction: ~
-      appSettings: ~
-      notInArchive: ~
-      mods: ~
-      settings: ~
-      config: ~
-      applyToAll: ~
-      noMods: ~
-      local: ~
-      external: ~
-      alreadyInstalled: ~
+      title: "Αντίγραφο ασφαλείας και επαναφορά"
+      description: "Δημιουργήστε αντίγραφο ασφαλείας των ρυθμίσεων σας στο Windhawk —τις ρυθμίσεις της εφαρμογής και τα mods σας, μαζί με τις ρυθμίσεις και τη διαμόρφωση του κάθε mod— σε ένα αρχείο, ή επαναφέρετέ την από ένα τέτοιο αρχείο."
+      exportAction: "Εξαγωγή..."
+      importAction: "Εισαγωγή..."
+      appSettings: "Ρυθμίσεις εφαρμογής"
+      notInArchive: "Όχι σε αυτό το αρχείο"
+      mods: "mods"
+      settings: "Ρυθμίσεις"
+      config: "Διαμόρφωση"
+      applyToAll: "Εφαρμογή σε όλα"
+      noMods: "Χωρίς mod για συμπερίληψη"
+      local: "Τοπικά"
+      external: "Εξωτερικά"
+      alreadyInstalled: "Ήδη εγκατεστημένο – η εισαγωγή του αντικαθιστά τις τρέχουσες ρυθμίσεις και τη διαμόρφωσή του: τα επιλεγμένα στοιχεία λαμβάνουν τις τιμές από το αρχείο, ενώ τα μη επιλεγμένα στοιχεία επανέρχονται στις προεπιλογές του mod."
       export:
-        title: ~
-        description: ~
-        exportButton: ~
-        doneButton: ~
-        doneTitle: ~
-        doneSubtitle: ~
-        warningsTitle: ~
-        offlineTitle: ~
-        offlineDescription: ~
+        title: "Εξαγωγή δεδομένων χρήστη"
+        description: "Επιλέξτε τι θα συμπεριλάβετε. Για κάθε mod, οι Ρυθμίσεις είναι οι ρυθμιζόμενες επιλογές του, της και η Διαμόρφωση είναι η ενεργοποιημένη κατάσταση του και οι επιλογές για προχωρημένους, όπως οι προσαρμοσμένες λίστες συμπερίληψης/εξαίρεσης διεργασιών και η καταγραφή εντοπισμού σφαλμάτων."
+        exportButton: "Εξαγωγή"
+        doneButton: "Έγινε"
+        doneTitle: "Η εξαγωγή ολοκληρώθηκε"
+        doneSubtitle: "Οι ρυθμίσεις σας αποθηκεύτηκαν στο επιλεγμένο αρχείο"
+        warningsTitle: "Μερικά δεδομένα αγνοήθηκαν"
+        offlineTitle: "Ενσωμάτωση πηγής για επαναφορά εκτός σύνδεσης"
+        offlineDescription: "Συμπεριλάβετε την πηγή κάθε mod στο αρχείο, ώστε να είναι δυνατή η επαναφορά του χωρίς σύνδεση στο διαδίκτυο. Αυτό οδηγεί σε μεγαλύτερο μέγεθος αρχείου. Τα τοπικά mods ενσωματώνονται πάντα."
       importSource:
-        description: ~
-        fileOption: ~
-        textOption: ~
-        textPlaceholder: ~
-        browseButton: ~
-        continueButton: ~
+        description: "Επιλέξτε ένα αντίγραφο ασφαλείας για εισαγωγή."
+        fileOption: "Από ένα αρχείο αντιγράφου ασφαλείας"
+        textOption: "Από κείμενο"
+        textPlaceholder: "Επικολλήστε τα περιεχόμενα του αντιγράφου ασφαλείας εδώ"
+        browseButton: "Αναζήτηση"
+        continueButton: "Συνέχεια"
       import:
-        title: ~
-        trustTitle: ~
-        trustDescription: ~
-        importButton: ~
-        overwriteWarning_one: ~
-        overwriteWarning_other: ~
-        installedUnknownWarning: ~
-        noPrecompiledTitle: ~
-        noPrecompiledDescription: ~
+        title: "Εισαγωγή δεδομένων χρήστη"
+        trustTitle: "Προχωρήστε με προσοχή"
+        trustDescription: "Η εισαγωγή εγκαθιστά και εκτελεί κάθε mod που περιέχεται σε αυτό το αρχείο στον υπολογιστή σας, ακριβώς όπως αν τα εγκαθιστούσατε εσείς οι ίδιοι. Τα κακόβουλα mods ενδέχεται να προκαλέσουν βλάβη στον υπολογιστή σας ή να παραβιάσουν το απόρρητό σας· γι' αυτό, να εισάγετε μόνο αρχεία που εμπιστεύεστε."
+        importButton: "Εισαγωγή"
+        overwriteWarning_one: "Ένα επιλεγμένο mod είναι ήδη εγκατεστημένο και θα αντικατασταθεί"
+        overwriteWarning_other: "{{count}} επιλεγμένο/α mod/s είναι ήδη εγκατεστημένο/α και θα αντικατασταθεί/ουν"
+        installedUnknownWarning: "Δεν ήταν δυνατός ο έλεγχος του ποια mods είναι ήδη εγκατεστημένα, επομένως ορισμένα ενδέχεται να αντικατασταθούν χωρίς προειδοποίηση."
+        noPrecompiledTitle: "Κωδικοποίηση των mods τοπικά"
+        noPrecompiledDescription: "Κάνει μεταγλώττιση κάθε mod τοπικά, αντί να κατεβάζει μια προ-κωδικοποιημένη δομή."
         network:
-          none: ~
-          source: ~
-          precompiled: ~
-          sourceAndPrecompiled: ~
-        runningStatus: ~
-        compilingFor: ~
+          none: "Η εισαγωγή δεν απαιτεί σύνδεση στο internet"
+          source: "H εισαγωγή απαιτεί σύνδεση στο internet για το κατέβασμα του πηγαίου κώδικα"
+          precompiled: "H εισαγωγή απαιτεί σύνδεση στο internet για το κατέβασμα των μεταφρασμένων δυαδικών mod/s"
+          sourceAndPrecompiled: "H εισαγωγή απαιτεί σύνδεση στο internet για το κατέβασμα του πηγαίου κώδικα mod/s και την προ-κωδικοποίηση τα δυαδικά των mods"
+        runningStatus: "Εισαγωγή mod {{current}} από {{total}}"
+        compilingFor: "Κωδικοποίηση {{mod}} για {{target}}..."
         modStatus:
-          installed: ~
-          skipped: ~
-          aborted: ~
-          failed: ~
+          installed: "Εγκατεστημένο"
+          skipped: "Αγνοημένο"
+          aborted: "Ακυρωμένο"
+          failed: "Αποτυχημένο"
         appSettingsStatus:
-          pending: ~
-          applying: ~
-          applied: ~
-          aborted: ~
-        doneTitle: ~
-        doneWithFailuresTitle: ~
-        doneSubtitle: ~
-        abortedTitle: ~
-        abortedSubtitle: ~
-        failedTitle: ~
-        failedSubtitle: ~
+          pending: "σε εκκρεμότητα:"
+          applying: "εφαρμόζεται:"
+          applied: "εφαρμόστηκε:"
+          aborted: "ακυρώθηκε:"
+        doneTitle: "Η εισαγωγή ολοκληρώθηκε"
+        doneWithFailuresTitle: "Η εισαγωγή ολοκληρώθηκε με προβλήματα"
+        doneSubtitle: "{{installed}} εγκαταστάθηκαν, {{skipped}} αγνοήθηκαν, {{failed}} απέτυχαν."
+        abortedTitle: "Η εισαγωγή ακυρώθηκε"
+        abortedSubtitle: "Η εισαγωγή ακυρώθηκε μετά από {{done}} των {{total}} mods. Τα υπόλοιπα δεν εισήχθησαν. Οτιδήποτε ήδη εγκατεστημένο διατηρήθηκε."
+        failedTitle: "Η εισαγωγή απέτυχε"
+        failedSubtitle: "Η εισαγωγή δε μπόρεσε να ολοκληρωθεί. Δείτε τα σφάλματα για πληροφορίες."
   about:
     title: "Windhawk v{{version}}"
     beta: "beta"
@@ -665,22 +665,22 @@ app:
     update:
       title: "Υπάρχει διαθέσιμη ενημέρωση"
       subtitle: "Εξετάστε το ενδεχόμενο να ενημερώσετε το Windhawk για να λάβετε τις πιο πρόσφατες δυνατότητες και διορθώσεις σφαλμάτων"
-      changelogButton: ~
+      changelogButton: "Καταγραφή αλλαγών"
       modal:
-        title: ~
-        downloading: ~
-        installing: ~
-        installingNote: ~
-        failed: ~
+        title: "Το Windhawk ενημερώνεται"
+        downloading: "Κατέβασμα ενημέρωσης..."
+        installing: "Εγκατάσταση ενημέρωσης..."
+        installingNote: "Το Windhawk θα επανεκκινηθεί αυτόματα όταν τελειώσει η ενημέρωση."
+        failed: "Η ενημέρωση απέτυχε"
     changelog:
-      title: ~
+      title: "Τι νέο υπάρχει στο Windhawk"
     links:
       title: "Συνδέσεις"
       homepage: "Αρχική σελίδα"
       documentation: "Τεκμηρίωση"
     builtWith:
       title: "Δομημένο με"
-      tauri: ~
+      tauri: "Ένα πλαίσιο για τη δημιουργία μικρών, γρήγορων εφαρμογών με web frontend"
       vscodium: "Μια διανομή βάσει κοινότητας του επεξεργαστή VSCode της Microsoft"
       llvmMingw: "Μια αλυσίδα εργαλείων mingw-w64 που βασίζεται στο LLVM/Clang/LLD"
       minHook: "Η ελαχιστοποιημένη βιβλιοθήκη σύνδεσης API για Windows"
@@ -689,25 +689,25 @@ app:
     title: "Εγκατάσταση {{mod}}"
     warningTitle: "Προχωρήστε με προσοχή"
     warningDescription: "Κακόβουλα mods μπορεί να βλάψουν τον υπολογιστή σας ή να παραβιάσουν το απόρρητό σας. Εγκαταστήστε mods μόνο από συγγραφείς που εμπιστεύεστε."
-    externalWarningTitle: ~
-    externalWarningDescription: ~
-    externalViewSubmission: ~
+    externalWarningTitle: "Κανείς δεν έχει αξιολογήσει ακόμη αυτό το mod"
+    externalWarningDescription: "Πρόκειται για εξωτερικό mod: υποβλήθηκε στο Windhawk και αναμένει έλεγχο. Η εγκατάστασή του αποτελεί δική σας ευθύνη."
+    externalViewSubmission: "<0>Δείτε την υποβολή στο GitHub</0>."
     verified: "επαληθεύτηκε"
     verifiedTooltip: "Επαληθεύσαμε ότι αυτό το προφίλ ανήκει στον συγγραφέα του mod, αλλά σημειώστε ότι <0>η επαλήθευση</0> δεν είναι <0>εμπιστοσύνης</0>. Βεβαιωθείτε ότι εμπιστεύεστε τον συγγραφέα του mod ή ελέγξτε προσεκτικά τον πηγαίο κώδικα πριν από την εγκατάσταση"
     acceptButton: "Αποδοχή κινδύνου και εγκατάσταση"
-    externalAcceptButton: ~
+    externalAcceptButton: "Εγκατάσταση με δικό σας ρίσκο"
   createNewModButton:
     title: "Δημιουργήστε ένα νέο Mod"
   devTools:
     install:
-      description: ~
-      installButton: ~
+      description: "Τα εργαλεία ανάπτυξης δεν είναι εγκατεστημένα. Εγκαταστήστε τα για να δημιουργήσετε, να επεξεργαστείτε και να δημιουργήσετε παραλλαγές (forks) των mods."
+      installButton: "Εγκατάσταση των εργαλείων ανάπτυξης"
       modal:
-        title: ~
-        downloading: ~
-        installing: ~
-        installingNote: ~
-        failed: ~
+        title: "Απαιτούνται εργαλεία ανάπτυξης"
+        downloading: "Κατέβασμα των εργαλείων ανάπτυξης..."
+        installing: "Εγκατάσταση των εργαλείων ανάπτυξης..."
+        installingNote: "Το Windhawk θα επανεκκινηθεί αυτόματα όταν ολοκληρωθεί η εγκατάσταση."
+        failed: "Η εγκατάσταση απέτυχε"
   devModeAction:
     message: "Η δημιουργία και η τροποποίηση mods απαιτεί κάποια γνώση C/C++ ανάπτυξης για Windows. Εάν δεν είστε σίγουροι τι σημαίνει αυτό, ίσως αυτές οι επιλογές δεν είναι για εσάς."
     hideOptionsCheckbox: "Απόκρυψη όλων των επιλογών που σχετίζονται με την ανάπτυξη"
@@ -727,10 +727,10 @@ app:
     notCompiled: "Το Mod πρέπει να μεταγλωττιστεί"
     compile: "Μεταγλώττιση Mod"
     compilationFailed: "Η συλλογή απέτυχε"
-    stopCompilation: ~
+    stopCompilation: "Διακοπή κωδικοποίησης"
     preview: "Προεπισκόπηση Mod"
     showLogOutput: "Εμφάνιση εξόδου καταγραφής"
-    remove: ~
+    remove: "Διαγραφή mod"
     exit: "Έξοδος από τη λειτουργία επεξεργασίας"
     exitConfirmation: "Οι αλλαγές από την τελευταία επιτυχημένη συλλογή θα χαθούν"
     exitButtonOk: "Εξοδος"
@@ -739,44 +739,44 @@ app:
     appHeader:
       mods: ~
       links: "Συνδέσεις"
-      language: ~
-      toggleTheme: ~
+      language: "Γλώσσα"
+      toggleTheme: "Εναλλαγή φωτεινού/σκοτεινού θέματος"
       contributeTranslation: "Συνεισφέρετε σε μια νέα μετάφραση"
     home:
       tagline: "Η αγορά προσαρμογής για Windows και προγράμματα"
-      getInvolved: ~
-      joinDiscord: ~
-      discussWindhawk: ~
-      discussMods: ~
-      browseLinks: ~
-      highlights: ~
-      robust: ~
-      robustDescription: ~
-      simple: ~
-      simpleDescription: ~
-      transparent: ~
-      transparentDescription: ~
+      getInvolved: "Συμμετέχετε"
+      joinDiscord: "Γίνε μέλος της κοινότητας του Windhawk στο Discord"
+      discussWindhawk: "Συζητήστε για το Windhawk στο GitHub Discussions"
+      discussMods: "Συζητήστε για τα mods του Windhawk στο GitHub Discussions"
+      browseLinks: "Αναζήτηση άλλων χρήσιμων συνδέσμων"
+      highlights: "Σημαντικά χαρακτηριστικά"
+      robust: "Αξιοπιστία"
+      robustDescription: "Η σταθερότητα και οι επιδόσεις αποτελούν ύψιστη προτεραιότητα για το Windhawk. Σχεδιάστηκε ώστε να εκτελείται συνεχώς στο παρασκήνιο, χωρίς να επηρεάζει αισθητά τη λειτουργία του συστήματος."
+      simple: "Απλότητα"
+      simpleDescription: "Δεν χρειάζεται να είστε εξπέρ των υπολογιστών για να χρησιμοποιήσετε το Windhawk, μπορεί να το κάνει οποιοσδήποτε.. Μπορείτε να εγκαταστήσετε προηγμένα mods με ελάχιστα κλικ και να τα προσαρμόσετε μέσω φιλικών προς τον χρήστη επιλογών."
+      transparent: "Διαφάνεια"
+      transparentDescription: "Τα mods που προσφέρει το Windhawk δεν αποτελούν «μαύρα κουτιά». Κάθε mod διατίθεται σε μορφή πηγαίου κώδικα, τον οποίο μπορείτε να ελέγξετε για να βεβαιωθείτε ότι το mod εκτελεί ακριβώς ό,τι υπόσχεται."
     modDetails:
-      getWindhawk: ~
-      openInWindhawk: ~
-      notInstalled: ~
+      getWindhawk: "Πάρτε το Windhawk για εγκατάσταση αυτού του mod"
+      openInWindhawk: "Ανοιχτό στο Windhawk"
+      notInstalled: "Φαίνεται ότι το Windhawk δεν έχει εγκατασταθεί. <0>Πάρτε το Windhawk</0> για να εγκαταστήσετε αυτό το mod."
     links:
-      news: ~
-      windhawkNews: ~
-      windhawkChangelog: ~
-      community: ~
-      discord: ~
-      windhawkDiscussions: ~
-      modsDiscussions: ~
-      documentation: ~
-      creatingNewMod: ~
-      otherTopics: ~
-      feedback: ~
-      reportIssue: ~
-      contactRamenSoftware: ~
+      news: "Νέα"
+      windhawkNews: "Νέα Windhawk - Ramen Software"
+      windhawkChangelog: "Καταγραφή αλλαγών Windhawk"
+      community: "Κοινότητα"
+      discord: "Discord"
+      windhawkDiscussions: "Windhawk - GitHub Discussions"
+      modsDiscussions: "Windhawk Mods - GitHub Discussions"
+      documentation: "Τεκμηρίωση"
+      creatingNewMod: "Δημιουργώντας ένα Νέο Mod"
+      otherTopics: "Άλλα Θέματα"
+      feedback: "Feedback"
+      reportIssue: "Αναφέρετε ένα Πρόβλημα"
+      contactRamenSoftware: "Επικοινωνία με την Ramen Software"
     download:
-      title: ~
-      newVersionAvailable: ~
-      whatsNew: ~
+      title: "Ενημέρωση Windhawk"
+      newVersionAvailable: "Μία νέα έκδοση του Windhawk είναι διαθεέσιμη"
+      whatsNew: "Τι νέο υπάρχει"
     footer:
-      copyright: ~
+      copyright: "Copyright"
