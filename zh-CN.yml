@@ -665,7 +665,7 @@ app:
       homepage: "主页"
       documentation: "文档"
     builtWith:
-      title: "使用以下项目"
+      title: "使用的项目"
       tauri: "用于构建轻量、快速应用的框架，前端采用 Web 技术"
       vscodium: "由社区维护的微软 VS Code 编辑器发行版"
       llvmMingw: "基于 LLVM/Clang/LLD 的 mingw-w64 工具链"
