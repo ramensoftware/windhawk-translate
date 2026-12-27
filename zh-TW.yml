@@ -131,7 +131,7 @@ app:
     edit: "編輯"
     fork: "建立副本"
     remove: "移除"
-    removeConfirm: "您確定要移除此模組嗎？"
+    removeConfirm: "確定要移除此模組嗎？"
     removeConfirmOk: "移除模組"
     donate: "贊助"
     notCompiled: "模組需要編譯"
@@ -664,7 +664,7 @@ app:
       homepage: "首頁"
       documentation: "說明文件"
     builtWith:
-      title: "使用以下專案"
+      title: "使用的專案"
       tauri: "用於建置輕巧、快速應用程式的框架，前端採用 Web 技術"
       vscodium: "由社群維護的 Microsoft VS Code 編輯器發行版"
       llvmMingw: "基於 LLVM/Clang/LLD 的 mingw-w64 工具鏈"
