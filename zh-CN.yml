@@ -369,7 +369,7 @@ app:
         confirmDescriptionOthers: "其他用户将继续使用全局配置。启用期间，全局配置的变更不会影响当前用户。Windhawk 会在当前用户正在运行的程序中重新加载此模组。"
         confirmOk: "使用独立配置"
         delete: "删除当前用户的配置"
-        deleteConfirm: "确定要删除当前用户对此模组的配置吗？该用户的设置和选项将被清除，之后将使用全局配置。"
+        deleteConfirm: "确定要删除当前用户对此模组的配置吗？该配置中的设置和选项将被清除，之后将使用全局配置。"
         deleteConfirmOk: "删除配置"
     changes:
       title: "源代码差异"
@@ -666,7 +666,7 @@ app:
       documentation: "文档"
     builtWith:
       title: "使用以下项目"
-      tauri: "用于构建轻量、快速的 Web 前端应用的框架"
+      tauri: "用于构建轻量、快速应用的框架，前端采用 Web 技术"
       vscodium: "由社区维护的微软 VS Code 编辑器发行版"
       llvmMingw: "基于 LLVM/Clang/LLD 的 mingw-w64 工具链"
       minHook: "适用于 Windows 的精简 API 钩子库"
