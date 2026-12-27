@@ -214,7 +214,7 @@ app:
         tooltip:
           targets: "目標處理程序"
           excluded: "排除項目"
-          customListsNote: "此模組已自訂處理程序的包含清單或排除清單（在「進階」分頁中設定）"
+          customListsNote: "已為此模組自訂處理程序包含清單或排除清單（在「進階」分頁中設定）"
           patternsMatchCriticalSystemProcessesNote: "此模組也會使用包含清單中的萬用字元比對關鍵系統處理程序（在「進階」分頁中設定）"
     userConfig:
       label: "使用者組態"
@@ -359,7 +359,7 @@ app:
         description: "忽略模組內建的處理程序包含與排除清單，只使用上方的自訂清單。"
       patternsMatchCriticalSystemProcesses:
         title: "允許使用包含清單中的萬用字元比對關鍵系統處理程序"
-        description: "依預設，只有在包含清單中直接指定關鍵系統處理程序且不使用萬用字元時，Windhawk 才會在該處理程序中載入模組。例如，請輸入 <0>critical.exe</0>。只輸入 <0>*</0> 或 <0>*.exe</0> 不會生效。關鍵系統處理程序的詳細資訊請參閱<1>說明文件</1>。"
+        description: "依預設，只有在包含清單中直接指定關鍵系統處理程序且不使用萬用字元時，Windhawk 才會在該處理程序中載入模組。例如，應寫成 <0>critical.exe</0>，而不能只寫 <0>*</0> 或 <0>*.exe</0>。關鍵系統處理程序的詳細資訊請參閱<1>說明文件</1>。"
       userScope:
         title: "為目前使用者啟用獨立組態"
         description: "開啟後，可為目前的 Windows 使用者單獨調整模組設定、啟用狀態及此分頁上的其他選項，不影響其他使用者。"
@@ -369,7 +369,7 @@ app:
         confirmDescriptionOthers: "其他使用者會繼續使用全域組態。啟用此選項期間，全域組態的變更不會影響目前的使用者。Windhawk 會在目前使用者正在執行的程式中重新載入此模組。"
         confirmOk: "使用獨立組態"
         delete: "刪除目前使用者的組態"
-        deleteConfirm: "確定要刪除目前使用者在此模組中的組態嗎？該使用者的設定和選項將會遺失，之後將使用全域組態。"
+        deleteConfirm: "確定要刪除目前使用者在此模組中的組態嗎？這份組態中的設定和選項將會遺失，之後將使用全域組態。"
         deleteConfirmOk: "刪除組態"
     changes:
       title: "原始碼差異"
@@ -445,7 +445,7 @@ app:
     renameTitle: "重新命名群組"
     renameOk: "重新命名"
     delete: "刪除群組"
-    deleteConfirm_other: "要刪除此群組嗎？其中的 {{count}} 個模組將回到「未分組」。"
+    deleteConfirm_other: "要刪除此群組嗎？其中的 {{count}} 個模組將恢復為未分組狀態。"
     deleteConfirmEmpty: "要刪除此群組嗎？"
     deleteOk: "刪除群組"
   modSearch:
@@ -533,10 +533,10 @@ app:
     advancedSettings: "進階設定"
     hideTrayIcon:
       title: "隱藏系統匣圖示"
-      description: "若要從系統匣結束 Windhawk，請先關閉這個選項。"
+      description: "若要從系統匣結束 Windhawk，請先停用此選項。"
     alwaysCompileModsLocally:
       title: "一律在本機編譯模組"
-      description: "如果 Windhawk 伺服器上有預先編譯好的模組二進位檔，Windhawk 預設會下載這些檔案。開啟這個選項後，所有模組都會改在本機編譯。"
+      description: "如果 Windhawk 伺服器上有預先編譯好的模組二進位檔，Windhawk 預設會下載這些檔案。啟用此選項後，所有模組都會改在本機編譯。"
     requireElevation:
       title: "執行 Windhawk 時透過 UAC 要求提升權限"
       description: "Windhawk 需要系統管理員權限才能執行。在單一使用者的電腦上，每次啟動都顯示「使用者帳戶控制」（UAC）提示可能會造成困擾，因此 Windhawk 預設會略過該提示。啟用此選項後，執行 Windhawk 時必須透過 UAC 提升權限。"
@@ -665,7 +665,7 @@ app:
       documentation: "說明文件"
     builtWith:
       title: "使用以下專案"
-      tauri: "用於建置輕巧、快速的 Web 前端應用程式的框架"
+      tauri: "用於建置輕巧、快速應用程式的框架，前端採用 Web 技術"
       vscodium: "由社群維護的 Microsoft VS Code 編輯器發行版"
       llvmMingw: "基於 LLVM/Clang/LLD 的 mingw-w64 工具鏈"
       minHook: "精簡的 Windows API 攔截程式庫"
@@ -673,9 +673,9 @@ app:
   installModal:
     title: "安裝 {{mod}}"
     warningTitle: "請謹慎操作"
-    warningDescription: "惡意模組可能會損害您的電腦或侵犯您的隱私權。請只安裝您信任的作者編寫的模組。"
+    warningDescription: "惡意模組可能會損害您的電腦或侵犯您的隱私權。請只安裝您信任的作者所撰寫的模組。"
     externalWarningTitle: "此模組尚未經過審核"
-    externalWarningDescription: "這個外部模組已送交 Windhawk，正等待審核。安裝此模組的風險由您自行承擔。"
+    externalWarningDescription: "這個外部模組已提交至 Windhawk，正在等待審核。安裝此模組的風險由您自行承擔。"
     externalViewSubmission: "<0>在 GitHub 上檢視提交內容</0>。"
     verified: "已驗證"
     verifiedTooltip: "我們已確認這個帳號屬於模組作者，但<0>已驗證</0>不代表<0>值得信任</0>。安裝前，請確認您信任模組作者，或仔細檢查原始碼。"
