@@ -211,11 +211,11 @@ app:
       lastUpdated: "Ενημερώθηκε τελευταία"
       processes:
         all: "Όλες οι διαδικασίες"
-        allBut: "Όλα , εκτός από {{list}}"
-        except: "{{included}} εκτός {{excluded}}"
+        allBut: "Όλες, εκτός από {{list}}"
+        except: "{{included}} εκτός από {{excluded}}"
         tooltip:
           targets: "Στοχευμένες διαδικασίες"
-          excluded: "Εξαιρείται"
+          excluded: "Εξαιρούνται"
           customListsNote: "Έχουν οριστεί προσαρμοσμένες λίστες συμπερίληψης/εξαίρεσης διεργασιών για αυτό το mod στην καρτέλα για προχωρημένους"
           patternsMatchCriticalSystemProcessesNote: "Τα μοτίβα λίστας συμπερίληψης λαμβάνονται υπόψη για κρίσιμες διεργασίες συστήματος για αυτό το mod (ορίζεται στην καρτέλα για προχωρημένους)"
     userConfig:
@@ -330,7 +330,7 @@ app:
         currentMatch: "Τρέχον ταίριασμα"
         onLine: "στην γραμμή"
         goToLine: "Μετάβαση στην γραμμή"
-        go: "Πήγαινε"
+        go: "Μετάβαση"
         controlCharacter: "Χαρακτήρας ελέγχου"
     changelog:
       title: "Καταγραφή αλλαγών"
