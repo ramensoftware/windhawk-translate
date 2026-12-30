@@ -33,7 +33,7 @@ setup:
   INETC_MINUTE: "分鐘"
   INETC_HOUR: "小時"
   INETC_PROGRESS: "已下載 %d kB (%d%%)，共 %d kB，速度 %d.%01d kB/s"
-  INETC_REMAINING: " （剩餘 %d %s%s）"
+  INETC_REMAINING: "（剩餘 %d %s%s）"
 tray:
   TRAY_OPEN: "開啟 Windhawk(&W)"
   TRAY_LOADED_MODS: "已載入的模組(&M)"

@@ -460,7 +460,7 @@ app:
     renameTitle: "تغییر نام گروه"
     renameOk: "تغییر نام"
     delete: "حذف گروه"
-    deleteConfirm_one: "این گروه حذف شود؟ یک ماد دوباره بدون گروه خواهد شد."
+    deleteConfirm_one: "این گروه حذف شود؟ {{count}} ماد دوباره بدون گروه خواهد شد."
     deleteConfirm_other: "این گروه حذف شود؟ {{count}} ماد دوباره بدون گروه خواهند شد."
     deleteConfirmEmpty: "این گروه حذف شود؟"
     deleteOk: "حذف گروه"
