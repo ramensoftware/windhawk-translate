@@ -516,7 +516,8 @@ app:
       description: "Επιλέξτε την προτιμώμενη γλώσσα για το Windhawk."
       contribute: "<0>Προσθέστε μία νέα μετάφραση</0>."
       credits: "Ελληνική μετάφραση από <0>Σπύρος Κρικέλης-Βόλος</0> και <1>Thanasis Chaldoupis</1>."
-      creditsLink: "mailto:john.smith@example.com & mailto:thachaldou@gmail.com"
+      creditsLink: "mailto:skrikelis@sch.gr"
+      creditsLink1: "mailto:thachaldou@gmail.com"
     theme:
       title: "Θέμα"
       description: "Επιλέξτε ένα φωτεινό ή σκοτεινό θέμα, ή ακολουθήστε τη ρύθμιση του συστήματος."
