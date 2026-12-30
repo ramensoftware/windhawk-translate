@@ -171,6 +171,7 @@ app:
         nameTooLong: "نام بیش از حد طولانی است"
         emailInvalid: "لطفاً یک نشانی ایمیل معتبر وارد کنید"
         review:
+          offTopic: ~
           purpose: "تجربه خود را از این ماد به اشتراک بگذارید تا به دیگران در تصمیم‌گیری برای نصب آن کمک کنید. باگی پیدا کرده‌اید یا ایده‌ای برای ویژگی جدید دارید؟ لطفاً به‌جای اینجا، <0>در گیت‌هاب یک گزارش (Issue) ثبت کنید</0>."
           content: "دیدگاه"
           version: "در حال ثبت دیدگاه برای نسخه {{version}}"
@@ -718,6 +719,45 @@ app:
     offButton: "خروج از حالت ایمن"
     offConfirm: "برای اعمال تنظیمات، Windhawk مجدداً راه‌اندازی خواهد شد."
     offConfirmOk: "راه‌اندازی مجدد Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "برای پیش‌نمایش ماد، ابتدا باید آن را کامپایل کرد"
   sidebar:
@@ -744,8 +784,12 @@ app:
       contributeTranslation: "مشارکت در ترجمه جدید"
     home:
       tagline: "بازارچه شخصی‌سازی برای ویندوز و برنامه‌ها"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "مشارکت کنید"
       joinDiscord: "عضویت در جامعه Windhawk در دیسکورد"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "گفتگو درباره Windhawk در بخش Discussions گیت‌هاب"
       discussMods: "گفتگو درباره مادهای Windhawk در بخش Discussions گیت‌هاب"
       browseLinks: "مرور سایر پیوندهای مفید"
@@ -766,6 +810,8 @@ app:
       windhawkChangelog: "تاریخچه تغییرات Windhawk"
       community: "انجمن"
       discord: "دیسکورد"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - گفتگوهای گیت‌هاب"
       modsDiscussions: "مادهای Windhawk - گفتگوهای گیت‌هاب"
       documentation: "مستندات"
@@ -778,5 +824,13 @@ app:
       title: "به‌روزرسانی Windhawk"
       newVersionAvailable: "نسخه جدیدی از Windhawk در دسترس است"
       whatsNew: "تغییرات جدید چیست"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "حق نشر"

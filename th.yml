@@ -169,6 +169,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -702,6 +703,45 @@ app:
     offButton: "ปิดโหมดปลอดภัย"
     offConfirm: "Windhawk จะถูกรีสตาร์ทเพื่อนำการตั้งค่าไปใช้"
     offConfirmOk: "รีสตาร์ท Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "ม็อดจำเป็นต้องได้รับการคอมไพล์ก่อนจึงจะได้รับการดูตัวอย่างได้"
   sidebar:
@@ -728,8 +768,12 @@ app:
       contributeTranslation: "ร่วมแปลภาษาใหม่"
     home:
       tagline: "โปรแกรมรวบรวมการปรับแต่งสำหรับ Windows และโปรแกรมต่าง ๆ"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: ~
       joinDiscord: ~
+      joinReddit: ~
+      followX: ~
       discussWindhawk: ~
       discussMods: ~
       browseLinks: ~
@@ -750,6 +794,8 @@ app:
       windhawkChangelog: ~
       community: ~
       discord: ~
+      reddit: ~
+      x: ~
       windhawkDiscussions: ~
       modsDiscussions: ~
       documentation: ~
@@ -762,5 +808,13 @@ app:
       title: ~
       newVersionAvailable: ~
       whatsNew: ~
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: ~

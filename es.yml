@@ -173,6 +173,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -734,6 +735,45 @@ app:
     offButton: "Desactivar modo seguro"
     offConfirm: "Windhawk se actualizará para aplicar la configuración."
     offConfirmOk: "Reiniciar Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "El mod debe compilarse antes de que pueda obtener una vista previa"
   sidebar:
@@ -760,8 +800,12 @@ app:
       contributeTranslation: "Aportar una nueva traducción"
     home:
       tagline: "El mercado de personalización para programas de Windows"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: ~
       joinDiscord: ~
+      joinReddit: ~
+      followX: ~
       discussWindhawk: ~
       discussMods: ~
       browseLinks: ~
@@ -782,6 +826,8 @@ app:
       windhawkChangelog: ~
       community: ~
       discord: ~
+      reddit: ~
+      x: ~
       windhawkDiscussions: ~
       modsDiscussions: ~
       documentation: ~
@@ -794,5 +840,13 @@ app:
       title: ~
       newVersionAvailable: ~
       whatsNew: ~
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: ~

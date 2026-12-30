@@ -169,6 +169,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -702,6 +703,45 @@ app:
     offButton: "안전 모드 끄기"
     offConfirm: "이 설정을 적용하기 위해 Windhawk가 다시 시작됩니다."
     offConfirmOk: "Windhawk 다시 시작"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "모드를 미리 보려면 컴파일해야 합니다."
   sidebar:
@@ -728,8 +768,12 @@ app:
       contributeTranslation: "새 번역 기여하기"
     home:
       tagline: "Windows 프로그램용 사용자 정의 마켓플레이스"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "참여하기"
       joinDiscord: "Discord의 Windhawk 커뮤니티에 가입하기"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "GitHub Discussions에서 Windhawk 논의하기"
       discussMods: "GitHub Discussions에서 Windhawk 모드 논의하기"
       browseLinks: "기타 유용한 링크 찾아보기"
@@ -750,6 +794,8 @@ app:
       windhawkChangelog: "Windhawk 변경 로그"
       community: "커뮤니티"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Windhawk 모드 - GitHub Discussions"
       documentation: "문서"
@@ -762,5 +808,13 @@ app:
       title: "Windhawk 업데이트하기"
       newVersionAvailable: "새 Windhawk 버전을 사용할 수 있습니다"
       whatsNew: "새로운 기능"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "저작권"

@@ -171,6 +171,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -718,6 +719,45 @@ app:
     offButton: "सुरक्षित मोड बंद करें"
     offConfirm: "सेटिंग्स लागू करने के लिए विंडहॉक पुनः शुरू होगा।"
     offConfirmOk: "विंडहॉक पुनः शुरू करें"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "पूर्वावलोकन करने से पहले मॉड को कंपाइल करने की आवश्यकता है"
   sidebar:
@@ -744,8 +784,12 @@ app:
       contributeTranslation: "नया अनुवाद योगदान करें।"
     home:
       tagline: "विंडोज और प्रोग्राम्स के लिए अनुकूलन मार्केटप्लेस"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: ~
       joinDiscord: ~
+      joinReddit: ~
+      followX: ~
       discussWindhawk: ~
       discussMods: ~
       browseLinks: ~
@@ -766,6 +810,8 @@ app:
       windhawkChangelog: ~
       community: ~
       discord: ~
+      reddit: ~
+      x: ~
       windhawkDiscussions: ~
       modsDiscussions: ~
       documentation: ~
@@ -778,5 +824,13 @@ app:
       title: ~
       newVersionAvailable: ~
       whatsNew: ~
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: ~

@@ -175,6 +175,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -750,6 +751,45 @@ app:
     offButton: "Выключить безопасный режим"
     offConfirm: "Windhawk будет перезапущен для применения настроек."
     offConfirmOk: "Перезапустить Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "Необходимо скомпилировать модификацию для просмотра"
   sidebar:
@@ -776,8 +816,12 @@ app:
       contributeTranslation: "Добавить новый перевод"
     home:
       tagline: "Маркетплейс для кастомизации программ Windows"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "Присоединитесь"
       joinDiscord: "Присоединиться к сообществу Windhawk в Discord"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "Обсудить Windhawk в GitHub Discussions"
       discussMods: "Обсудить модификации Windhawk в GitHub Discussions"
       browseLinks: "Поиск других полезных ссылок"
@@ -798,6 +842,8 @@ app:
       windhawkChangelog: "Список изменений Windhawk"
       community: "Сообщество"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Модификации Windhawk - GitHub Discussions"
       documentation: "Документация"
@@ -810,5 +856,13 @@ app:
       title: "Обновить Windhawk"
       newVersionAvailable: "Доступна новая версия Windhawk"
       whatsNew: "Что нового"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Авторские права"

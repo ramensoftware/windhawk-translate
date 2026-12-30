@@ -173,6 +173,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -734,6 +735,45 @@ app:
     offButton: "Isključi sigurni način rada"
     offConfirm: "Windhawk će se ponovno pokrenuti kako bi primijenio postavke."
     offConfirmOk: "Ponovno pokreni Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "Dodatak je potrebno kompilirati prije pregleda"
   sidebar:
@@ -760,8 +800,12 @@ app:
       contributeTranslation: "Doprinesite novom prijevodu"
     home:
       tagline: "Tržište prilagodbi za Windows i programe"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: ~
       joinDiscord: ~
+      joinReddit: ~
+      followX: ~
       discussWindhawk: ~
       discussMods: ~
       browseLinks: ~
@@ -782,6 +826,8 @@ app:
       windhawkChangelog: ~
       community: ~
       discord: ~
+      reddit: ~
+      x: ~
       windhawkDiscussions: ~
       modsDiscussions: ~
       documentation: ~
@@ -794,5 +840,13 @@ app:
       title: ~
       newVersionAvailable: ~
       whatsNew: ~
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: ~

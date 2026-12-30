@@ -171,6 +171,7 @@ app:
         nameTooLong: "Το όνομα είναι πολύ μεγάλο"
         emailInvalid: "Παρακαλώ δώστε μία έγκυρη διεύθυνση Ηλ. Ταχυδρομείου"
         review:
+          offTopic: ~
           purpose: "Μοιραστείτε την εμπειρία σας με το mod, για να βοηθήσετε άλλους να αποφασίσουν αν θα το εγκαταστήσουν. Εντοπίσατε κάποιο σφάλμα ή έχετε κάποια ιδέα για νέα λειτουργία ? Παρακαλούμε <0>ανοίξτε ένα ζήτημα (issue) στο GitHub</0> αντί γι' αυτό."
           content: "Αξιολόγηση"
           version: "Αξιολόγηση της έκδοσης {{version}}"
@@ -719,6 +720,45 @@ app:
     offButton: "Απενεργοποίηση ασφαλούς λειτουργίας"
     offConfirm: "Το Windhawk θα επανεκκινηθεί για να εφαρμοστούν οι ρυθμίσεις."
     offConfirmOk: "Επανεκκίνηση του Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "Το Mod πρέπει να κωδικοποιηθεί για να είναι δυνατή η προεπισκόπησή του"
   sidebar:
@@ -745,8 +785,12 @@ app:
       contributeTranslation: "Συνεισφέρετε σε μια νέα μετάφραση"
     home:
       tagline: "Η πλατφόρμα παραμετροποίησης για Windows και προγράμματα"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "Συμμετέχετε"
       joinDiscord: "Γίνετε μέλος της κοινότητας του Windhawk στο Discord"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "Συζητήστε για το Windhawk στο GitHub Discussions"
       discussMods: "Συζητήστε για τα mods του Windhawk στο GitHub Discussions"
       browseLinks: "Αναζήτηση άλλων χρήσιμων συνδέσμων"
@@ -767,6 +811,8 @@ app:
       windhawkChangelog: "Καταγραφή αλλαγών Windhawk"
       community: "Κοινότητα"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Windhawk Mods - GitHub Discussions"
       documentation: "Τεκμηρίωση"
@@ -779,5 +825,13 @@ app:
       title: "Ενημέρωση Windhawk"
       newVersionAvailable: "Μία νέα έκδοση του Windhawk είναι διαθέσιμη"
       whatsNew: "Τι νέο υπάρχει"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Copyright"

@@ -179,6 +179,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -782,6 +783,45 @@ app:
     offButton: "إيقاف الوضع الآمن"
     offConfirm: "سيتم إعادة تشغيل Windhawk لتطبيق الإعدادات."
     offConfirmOk: "إعادة تشغيل Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "يجب تجميع المود قبل معاينته"
   sidebar:
@@ -808,8 +848,12 @@ app:
       contributeTranslation: "ساهم بترجمة جديدة"
     home:
       tagline: "سوق التخصيص لنظام ويندوز والبرامج"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: ~
       joinDiscord: ~
+      joinReddit: ~
+      followX: ~
       discussWindhawk: ~
       discussMods: ~
       browseLinks: ~
@@ -830,6 +874,8 @@ app:
       windhawkChangelog: ~
       community: ~
       discord: ~
+      reddit: ~
+      x: ~
       windhawkDiscussions: ~
       modsDiscussions: ~
       documentation: ~
@@ -842,5 +888,13 @@ app:
       title: ~
       newVersionAvailable: ~
       whatsNew: ~
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: ~

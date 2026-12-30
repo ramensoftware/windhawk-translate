@@ -171,6 +171,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -718,6 +719,45 @@ app:
     offButton: "Etenn mòd an sekirite"
     offConfirm: "Windhawk pral rekòmanse pou aplike paramèt yo"
     offConfirmOk: "Rekòmanse Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "Mod bezwen konpile anvan li kapab fè koutje"
   sidebar:
@@ -744,8 +784,12 @@ app:
       contributeTranslation: "Kontribye yon nouvo tradiksyon"
     home:
       tagline: "Mache pèsyonalizasyon an pou Windows ak pwogram yo"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "Enplike"
       joinDiscord: "Rantre kominote Windhawk la sou Discord"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "Diskite Windhawk sou GitHub Discussions"
       discussMods: "Diskite mod Windhawk yo sou GitHub Discussions"
       browseLinks: "Gade pou lòt lyen itil"
@@ -766,6 +810,8 @@ app:
       windhawkChangelog: "Lis chanjman Windhawk"
       community: "Kominote"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Windhawk Mods - GitHub Discussions"
       documentation: "Dokimantasyon"
@@ -778,5 +824,13 @@ app:
       title: "Mete ajou Windhawk"
       newVersionAvailable: "Yon nouvo vèsyon Windhawk disponib"
       whatsNew: "Sa ki nouvo"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Dwa òte"

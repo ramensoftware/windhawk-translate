@@ -171,6 +171,7 @@ app:
         nameTooLong: "The name is too long"
         emailInvalid: "Please enter a valid email address"
         review:
+          offTopic: "Bug reports and feature requests won't be approved"
           purpose: "Share your experience with the mod to help others decide whether to install it. Found a bug or have an idea for a feature? Please <0>open an issue on GitHub</0> instead."
           content: "Review"
           version: "Reviewing version {{version}}"
@@ -296,8 +297,8 @@ app:
       yamlExpectedNumberBetween: "number between {{min}} and {{max}}"
       yamlExpectedNumberAtLeast: "number at least {{min}}"
       yamlExpectedNumberAtMost: "number at most {{max}}"
-      yamlExpectedColor: "empty or a {{layout}} color"
-      yamlExpectedPath: "empty or an absolute path"
+      yamlExpectedColor: "an empty string or a {{layout}} color"
+      yamlExpectedPath: "an empty string or an absolute path"
       unsavedChangesTitle: "Unsaved settings"
       unsavedChangesMessage: "You have unsaved settings changes. Are you sure you want to discard them?"
       unsavedChangesLeave: "Discard changes"
@@ -547,7 +548,7 @@ app:
     advancedSettings: "Advanced settings"
     hideTrayIcon:
       title: "Hide tray icon"
-      description: "You will have to disable this option to exit Windhawk."
+      description: "To exit Windhawk from the tray, disable this option first."
     alwaysCompileModsLocally:
       title: "Always compile mods locally"
       description: "By default, Windhawk downloads precompiled mod binaries from the Windhawk server when available. Enable this option to always compile mods locally instead."
@@ -626,7 +627,7 @@ app:
       import:
         title: "Import user data"
         trustTitle: "Proceed with care"
-        trustDescription: "Importing installs and runs every mod in this file on your computer, just like installing them yourself. Malicious mods can damage your computer or violate your privacy, so only import files you trust."
+        trustDescription: "Importing installs and runs the selected mods on your computer, just like installing them yourself. Malicious mods can damage your computer or violate your privacy, so only import files you trust."
         importButton: "Import"
         overwriteWarning_one: "One selected mod is already installed and will be overwritten."
         overwriteWarning_other: "{{count}} selected mods are already installed and will be overwritten."
@@ -654,7 +655,7 @@ app:
         doneWithFailuresTitle: "Import finished with issues"
         doneSubtitle: "{{installed}} installed, {{skipped}} skipped, {{failed}} failed."
         abortedTitle: "Import canceled"
-        abortedSubtitle: "The import was canceled after {{done}} of {{total}} mods. The rest were not imported. Anything already installed was kept."
+        abortedSubtitle: "The import was canceled after {{done}} of {{total}} mods. The rest were not imported. Changes made before the cancel were not undone."
         failedTitle: "Import failed"
         failedSubtitle: "The import could not be completed. See the error for details."
   about:
@@ -718,6 +719,45 @@ app:
     offButton: "Turn off safe mode"
     offConfirm: "Windhawk will be restarted to apply the settings."
     offConfirmOk: "Restart Windhawk"
+  community:
+    bar: "Enjoying Windhawk? A star or a follow helps more people discover it."
+    barAction: "Spread the word"
+    title: "Help Windhawk grow"
+    intro: "Windhawk is free and open source, and it keeps going thanks to people like you. Every star, follow and new member is a real encouragement."
+    sponsor: "If you'd like to support Windhawk further, you can also <0>sponsor the project</0>. This is completely optional."
+    moreOptions: "More options"
+    skip: "Skip"
+    skipped: "Skipped"
+    undo: "Undo"
+    complete: "Complete"
+    later: "Remind me later"
+    remindTomorrow: "Remind me tomorrow"
+    remindInWeek: "Remind me in a week"
+    remindInMonth: "Remind me in a month"
+    neverRemind: "Don't remind me again"
+    thanksTitle: "Thank you!"
+    thanksText: "It means a lot to us. Your support helps Windhawk reach more people."
+    networks:
+      github:
+        name: "GitHub"
+        description: "Star the Windhawk repository"
+        action: "Star"
+        done: "Starred"
+      x:
+        name: "X (Twitter)"
+        description: "Follow @windhawkapp for news and updates"
+        action: "Follow"
+        done: "Followed"
+      reddit:
+        name: "Reddit"
+        description: "Join the r/Windhawk community"
+        action: "Join"
+        done: "Joined"
+      discord:
+        name: "Discord"
+        description: "Join the Windhawk community server"
+        action: "Join"
+        done: "Joined"
   modPreview:
     notCompiled: "Mod needs to be compiled before it can be previewed"
   sidebar:
@@ -744,8 +784,12 @@ app:
       contributeTranslation: "Contribute a new translation"
     home:
       tagline: "The customization marketplace for Windows and programs"
+      betaAnnouncement: "Windhawk {{version}} beta is out. Try it now"
+      betaAnnouncementBadge: "New"
       getInvolved: "Get involved"
       joinDiscord: "Join the Windhawk community on Discord"
+      joinReddit: "Join r/Windhawk on Reddit"
+      followX: "Follow Windhawk on X (Twitter)"
       discussWindhawk: "Discuss Windhawk on GitHub Discussions"
       discussMods: "Discuss Windhawk mods on GitHub Discussions"
       browseLinks: "Browse for other useful links"
@@ -766,6 +810,8 @@ app:
       windhawkChangelog: "Windhawk Changelog"
       community: "Community"
       discord: "Discord"
+      reddit: "Reddit"
+      x: "X (Twitter)"
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Windhawk Mods - GitHub Discussions"
       documentation: "Documentation"
@@ -778,5 +824,13 @@ app:
       title: "Update Windhawk"
       newVersionAvailable: "A new Windhawk version is available"
       whatsNew: "What's new"
+    beta:
+      title: "Windhawk {{version}} Beta"
+      description: "Try the next major version of Windhawk. It brings a new lightweight UI, optional development tools, backup and restore, a light theme, mod reviews, and much more."
+      reportBugs: "Beta versions might contain bugs. If you run into one, please <0>report it on GitHub</0>."
+      download: "Download Beta"
+      version: "Version {{version}}"
+      stableVersion: "Looking for the stable version? <0>Download it here</0>."
+      releaseNotes: "Full release notes on GitHub"
     footer:
       copyright: "Copyright"

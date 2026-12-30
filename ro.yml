@@ -173,6 +173,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -734,6 +735,45 @@ app:
     offButton: "Oprește modul de siguranță"
     offConfirm: "Windhawk va fi repornit pentru a aplica setările."
     offConfirmOk: "Repornește Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "Modul trebuie să fie compilat pentru a-l putea previzualiza"
   sidebar:
@@ -760,8 +800,12 @@ app:
       contributeTranslation: "Contribuie pentru o nouă traducere"
     home:
       tagline: "Piața de personalizare pentru programele Windows"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "Implică-te"
       joinDiscord: "Alătură-te comunității Windhawk pe Discord"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "Discută despre Windhawk pe GitHub Discussions"
       discussMods: "Discută despre modurile Windhawk pe GitHub Discussions"
       browseLinks: "Răsfoiește alte linkuri utile"
@@ -782,6 +826,8 @@ app:
       windhawkChangelog: "Jurnal de modificări Windhawk"
       community: "Comunitate"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Moduri Windhawk - GitHub Discussions"
       documentation: "Documentație"
@@ -794,5 +840,13 @@ app:
       title: "Actualizează Windhawk"
       newVersionAvailable: "O nouă versiune pentru Windhawk este disponibilă"
       whatsNew: "Ce este nou"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Copyright"

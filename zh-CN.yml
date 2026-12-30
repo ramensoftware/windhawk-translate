@@ -169,6 +169,7 @@ app:
         nameTooLong: "署名过长"
         emailInvalid: "请输入有效的电子邮箱地址"
         review:
+          offTopic: ~
           purpose: "分享您使用此模组的体验，帮助他人决定是否安装。发现问题或有功能建议？请改为<0>在 GitHub 上提交 Issue</0>。"
           content: "评价"
           version: "正在评价的版本：{{version}}"
@@ -704,6 +705,45 @@ app:
     offButton: "关闭安全模式"
     offConfirm: "Windhawk 将重启以应用设置。"
     offConfirmOk: "重启 Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "编译模组后才能预览"
   sidebar:
@@ -730,8 +770,12 @@ app:
       contributeTranslation: "参与翻译"
     home:
       tagline: "Windows 和应用程序的个性化市场"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "参与社区"
       joinDiscord: "加入 Discord 上的 Windhawk 社区"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "在 GitHub Discussions 上讨论 Windhawk"
       discussMods: "在 GitHub Discussions 上讨论 Windhawk 模组"
       browseLinks: "浏览其他实用链接"
@@ -752,6 +796,8 @@ app:
       windhawkChangelog: "Windhawk 更新日志"
       community: "社区"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Windhawk 模组 - GitHub Discussions"
       documentation: "文档"
@@ -764,5 +810,13 @@ app:
       title: "更新 Windhawk"
       newVersionAvailable: "Windhawk 有新版本"
       whatsNew: "更新内容"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "版权所有"

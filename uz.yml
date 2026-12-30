@@ -171,6 +171,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -718,6 +719,45 @@ app:
     offButton: "Xavfsiz rejimni o‘chirish"
     offConfirm: "Sozlamalarni qo‘llash uchun Windhawk qayta ishga tushiriladi."
     offConfirmOk: "Windhawk'ni qayta ishga tushirish"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "Modni ko‘rib chiqishdan oldin u kompilyatsiya qilinishi kerak"
   sidebar:
@@ -744,8 +784,12 @@ app:
       contributeTranslation: "Yangi tarjima qo‘shish"
     home:
       tagline: "Windows va dasturlar uchun moslashtirish bozori"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "Ishtirok eting"
       joinDiscord: "Discord'dagi Windhawk hamjamiyatiga qo‘shiling"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "GitHub Discussions'da Windhawk'ni muhokama qiling"
       discussMods: "GitHub Discussions'da Windhawk modlarini muhokama qiling"
       browseLinks: "Boshqa foydali havolalarni ko‘ring"
@@ -766,6 +810,8 @@ app:
       windhawkChangelog: "Windhawk o‘zgarishlar jurnali"
       community: "Hamjamiyat"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub muhokamalari"
       modsDiscussions: "Windhawk modlari - GitHub muhokamalari"
       documentation: "Hujjatlar"
@@ -778,5 +824,13 @@ app:
       title: "Windhawk'ni yangilash"
       newVersionAvailable: "Windhawk'ning yangi versiyasi mavjud"
       whatsNew: "Yangiliklar"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Mualliflik huquqi"

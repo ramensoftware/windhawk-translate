@@ -171,6 +171,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -718,6 +719,45 @@ app:
     offButton: "பாதுகாப்பு பயன்முறையை அணைக்கவும்"
     offConfirm: "அமைப்புகளைச் செயல்படுத்த விண்ட்ஹாக் மீண்டும் துவங்கும்."
     offConfirmOk: "விண்ட்ஹாக் ஐ மீண்டும் துவக்கு"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "மாற்றம் முன்னோட்டம் காணும் முன் கணக்கிடப்பட வேண்டும்"
   sidebar:
@@ -744,8 +784,12 @@ app:
       contributeTranslation: "புதிய மொழிபெயர்ப்பை பங்களிக்கவும்"
     home:
       tagline: "Windows மற்றும் நிரல்களுக்கான தனிப்பயனாக்க சந்தை"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: ~
       joinDiscord: ~
+      joinReddit: ~
+      followX: ~
       discussWindhawk: ~
       discussMods: ~
       browseLinks: ~
@@ -766,6 +810,8 @@ app:
       windhawkChangelog: ~
       community: ~
       discord: ~
+      reddit: ~
+      x: ~
       windhawkDiscussions: ~
       modsDiscussions: ~
       documentation: ~
@@ -778,5 +824,13 @@ app:
       title: ~
       newVersionAvailable: ~
       whatsNew: ~
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: ~

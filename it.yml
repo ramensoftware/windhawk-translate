@@ -173,6 +173,7 @@ app:
         nameTooLong: "Il nome è troppo lungo"
         emailInvalid: "Inserisci un indirizzo email valido"
         review:
+          offTopic: ~
           purpose: "Condividi la tua esperienza con la mod per aiutare gli altri a decidere se installarla. Hai trovato un bug o hai un'idea per una funzionalità? In alternativa, <0>apri una segnalazione su GitHub</0>."
           content: "Recensione"
           version: "Recensione per la versione {{version}}"
@@ -734,6 +735,45 @@ app:
     offButton: "Disattiva modalità provvisoria"
     offConfirm: "Windhawk verrà riavviato per applicare le impostazioni."
     offConfirmOk: "Riavvia Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "La mod deve essere compilata prima di poter essere visualizzata in anteprima"
   sidebar:
@@ -760,8 +800,12 @@ app:
       contributeTranslation: "Contribuisci con una nuova traduzione"
     home:
       tagline: "La piattaforma di personalizzazione per Windows e i suoi programmi"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "Partecipa"
       joinDiscord: "Unisciti alla community di Windhawk su Discord"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "Discuti di Windhawk su GitHub Discussions"
       discussMods: "Discuti delle mod di Windhawk su GitHub Discussions"
       browseLinks: "Esplora altri link utili"
@@ -782,6 +826,8 @@ app:
       windhawkChangelog: "Note di rilascio di Windhawk"
       community: "Community"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Mod di Windhawk - GitHub Discussions"
       documentation: "Documentazione"
@@ -794,5 +840,13 @@ app:
       title: "Aggiorna Windhawk"
       newVersionAvailable: "È disponibile una nuova versione di Windhawk"
       whatsNew: "Novità"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Copyright"

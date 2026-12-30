@@ -169,6 +169,7 @@ app:
         nameTooLong: "Nama terlalu panjang"
         emailInvalid: "Silakan masukkan alamat surel yang valid"
         review:
+          offTopic: ~
           purpose: "Bagikan pengalaman Anda dengan mod ini untuk membantu yang lain menentukan apakah akan menginstalnya. Menemukan bug atau punya ide untuk fitur? Silakan <0>buka isu di GitHub</0> sebagai gantinya."
           content: "Ulasan"
           version: "Mengulas versi {{version}}"
@@ -715,6 +716,45 @@ app:
     offButton: "Nonaktifkan mode aman"
     offConfirm: "Windhawk akan dimulai ulang untuk menerapkan pengaturan."
     offConfirmOk: "Mulai ulang Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "Mod harus dikompilasi sebelum bisa dipratinjau"
   sidebar:
@@ -741,8 +781,12 @@ app:
       contributeTranslation: "Kontribusi untuk terjemahan Baru"
     home:
       tagline: "Marketplace kustomisasi untuk Windows dan program"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "Ikut berkontribusi"
       joinDiscord: "Gabung ke Discord komunitas Windhawk"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "Diskusi Windhawk di GitHub Discussions"
       discussMods: "Diskusi mod Windhawk di GitHub Discussions"
       browseLinks: "Jelajahi untuk tautan berguna lainnya"
@@ -763,6 +807,8 @@ app:
       windhawkChangelog: "Log perubahan Windhawk"
       community: "Komunitas"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Windhawk Mods - GitHub Discussions"
       documentation: "Dokumentasi"
@@ -775,5 +821,13 @@ app:
       title: "Perbarui Windhawk"
       newVersionAvailable: "Versi baru Windhawk tersedia"
       whatsNew: "Apa yang baru"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Hak cipta"

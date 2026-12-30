@@ -171,6 +171,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -718,6 +719,45 @@ app:
     offButton: "ସେଫ୍ ମୋଡ୍ ବନ୍ଦ କରନ୍ତୁ"
     offConfirm: "ସେଟିଙ୍ଗସ ପ୍ରୟୋଗ କରିବା ପାଇଁ Windhawk ପୁନର୍ବାର ଆରମ୍ଭ ହେବ।"
     offConfirmOk: "Windhawk ପୁନର୍ବାର ଆରମ୍ଭ କରନ୍ତୁ"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "ପ୍ରିଭ୍ୟୁ କରିବା ପୂର୍ବରୁ ମଡ୍‌କୁ କମ୍ପାଇଲ୍ କରିବା ଆବଶ୍ୟକ"
   sidebar:
@@ -744,8 +784,12 @@ app:
       contributeTranslation: "ଏକ ନୂତନ ଅନୁବାଦରେ ସାହାଯ୍ୟ କରନ୍ତୁ"
     home:
       tagline: "ୱିଣ୍ଡୋଜ୍ ଏବଂ ପ୍ରୋଗ୍ରାମଗୁଡ଼ିକ ପାଇଁ କଷ୍ଟମାଇଜେସନ ମାର୍କେଟପ୍ଲେସ"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "ଜଡ଼ିତ ହୁଅନ୍ତୁ"
       joinDiscord: "Discord ରେ Windhawk ସମ୍ପ୍ରଦାୟରେ ଯୋଗ ଦିଅନ୍ତୁ"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "GitHub Discussions ରେ Windhawk ବିଷୟରେ ଆଲୋଚନା କରନ୍ତୁ"
       discussMods: "GitHub ରେ ମଡ୍ ବିଷୟରେ ଆଲୋଚନା କରନ୍ତୁ"
       browseLinks: "ଅନ୍ୟାନ୍ୟ ଉପଯୋଗୀ ଲିଙ୍କ୍ ବ୍ରାଉଜ୍ କରନ୍ତୁ"
@@ -766,6 +810,8 @@ app:
       windhawkChangelog: "Windhawk ଚେଞ୍ଜଲଗ୍"
       community: "ସମ୍ପ୍ରଦାୟ"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub ଆଲୋଚନା"
       modsDiscussions: "Windhawk ମଡ୍ - GitHub ଆଲୋଚନା"
       documentation: "ଡକ୍ୟୁମେଣ୍ଟେସନ"
@@ -778,5 +824,13 @@ app:
       title: "Windhawk ଅପଡେଟ୍ କରନ୍ତୁ"
       newVersionAvailable: "Windhawk ର ଏକ ନୂତନ ସଂସ୍କରଣ ଉପଲବ୍ଧ"
       whatsNew: "ନୂଆ କ'ଣ ଅଛି"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "କପିରାଇଟ୍"

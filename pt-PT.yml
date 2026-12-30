@@ -173,6 +173,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -735,6 +736,45 @@ app:
     offButton: "Desativar o modo de segurança"
     offConfirm: "O Windhawk será reiniciado para aplicar as definições."
     offConfirmOk: "Reiniciar o Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "O mod precisa de ser compilado antes de poder ser pré-visualizado"
   sidebar:
@@ -761,8 +801,12 @@ app:
       contributeTranslation: "Contribua com uma nova tradução"
     home:
       tagline: "O centro de personalização para Windows e programas"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "Envolva-se"
       joinDiscord: "Junte-se à comunidade Windhawk no Discord"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "Fale sobre o Windhawk no GitHub Discussions"
       discussMods: "Fale sobre os mods do Windhawk no GitHub Discussions"
       browseLinks: "Procure outros links úteis"
@@ -783,6 +827,8 @@ app:
       windhawkChangelog: "Histórico de alterações do Windhawk"
       community: "Comunidade"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk — GitHub Discussions"
       modsDiscussions: "Mods do Windhawk — GitHub Discussions"
       documentation: "Documentação"
@@ -795,5 +841,13 @@ app:
       title: "Atualizar o Windhawk"
       newVersionAvailable: "Está disponível uma nova versão do Windhawk"
       whatsNew: "Novidades"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Direitos de autor"

@@ -173,6 +173,7 @@ app:
         nameTooLong: "השם שנבחר ארוך מדי"
         emailInvalid: "יש להזין כתובת דוא\"ל תקינה"
         review:
+          offTopic: ~
           purpose: "שתפו את החוויה שלכם עם מוד זה כדי לעזור לאחרים להחליט האם להתקין אותו גם כן. מצאתם באג או שיש לכם רעיון לשיפור? <0>צרו Issue חדש בגיטהאב</0> במקום זאת."
           content: "ביקורת"
           version: "יצירת ביקורת לגרסה {{version}}"
@@ -734,6 +735,45 @@ app:
     offButton: "כיבוי מצב בטוח"
     offConfirm: "Windhawk יופעל מחדש כדי להחיל את ההגדרות"
     offConfirmOk: "הפעל מחדש את Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "יש לקמפל את המוד לפני שניתן לצפות בו בתצוגה מקדימה"
   sidebar:
@@ -760,8 +800,12 @@ app:
       contributeTranslation: "תרום תרגום חדש"
     home:
       tagline: "חנות ההתאמות האישיות עבור Windows ותוכניות"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "הצטרפו לפעילות"
       joinDiscord: "הצטרפו לקהילת Windhawk ב-Discord"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "דונו על Windhawk ב-GitHub Discussions"
       discussMods: "דונו על מודים של Windhawk ב-GitHub Discussions"
       browseLinks: "עיין בקישורים שימושיים אחרים"
@@ -782,6 +826,8 @@ app:
       windhawkChangelog: "הסטוריית הגרסאות של Windhawk"
       community: "קהילה"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Windhawk Mods - GitHub Discussions"
       documentation: "תיעוד"
@@ -794,5 +840,13 @@ app:
       title: "עדכן את Windhawk"
       newVersionAvailable: "גרסת Windhawk חדשה זמינה"
       whatsNew: "מה חדש"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "זכויות יוצרים"

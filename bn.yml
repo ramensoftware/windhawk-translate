@@ -171,6 +171,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -718,6 +719,45 @@ app:
     offButton: "সেফ মোড বন্ধ করুন"
     offConfirm: "সেটিংস প্রয়োগ করতে Windhawk রিস্টার্ট করা হবে।"
     offConfirmOk: "Windhawk রিস্টার্ট করুন"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "প্রিভিউ করার আগে মডটি কম্পাইল করা প্রয়োজন"
   sidebar:
@@ -744,8 +784,12 @@ app:
       contributeTranslation: "নতুন অনুবাদ যোগ করুন"
     home:
       tagline: "উইন্ডোজ এবং বিভিন্ন প্রোগ্রামের জন্য কাস্টমাইজেশন মার্কেটপ্লেস"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "যুক্ত হন"
       joinDiscord: "Discord-এ Windhawk কমিউনিটিতে যোগ দিন"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "GitHub Discussions-এ Windhawk নিয়ে আলোচনা করুন"
       discussMods: "GitHub Discussions-এ মডসমূহ নিয়ে আলোচনা করুন"
       browseLinks: "অন্যান্য প্রয়োজনীয় লিংক দেখুন"
@@ -766,6 +810,8 @@ app:
       windhawkChangelog: "Windhawk চেঞ্জলগ"
       community: "কমিউনিটি"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Windhawk Mods - GitHub Discussions"
       documentation: "ডকুমেন্টেশন"
@@ -778,5 +824,13 @@ app:
       title: "Windhawk আপডেট করুন"
       newVersionAvailable: "একটি নতুন Windhawk ভার্সন পাওয়া যাচ্ছে"
       whatsNew: "নতুন কী আছে"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "কপিরাইট"

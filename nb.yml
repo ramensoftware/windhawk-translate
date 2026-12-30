@@ -171,6 +171,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -718,6 +719,45 @@ app:
     offButton: "Slå av sikkermodus"
     offConfirm: "Windhawk startes på nytt for å ta i bruk innstillingene."
     offConfirmOk: "Start Windhawk på nytt"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "Modden må kompileres før den kan forhåndsvises"
   sidebar:
@@ -744,8 +784,12 @@ app:
       contributeTranslation: "Bidra med en ny oversettelse"
     home:
       tagline: "Markedsplassen for tilpasning av Windows og programmer"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "Engasjer deg"
       joinDiscord: "Bli med i Windhawk-fellesskapet på Discord"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "Diskuter Windhawk på GitHub Discussions"
       discussMods: "Diskuter Windhawk-mods på GitHub Discussions"
       browseLinks: "Bla gjennom andre nyttige lenker"
@@ -766,6 +810,8 @@ app:
       windhawkChangelog: "Windhawk-endringslogg"
       community: "Fellesskap"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Windhawk-mods - GitHub Discussions"
       documentation: "Dokumentasjon"
@@ -778,5 +824,13 @@ app:
       title: "Oppdater Windhawk"
       newVersionAvailable: "En ny versjon av Windhawk er tilgjengelig"
       whatsNew: "Hva er nytt"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Opphavsrett"

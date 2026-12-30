@@ -171,6 +171,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -718,6 +719,45 @@ app:
     offButton: "Təhlükəsiz rejimi söndür"
     offConfirm: "Parametrləri tətbiq etmək üçün Windhawk yenidən başladılacaq."
     offConfirmOk: "Əminəm"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "Önbaxışdan əvvəl mod kompilyasiya edilməlidir"
   sidebar:
@@ -744,8 +784,12 @@ app:
       contributeTranslation: "Tərcüməyə dəstək olun!"
     home:
       tagline: "Windows proqramlarını istədiyiniz kimi fərdiləşdirin!"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "İcmaya qoşul!"
       joinDiscord: "Discord-a qoşul!"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "Windhawk haqqında danış!"
       discussMods: "Modlar haqqında danış!"
       browseLinks: "Keçidlərə bax!"
@@ -766,6 +810,8 @@ app:
       windhawkChangelog: "Buraxılış qeydləri"
       community: "İcma"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Müzakirələr"
       modsDiscussions: "Mod müzakirələri"
       documentation: "Bələdçilər və sənədlər"
@@ -778,5 +824,13 @@ app:
       title: "Windhawk-ı endir"
       newVersionAvailable: "Yeni versiya çıxdı!"
       whatsNew: "Bu versiyada nə dəyişdi?"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Müəllif hüququ"

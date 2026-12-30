@@ -171,6 +171,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -718,6 +719,45 @@ app:
     offButton: "Veilige modus uitschakelen"
     offConfirm: "Windhawk wordt opnieuw gestart om de instellingen toe te passen."
     offConfirmOk: "Windhawk opnieuw opstarten"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "Mod moet worden gecompileerd voordat deze kan worden bekeken"
   sidebar:
@@ -744,8 +784,12 @@ app:
       contributeTranslation: "Een nieuwe vertaling toevoegen"
     home:
       tagline: "De personalisatie marktplaats voor Windows programma's"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "Raak betrokken"
       joinDiscord: "Word lid van de Windhawk community op Discord"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "Bespreek Windhawk op GitHub Discussions"
       discussMods: "Bespreek Windhawk mods op GitHub Discussions"
       browseLinks: "Bladeren naar andere nuttige links"
@@ -766,6 +810,8 @@ app:
       windhawkChangelog: "Windhawk wijzigingslog"
       community: "Community"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Windhawk Mods - GitHub Discussions"
       documentation: "Documentatie"
@@ -778,5 +824,13 @@ app:
       title: "Windhawk updaten"
       newVersionAvailable: "Er is een nieuwe versie van Windhawk beschikbaar."
       whatsNew: "Wat is er nieuw"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Copyright"

@@ -171,6 +171,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -718,6 +719,45 @@ app:
     offButton: "Güvenli modu kapat"
     offConfirm: "Ayarları uygulamak için Windhawk yeniden başlatılacak."
     offConfirmOk: "Eminim"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "Önizleme yapılmadan önce modun derlenmesi gerekir"
   sidebar:
@@ -744,8 +784,12 @@ app:
       contributeTranslation: "Çeviriye destek ol!"
     home:
       tagline: "Windows programlarını dilediğiniz gibi özelleştirin!"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "Topluluğa Katıl!"
       joinDiscord: "Discord'a Katıl!"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "Windhawk Hakkında Konuş!"
       discussMods: "Modlar Hakkında Konuş!"
       browseLinks: "Bağlantılara Göz At!"
@@ -766,6 +810,8 @@ app:
       windhawkChangelog: "Sürüm Notları"
       community: "Topluluk"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Tartışmalar"
       modsDiscussions: "Mod Sohbetleri"
       documentation: "Rehberler ve Belgeler"
@@ -778,5 +824,13 @@ app:
       title: "Windhawk'ı İndir"
       newVersionAvailable: "Yeni bir sürüm çıktı!"
       whatsNew: "Bu sürümde neler değişti?"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Telif Hakkı"

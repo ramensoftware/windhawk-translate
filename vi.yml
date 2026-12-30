@@ -169,6 +169,7 @@ app:
         nameTooLong: ~
         emailInvalid: ~
         review:
+          offTopic: ~
           purpose: ~
           content: ~
           version: ~
@@ -702,6 +703,45 @@ app:
     offButton: "Tắt Chế độ an toàn"
     offConfirm: "Windhawk sẽ khởi động lại để áp dụng cài đặt."
     offConfirmOk: "Khởi động lại Windhawk"
+  community:
+    bar: ~
+    barAction: ~
+    title: ~
+    intro: ~
+    sponsor: ~
+    moreOptions: ~
+    skip: ~
+    skipped: ~
+    undo: ~
+    complete: ~
+    later: ~
+    remindTomorrow: ~
+    remindInWeek: ~
+    remindInMonth: ~
+    neverRemind: ~
+    thanksTitle: ~
+    thanksText: ~
+    networks:
+      github:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      x:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      reddit:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
+      discord:
+        name: ~
+        description: ~
+        action: ~
+        done: ~
   modPreview:
     notCompiled: "Bạn cần biên dịch mod trước khi có thể xem trước"
   sidebar:
@@ -728,8 +768,12 @@ app:
       contributeTranslation: "Đóng góp bản dịch mới"
     home:
       tagline: "Nơi tùy biến (Customization marketplace) cho Windows và ứng dụng"
+      betaAnnouncement: ~
+      betaAnnouncementBadge: ~
       getInvolved: "Tham gia cùng chúng tôi"
       joinDiscord: "Tham gia cộng đồng Windhawk trên Discord"
+      joinReddit: ~
+      followX: ~
       discussWindhawk: "Thảo luận về Windhawk trên GitHub Discussions"
       discussMods: "Thảo luận về các mod trên GitHub Discussions"
       browseLinks: "Duyệt các liên kết hữu ích khác"
@@ -750,6 +794,8 @@ app:
       windhawkChangelog: "Lịch sử thay đổi (Changelog)"
       community: "Cộng đồng"
       discord: "Discord"
+      reddit: ~
+      x: ~
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Các mod Windhawk - GitHub Discussions"
       documentation: "Tài liệu"
@@ -762,5 +808,13 @@ app:
       title: "Cập nhật Windhawk"
       newVersionAvailable: "Đã có phiên bản Windhawk mới"
       whatsNew: "Có gì mới"
+    beta:
+      title: ~
+      description: ~
+      reportBugs: ~
+      download: ~
+      version: ~
+      stableVersion: ~
+      releaseNotes: ~
     footer:
       copyright: "Bản quyền"
