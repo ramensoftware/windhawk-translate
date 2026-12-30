@@ -1,94 +1,94 @@
 setup:
-  ^SetupCaption: "نصب $(^Name) نسخه v${VERSION_DISPLAY}"
-  ^UninstallCaption: "حذف $(^Name) نسخه v${VERSION_DISPLAY}"
-  SECTION_MAIN: "$(^NameDA) (الزامی)"
-  SECTION_STARTMENU: "میانبرهای منوی استارت"
-  SECTION_DESKTOP: "میانبر دسکتاپ"
+  ^SetupCaption: "نصب $(^Name) نسخه ${VERSION_DISPLAY}"
+  ^UninstallCaption: "حذف نصب $(^Name) نسخه ${VERSION_DISPLAY}"
+  SECTION_MAIN: "$(^NameDA) (ضروری)"
+  SECTION_STARTMENU: "میان‌برهای منوی استارت"
+  SECTION_DESKTOP: "میان‌بر دسکتاپ"
   SECTION_DEVTOOLS: "ابزارهای توسعه"
-  INSTALLER_RUNNING: "نصب‌کننده $(^Name) در حال اجراست"
-  NON_EMPTY_FOLDER_ERROR: "$(^Name) نمی‌تواند در یک پوشه غیرخالی نصب شود"
+  INSTALLER_RUNNING: "نصب‌کننده $(^Name) هم‌اکنون در حال اجراست"
+  NON_EMPTY_FOLDER_ERROR: "$(^Name) را نمی‌توان در یک پوشه غیرخالی نصب کرد"
   OPEN_PROGRAM: "باز کردن $(^NameDA)"
   CLEANCONFIRM: "حذف تنظیمات برنامه"
-  INSTALLED_HEADER: "قبلاً نصب شده"
+  INSTALLED_HEADER: "پیش‌تر نصب شده است"
   INSTALLED_TEXT: "عملیات مورد نظر را انتخاب کنید."
-  INSTALLED_SAME: "نسخه $(^NameDA) v${VERSION_DISPLAY} قبلاً نصب شده است. عملیاتی که می‌خواهید انجام دهید را انتخاب کنید."
-  INSTALLED_OLD: "یک نسخه قدیمی‌تر از $(^NameDA) روی سیستم شما نصب است. عملیاتی که می‌خواهید انجام دهید را انتخاب کنید."
-  INSTALLED_NEW: "یک نسخه جدیدتر از $(^NameDA) قبلاً نصب شده است! توصیه نمی‌شود که نسخه قدیمی‌تر را نصب کنید. اگر واقعاً می‌خواهید این نسخه قدیمی را نصب کنید، بهتر است ابتدا نسخه فعلی را حذف کنید. عملیاتی که می‌خواهید انجام دهید را انتخاب کنید."
+  INSTALLED_SAME: "$(^NameDA) نسخه ${VERSION_DISPLAY} هم‌اکنون نصب است. عملیات مورد نظر خود را انتخاب کنید."
+  INSTALLED_OLD: "نسخه قدیمی‌تری از $(^NameDA) روی سیستم شما نصب است. عملیات مورد نظر خود را انتخاب کنید."
+  INSTALLED_NEW: "نسخه جدیدتری از $(^NameDA) هم‌اکنون نصب است! نصب نسخه قدیمی‌تر توصیه نمی‌شود. اگر واقعاً قصد نصب این نسخه قدیمی‌تر را دارید، بهتر است ابتدا نسخه فعلی را حذف نصب کنید. عملیات مورد نظر خود را انتخاب کنید."
   REINSTALL: "نصب مجدد"
-  UPDATE: "بروزرسانی"
+  UPDATE: "به‌روزرسانی"
   UNINSTALL: "حذف نصب"
-  UNINSTALL_CURRENT: "حذف نسخه فعلی"
-  NO_UNINSTALL: "حذف نکردن"
+  UNINSTALL_CURRENT: "حذف نصب نسخه فعلی"
+  NO_UNINSTALL: "حذف نصب نشود"
   INSTTYPE_HEADER: "نوع نصب"
-  INSTTYPE_TEXT: "نوع نصبی که می‌خواهید انجام دهید را انتخاب کنید."
-  INSTTYPE_INTRO: "به برنامه نصب $(^NameDA) خوش آمدید. برای شروع، لطفاً نوع نصب مورد نظر را انتخاب کنید."
-  INSTTYPE_STANDARD: "نصب استاندارد (پیشنهادی)"
-  INSTTYPE_STANDARD_DESC: "نصب $(^NameDA) برای همه کاربران این دستگاه."
-  INSTTYPE_PORTABLE: "نصب قابل حمل (Portable)"
-  INSTTYPE_PORTABLE_DESC: "استخراج نسخه قابل حمل $(^NameDA). در حالت قابل حمل، تمام داده‌های پیکربندی در پوشه برنامه ذخیره می‌شود و هیچ اطلاعاتی در رجیستری نوشته نمی‌شود."
+  INSTTYPE_TEXT: "نوع نصب مورد نظر را انتخاب کنید."
+  INSTTYPE_INTRO: "به دستیار نصب $(^NameDA) خوش آمدید. برای شروع، لطفاً نوع نصب دلخواه را انتخاب کنید."
+  INSTTYPE_STANDARD: "نصب استاندارد (توصیه‌شده)"
+  INSTTYPE_STANDARD_DESC: "نصب $(^NameDA) برای همه کاربران این رایانه."
+  INSTTYPE_PORTABLE: "نصب پرتابل (قابل حمل)"
+  INSTTYPE_PORTABLE_DESC: "استخراج نسخه پرتابل $(^NameDA). در حالت پرتابل، تمام داده‌های پیکربندی در پوشه برنامه ذخیره می‌شوند و هیچ اطلاعاتی در رجیستری ثبت نمی‌شود."
   EXTRACTING_FILES: "در حال استخراج فایل‌ها... %s"
   INETC_DOWNLOADING: "در حال دانلود %s"
   INETC_CONNECTING: "در حال اتصال..."
   INETC_SECOND: "ثانیه"
   INETC_MINUTE: "دقیقه"
   INETC_HOUR: "ساعت"
-  INETC_PROGRESS: "%dkB (%d%%) از %dkB @ %d.%01dkB/s"
+  INETC_PROGRESS: "%d کیلوبایت (%d%%) از %d کیلوبایت با سرعت %d.%01d کیلوبایت بر ثانیه"
   INETC_REMAINING: " (%d %s%s باقی‌مانده)"
 tray:
-  TRAY_OPEN: "باز کردن ویندهاک (Windhawk)"
-  TRAY_LOADED_MODS: "مادهای بارگذاری شده"
-  TRAY_TOOLKIT: "جعبه‌ابزار"
+  TRAY_OPEN: "باز کردن Windhawk"
+  TRAY_LOADED_MODS: "مادهای بارگذاری‌شده"
+  TRAY_TOOLKIT: "جعبه ابزار"
   TRAY_EXIT: "خروج"
-  EXITDLG_TITLE: "خروج از ویندهاک"
-  EXITDLG_CONTENT: "ویندهاک بسته خواهد شد و تمام مادها غیرفعال می‌شوند. ویندهاک در راه‌اندازی بعدی سیستم به‌صورت خودکار اجرا خواهد شد، مگر اینکه گزینه زیر را تیک بزنید."
+  EXITDLG_TITLE: "خروج از Windhawk"
+  EXITDLG_CONTENT: "Windhawk بسته خواهد شد و تمام مادها از حافظه خارج می‌شوند. Windhawk در راه‌اندازی بعدی سیستم به‌صورت خودکار اجرا خواهد شد، مگر اینکه گزینه زیر تیک خورده باشد."
   EXITDLG_CHECKBOX_AUTOSTART: "در راه‌اندازی بعدی سیستم به‌صورت خودکار اجرا نشود"
-  EXITDLG_BUTTON_EXIT: "خروج از ویندهاک"
+  EXITDLG_BUTTON_EXIT: "خروج از Windhawk"
   EXITDLG_BUTTON_CANCEL: "لغو"
-  NOTIFICATION_UPDATE_APP: "نسخه جدیدی از ویندهاک موجود است"
-  NOTIFICATION_UPDATE_APP_MOD: "نسخه جدیدی از ویندهاک موجود است و یک ماد قابل بروزرسانی است"
-  NOTIFICATION_UPDATE_APP_MODS: "نسخه جدیدی از ویندهاک موجود است و %d ماد قابل بروزرسانی هستند"
-  NOTIFICATION_UPDATE_MOD: "یک ماد ویندهاک قابل بروزرسانی است"
-  NOTIFICATION_UPDATE_MODS: "%d ماد ویندهاک قابل بروزرسانی هستند"
-  TASKDLG_TITLE_LOADED_MODS: "مادهای بارگذاری شده"
-  TASKDLG_TITLE_TASKS_IN_PROGRESS: "وظایف ماد در حال انجام"
-  TASKDLG_BUTTON_OPEN_APP: "باز کردن ویندهاک"
+  NOTIFICATION_UPDATE_APP: "نسخه جدیدی از Windhawk در دسترس است"
+  NOTIFICATION_UPDATE_APP_MOD: "نسخه جدیدی از Windhawk در دسترس است و یک ماد نیز قابل به‌روزرسانی است"
+  NOTIFICATION_UPDATE_APP_MODS: "نسخه جدیدی از Windhawk در دسترس است و %d ماد نیز قابل به‌روزرسانی هستند"
+  NOTIFICATION_UPDATE_MOD: "یک ماد Windhawk قابل به‌روزرسانی است"
+  NOTIFICATION_UPDATE_MODS: "%d ماد Windhawk قابل به‌روزرسانی هستند"
+  TASKDLG_TITLE_LOADED_MODS: "مادهای بارگذاری‌شده"
+  TASKDLG_TITLE_TASKS_IN_PROGRESS: "عملیات ماد در حال انجام"
+  TASKDLG_BUTTON_OPEN_APP: "باز کردن Windhawk"
   TASKDLG_COLUMN_MOD: "ماد"
-  TASKDLG_COLUMN_PROCESS: "پردازش"
+  TASKDLG_COLUMN_PROCESS: "فرایند"
   TASKDLG_COLUMN_PID: "PID"
   TASKDLG_COLUMN_STATUS: "وضعیت"
   TASKDLG_STATUS_PENDING: "در انتظار..."
   TASKDLG_STATUS_LOADING: "در حال بارگذاری..."
-  TASKDLG_STATUS_LOADED: "بارگذاری شد"
-  TASKDLG_STATUS_UNLOADED: "تخلیه شد"
-  TASKDLG_TASK_INITIALIZING: "در حال راه‌اندازی..."
+  TASKDLG_STATUS_LOADED: "بارگذاری‌شده"
+  TASKDLG_STATUS_UNLOADED: "بارگذاری‌نشده"
+  TASKDLG_TASK_INITIALIZING: "در حال آماده‌سازی..."
   TASKDLG_TASK_LOADING_SYMBOLS: "در حال بارگذاری نمادها..."
   TASKDLG_TASK_WAITING_FOR_SYMBOLS: "در انتظار نمادها..."
-  TASKDLG_TASK_UNINITIALIZING: "در حال غیرفعال‌سازی..."
+  TASKDLG_TASK_UNINITIALIZING: "در حال پایان‌دهی..."
   TASKDLG_PROCESS_SUSPENDED: "(معلق)"
-  TOOLKITDLG_TITLE: "جعبه‌ابزار ویندهاک"
-  TOOLKITDLG_EXPLANATION_CRASH: "ناپایداری سیستم شناسایی شد که ممکن است ناشی از یکی از مادهای ویندهاک باشد. خروج از ویندهاک یا اجرای مجدد آن در حالت ایمن (Safe Mode) ممکن است مشکل را حل کند."
-  TOOLKITDLG_BUTTON_OPEN: "باز کردن ویندهاک"
-  TOOLKITDLG_BUTTON_LOADED_MODS: "مادهای بارگذاری شده"
-  TOOLKITDLG_BUTTON_EXIT: "خروج از ویندهاک"
+  TOOLKITDLG_TITLE: "جعبه ابزار Windhawk"
+  TOOLKITDLG_EXPLANATION_CRASH: "ناپایداری سیستم شناسایی شد که ممکن است ناشی از یکی از مادهای Windhawk باشد. خروج از Windhawk یا اجرای مجدد آن در حالت ایمن ممکن است به رفع مشکل کمک کند."
+  TOOLKITDLG_BUTTON_OPEN: "باز کردن Windhawk"
+  TOOLKITDLG_BUTTON_LOADED_MODS: "مادهای بارگذاری‌شده"
+  TOOLKITDLG_BUTTON_EXIT: "خروج از Windhawk"
   TOOLKITDLG_BUTTON_SAFE_MODE: "حالت ایمن"
-  TOOLKITDLG_BUTTON_CLOSE: "بستن جعبه‌ابزار"
+  TOOLKITDLG_BUTTON_CLOSE: "بستن جعبه ابزار"
   SAFE_MODE_TITLE: "اجرای مجدد در حالت ایمن"
-  SAFE_MODE_TEXT: "ویندهاک با غیرفعال بودن تمام قابلیت‌های تزریق کد مجدداً اجرا خواهد شد."
+  SAFE_MODE_TEXT: "Windhawk مجدداً با غیرفعال شدن تمام قابلیت‌های تزریق کد اجرا خواهد شد."
   SAFE_MODE_DETECTED_TITLE: "حالت ایمن"
-  SAFE_MODE_DETECTED_TEXT: "ویندوز در حالت ایمن (Safe Mode) در حال اجراست. آیا می‌خواهید حالت ایمن را در ویندهاک فعال کنید؟ تمام قابلیت‌های تزریق کد غیرفعال خواهند شد."
+  SAFE_MODE_DETECTED_TEXT: "ویندوز در حالت ایمن اجرا شده است. آیا می‌خواهید حالت ایمن را در Windhawk فعال کنید؟ تمام قابلیت‌های تزریق کد غیرفعال خواهند شد."
 app:
   general:
     status:
       loading: "در حال بارگذاری..."
       loadingFailed: "بارگذاری ناموفق بود، لطفاً اتصال اینترنت خود را بررسی کنید"
-      loadingFailedTitle: "بارگذاری ناموفق"
+      loadingFailedTitle: "بارگذاری ناموفق بود"
       loadingFailedSubtitle: "لطفاً اتصال اینترنت خود را بررسی کرده و دوباره تلاش کنید"
       tryAgain: "تلاش مجدد"
-      updating: "در حال بروزرسانی..."
+      updating: "در حال به‌روزرسانی..."
       installing: "در حال نصب..."
       compiling: "در حال کامپایل..."
-      canceling: ~
-      loggingEnabled: "ثبت وقایع دیباگ (Debug logging) فعال است"
+      canceling: "در حال لغو..."
+      loggingEnabled: "ثبت گزارش اشکال‌زدایی فعال است"
     contextMenu:
       cut: "برش"
       copy: "کپی"
@@ -98,685 +98,685 @@ app:
       cancel: "لغو"
       close: "بستن"
       save: "ذخیره"
-      update: "بروزرسانی"
+      update: "به‌روزرسانی"
       download: "دانلود"
     modAuthor:
-      title: "نویسنده ماد"
-      homepage: "صفحه اصلی"
+      title: "سازنده ماد"
+      homepage: "وب‌سایت"
       github: "گیت‌هاب"
       twitter: "ایکس (توییتر)"
   errors:
-    commandFailed: ~
+    commandFailed: "خطایی رخ داد"
   appHeader:
     home: "خانه"
     explore: "کاوش"
     settings: "تنظیمات"
     about: "درباره"
   logPane:
-    title: ~
-    clear: ~
-    wrapOn: ~
-    wrapOff: ~
-    autoScrollOn: ~
-    autoScrollOff: ~
+    title: "گزارش‌های اشکال‌زدایی"
+    clear: "پاک کردن خروجی"
+    wrapOn: "فعال کردن شکستن خطوط"
+    wrapOff: "غیرفعال کردن شکستن خطوط"
+    autoScrollOn: "فعال کردن پیمایش خودکار"
+    autoScrollOff: "غیرفعال کردن پیمایش خودکار"
   mod:
-    updateAvailable: "بروزرسانی موجود است"
-    installed: "نصب شده"
+    updateAvailable: "به‌روزرسانی در دسترس است"
+    installed: "نصب‌شده"
     details: "جزئیات"
-    downgrade: "بازگشت به نسخه قبل"
+    downgrade: "تنزل نسخه"
     install: "نصب"
     compile: "کامپایل"
     disable: "غیرفعال کردن"
     enable: "فعال کردن"
     edit: "ویرایش"
-    fork: "انشعاب (Fork)"
+    fork: "فورک"
     remove: "حذف"
     removeConfirm: "آیا مطمئن هستید که می‌خواهید این ماد را حذف کنید؟"
     removeConfirmOk: "حذف ماد"
     donate: "حمایت مالی"
-    notCompiled: "ماد نیاز به کامپایل دارد"
-    editedLocally: "ماد به‌صورت محلی ویرایش شده است"
-    external: ~
+    notCompiled: "این ماد نیاز به کامپایل دارد"
+    editedLocally: "این ماد به‌صورت محلی ویرایش شده است"
+    external: "ماد خارجی: بررسی نشده است. استفاده با مسئولیت خودتان."
     noDescription: "(بدون توضیحات)"
     users_one: "{{formattedCount}} کاربر"
     users_other: "{{formattedCount}} کاربر"
-    reviews_one: ~
-    reviews_other: ~
+    reviews_one: "{{formattedCount}} دیدگاه"
+    reviews_other: "{{formattedCount}} دیدگاه"
     reviews:
-      label: ~
-      title: ~
-      none: ~
-      showMore: ~
-      loadFailed: ~
-      write: ~
-      reply: ~
-      collapse: ~
-      expand: ~
-      vote: ~
-      voted: ~
-      voteFailed: ~
-      undo: ~
-      undoFailed: ~
+      label: "دیدگاه‌ها"
+      title: "دیدگاه‌ها برای {{name}}"
+      none: "هنوز دیدگاهی ثبت نشده است"
+      showMore: "نمایش بیشتر"
+      loadFailed: "بارگذاری دیدگاه‌ها ناموفق بود"
+      write: "ثبت دیدگاه"
+      reply: "پاسخ"
+      collapse: "بستن دیدگاه {{name}}"
+      expand: "باز کردن دیدگاه {{name}}"
+      vote: "مفید بود"
+      voted: "این دیدگاه برای شما مفید بود"
+      voteFailed: "ثبت رأی ناموفق بود"
+      undo: "برای لغو دوباره کلیک کنید"
+      undoFailed: "لغو رأی ناموفق بود"
       sort:
-        label: ~
-        top: ~
-        newest: ~
+        label: "مرتب‌سازی بر اساس"
+        top: "برترین‌ها"
+        newest: "جدیدترین‌ها"
       form:
-        name: ~
-        email: ~
-        emailHint: ~
-        contentHint: ~
-        submit: ~
-        nameRequired: ~
-        nameTooLong: ~
-        emailInvalid: ~
+        name: "نام"
+        email: "ایمیل"
+        emailHint: "به‌صورت عمومی نمایش داده نمی‌شود"
+        contentHint: "قالب‌بندی مارک‌داون (Markdown) پشتیبانی می‌شود"
+        submit: "ارسال"
+        nameRequired: "لطفاً نام خود را وارد کنید"
+        nameTooLong: "نام بیش از حد طولانی است"
+        emailInvalid: "لطفاً یک نشانی ایمیل معتبر وارد کنید"
         review:
-          purpose: ~
-          content: ~
-          version: ~
-          posted: ~
-          failed: ~
-          contentRequired: ~
-          contentTooShort: ~
-          contentTooLong: ~
-          contentInvalid: ~
+          purpose: "تجربه خود را از این ماد به اشتراک بگذارید تا به دیگران در تصمیم‌گیری برای نصب آن کمک کنید. باگی پیدا کرده‌اید یا ایده‌ای برای ویژگی جدید دارید؟ لطفاً به‌جای اینجا، <0>در گیت‌هاب یک گزارش (Issue) ثبت کنید</0>."
+          content: "دیدگاه"
+          version: "در حال ثبت دیدگاه برای نسخه {{version}}"
+          posted: "سپاسگزاریم؛ دیدگاه شما پس از بررسی نمایش داده خواهد شد"
+          failed: "ارسال دیدگاه ناموفق بود"
+          contentRequired: "لطفاً دیدگاه خود را بنویسید"
+          contentTooShort: "لطفاً جزئیات بیشتری اضافه کنید تا دیدگاهتان مفیدتر باشد، یا به‌جای آن به ماد امتیاز دهید یا به دیدگاهی که با آن موافقید رأی دهید"
+          contentTooLong: "دیدگاه بیش از حد طولانی است"
+          contentInvalid: "دیدگاه حاوی نویسه‌هایی است که قابل ارسال نیستند"
         reply:
-          content: ~
-          version: ~
-          posted: ~
-          failed: ~
-          contentRequired: ~
-          contentTooShort: ~
-          contentTooLong: ~
-          contentInvalid: ~
-    notRated: "به این ماد هنوز امتیازی داده نشده است"
-    loggingEnabledInAdvancedTab: "ثبت وقایع دیباگ در زبانه پیشرفته ماد فعال است"
-    sourceHashMismatch: ~
+          content: "پاسخ"
+          version: "در حال پاسخ با نسخه نصب‌شده {{version}}"
+          posted: "سپاسگزاریم؛ پاسخ شما پس از بررسی نمایش داده خواهد شد"
+          failed: "ارسال پاسخ ناموفق بود"
+          contentRequired: "لطفاً پاسخ خود را بنویسید"
+          contentTooShort: "لطفاً جزئیات بیشتری اضافه کنید تا پاسختان مفیدتر باشد، یا در صورت موافقت با دیدگاه به آن رأی دهید"
+          contentTooLong: "پاسخ بیش از حد طولانی است"
+          contentInvalid: "پاسخ حاوی نویسه‌هایی است که قابل ارسال نیستند"
+    notRated: "هنوز به این ماد امتیازی داده نشده است"
+    loggingEnabledInAdvancedTab: "ثبت گزارش اشکال‌زدایی در زبانه پیشرفته این ماد فعال است"
+    sourceHashMismatch: "کد دانلودشده با نسخه فهرست‌شده برای این ماد مطابقت ندارد. ممکن است سازنده آن را به‌روزرسانی یا حذف کرده باشد."
     nuked:
-      badge: ~
-      title: ~
-      versionUnavailable: ~
-      restoredByUpdate: ~
-      staysDisabled: ~
+      badge: "غیرفعال‌شده توسط کاتالوگ"
+      title: "غیرفعال‌شده توسط کاتالوگ مادهای Windhawk"
+      versionUnavailable: "این نسخه از ماد غیرفعال شده و قابل مشاهده نیست."
+      restoredByUpdate: "به‌روزرسانی به آخرین نسخه، ماد را بازیابی می‌کند."
+      staysDisabled: "تا زمان برطرف شدن مشکل، این ماد قابل فعال‌سازی نیست."
   modDetails:
     header:
-      installedVersion: "نسخه نصب شده"
+      installedVersion: "نسخه نصب‌شده"
       latestVersion: "آخرین نسخه"
       loading: "در حال بارگذاری..."
-      loadingFailed: "بارگذاری ناموفق"
+      loadingFailed: "بارگذاری ناموفق بود"
       otherVersions: "سایر نسخه‌ها"
-      selectedVersion: "انتخاب شده: {{version}}"
+      selectedVersion: "انتخاب‌شده: {{version}}"
       modId: "شناسه ماد"
       modVersion: "نسخه ماد"
-      lastUpdated: "آخرین بروزرسانی"
+      lastUpdated: "آخرین به‌روزرسانی"
       processes:
-        all: "همه پردازش‌ها"
-        allBut: "همه به جز {{list}}"
-        except: "{{included}} به جز {{excluded}}"
+        all: "همه فرایندها"
+        allBut: "همه به‌جز {{list}}"
+        except: "{{included}} به‌جز {{excluded}}"
         tooltip:
-          targets: "پردازش‌های هدف"
-          excluded: "مستثنی شده"
-          customListsNote: "لیست‌های سفارشی برای شامل یا رد کردن پردازش‌ها در زبانه پیشرفته برای این ماد تعریف شده‌اند"
-          patternsMatchCriticalSystemProcessesNote: "الگوهای لیست شمول برای پردازش‌های حیاتی سیستم در نظر گرفته می‌شوند (تنظیم شده در زبانه پیشرفته)"
+          targets: "فرایندهای هدف"
+          excluded: "مستثناشده"
+          customListsNote: "فهرست‌های سفارشی شمول/استثنای فرایند برای این ماد در زبانه پیشرفته تعریف شده‌اند"
+          patternsMatchCriticalSystemProcessesNote: "الگوهای فهرست شمول برای فرایندهای حیاتی سیستم در این ماد در نظر گرفته می‌شوند (تنظیم‌شده در زبانه پیشرفته)"
     userConfig:
-      label: ~
-      tooltip: ~
-      unknownUserName: ~
+      label: "پیکربندی کاربر"
+      tooltip: "تنظیمات و پیکربندی نمایش‌داده‌شده برای این ماد فقط برای کاربر فعلی اعمال می‌شود: {{userName}}"
+      unknownUserName: "(ناشناخته)"
     version:
-      title: ~
+      title: "انتخاب نسخه"
       preRelease: "پیش‌انتشار"
       select: "انتخاب"
     updates:
-      disableForVersion: ~
-      disableAll: ~
-      allow: ~
+      disableForVersion: "رد کردن نسخه {{version}}"
+      disableAll: "هرگز به‌روزرسانی پیشنهاد نشود"
+      allow: "اجازه به‌روزرسانی"
     details:
       title: "جزئیات"
       noData: "جزئیات ماد موجود نیست."
     modLink:
-      openInBrowser: ~
-      copyLink: ~
-      copied: ~
-      share: ~
-      linkCopied: ~
+      openInBrowser: "باز کردن در مرورگر"
+      copyLink: "کپی پیوند"
+      copied: "کپی شد"
+      share: "اشتراک‌گذاری"
+      linkCopied: "پیوند کپی شد"
     settings:
       title: "تنظیمات"
-      noData: "هیچ تنظیماتی برای این ماد موجود نیست."
+      noData: "هیچ تنظیمی برای این ماد موجود نیست."
       saveButton: "ذخیره تنظیمات"
       sampleValue: "مقدار نمونه"
-      pickColor: ~
-      browseFile: ~
-      browseFolder: ~
-      colorExpected: ~
-      pathExpected: ~
-      integerExpected: ~
-      numberExpected: ~
-      numberExpectedBetween: ~
-      numberExpectedAtLeast: ~
-      numberExpectedAtMost: ~
-      hotkeyEmpty: ~
-      hotkeyNotSet: ~
-      hotkeyPressKey: ~
-      hotkeyClear: ~
-      hotkeyEdit: ~
-      hotkeyKey: ~
-      hotkeyStoredAs: ~
-      hotkeyNotRecorded: ~
-      hotkeyCaptureUnavailable: ~
+      pickColor: "انتخاب رنگ"
+      browseFile: "انتخاب فایل"
+      browseFolder: "انتخاب پوشه"
+      colorExpected: "رنگی با قالب {{layout}} وارد کنید یا خالی بگذارید"
+      pathExpected: "یک مسیر مطلق وارد کنید یا خالی بگذارید"
+      integerExpected: "یک عدد صحیح از {{min}} تا {{max}} وارد کنید"
+      numberExpected: "یک عدد وارد کنید"
+      numberExpectedBetween: "عددی از {{min}} تا {{max}} وارد کنید"
+      numberExpectedAtLeast: "عددی دست‌کم برابر با {{min}} وارد کنید"
+      numberExpectedAtMost: "عددی حداکثر برابر با {{max}} وارد کنید"
+      hotkeyEmpty: "برای تعیین میان‌بُر کلیک کنید"
+      hotkeyNotSet: "تنظیم نشده"
+      hotkeyPressKey: "یک کلید میان‌بُر فشار دهید..."
+      hotkeyClear: "پاک کردن"
+      hotkeyEdit: "ویرایش میان‌بُر"
+      hotkeyKey: "کلید"
+      hotkeyStoredAs: "ذخیره‌شده به‌عنوان"
+      hotkeyNotRecorded: "میان‌بُر ثبت‌نشده است"
+      hotkeyCaptureUnavailable: "ثبت خودکار کلید میان‌بُر امکان‌پذیر نیست. لطفاً آن را به‌صورت دستی تنظیم کنید."
       arrayItemAdd: "افزودن مورد جدید"
-      arrayItemMoveUp: ~
-      arrayItemMoveDown: ~
+      arrayItemMoveUp: "انتقال مورد به بالا"
+      arrayItemMoveDown: "انتقال مورد به پایین"
       arrayItemRemove: "حذف مورد"
-      arrayItemCollapse: ~
-      arrayItemExpand: ~
-      arrayItemNumber: ~
-      arrayItemsRemoveAll: ~
-      arrayItemsRemoveAllConfirm: ~
-      nonDefault: ~
-      unsaved: ~
-      nonDefaultUnsaved: ~
-      descriptionOf: ~
-      resetToDefault: ~
-      resetToDefaultValue: ~
-      resetToDefaultOf: ~
-      resetToDefaultValueOf: ~
-      resetAll: ~
-      resetAllConfirm: ~
+      arrayItemCollapse: "جمع کردن مورد {{number}}"
+      arrayItemExpand: "باز کردن مورد {{number}}"
+      arrayItemNumber: "مورد {{number}}"
+      arrayItemsRemoveAll: "حذف همه موارد"
+      arrayItemsRemoveAllConfirm: "آیا مطمئن هستید که می‌خواهید همه موارد این تنظیم را حذف کنید؟"
+      nonDefault: "غیرپیش‌فرض"
+      unsaved: "ذخیره‌نشده"
+      nonDefaultUnsaved: "غیرپیش‌فرض، ذخیره‌نشده"
+      descriptionOf: "توضیحات {{name}}"
+      resetToDefault: "بازنشانی به پیش‌فرض"
+      resetToDefaultValue: "بازنشانی به پیش‌فرض: {{value}}"
+      resetToDefaultOf: "بازنشانی {{name}} به پیش‌فرض"
+      resetToDefaultValueOf: "بازنشانی {{name}} به پیش‌فرض: {{value}}"
+      resetAll: "بازنشانی همه به پیش‌فرض"
+      resetAllConfirm: "آیا مطمئن هستید که می‌خواهید تمام تنظیمات را به مقادیر پیش‌فرض ماد بازنشانی کنید؟"
       yamlMode: "حالت متنی"
-      uiMode: "حالت بصری"
-      yamlInvalid: "فرمت YAML نامعتبر"
-      yamlParseError: "خطای پردازش YAML: {{error}}"
-      yamlInvalidKey: "کلید نامعتبر در YAML: '{{key}}' یک تنظیم معتبر نیست"
-      yamlTypeMismatch: "عدم تطابق نوع برای '{{key}}': انتظار می‌رفت {{expected}} باشد، اما {{actual}} دریافت شد"
-      yamlExpectedBoolean: ~
-      yamlExpectedInt32: ~
-      yamlExpectedIntegerBetween: ~
-      yamlExpectedIntegerAtLeast: ~
-      yamlExpectedIntegerAtMost: ~
-      yamlExpectedNumberBetween: ~
-      yamlExpectedNumberAtLeast: ~
-      yamlExpectedNumberAtMost: ~
-      yamlExpectedColor: ~
-      yamlExpectedPath: ~
-      unsavedChangesTitle: "تنظیمات ذخیره نشده"
-      unsavedChangesMessage: "شما تغییرات ذخیره نشده‌ای در تنظیمات دارید. آیا مطمئن هستید که می‌خواهید آن‌ها را نادیده بگیرید؟"
+      uiMode: "حالت دیداری"
+      yamlInvalid: "قالب YAML نامعتبر است"
+      yamlParseError: "خطای تجزیه YAML: {{error}}"
+      yamlInvalidKey: "کلید نامعتبر در YAML: «{{key}}» یک تنظیم معتبر نیست"
+      yamlTypeMismatch: "عدم تطابق نوع برای «{{key}}»: مقدار {{expected}} انتظار می‌رفت، اما {{actual}} دریافت شد"
+      yamlExpectedBoolean: "{{val1}}، {{val2}}، {{val3}} یا {{val4}}"
+      yamlExpectedInt32: "عدد صحیح ۳۲ بیتی"
+      yamlExpectedIntegerBetween: "عدد صحیح بین {{min}} و {{max}}"
+      yamlExpectedIntegerAtLeast: "عدد صحیح دست‌کم {{min}}"
+      yamlExpectedIntegerAtMost: "عدد صحیح حداکثر {{max}}"
+      yamlExpectedNumberBetween: "عدد بین {{min}} و {{max}}"
+      yamlExpectedNumberAtLeast: "عدد دست‌کم {{min}}"
+      yamlExpectedNumberAtMost: "عدد حداکثر {{max}}"
+      yamlExpectedColor: "خالی یا یک رنگ با قالب {{layout}}"
+      yamlExpectedPath: "خالی یا یک مسیر مطلق"
+      unsavedChangesTitle: "تنظیمات ذخیره‌نشده"
+      unsavedChangesMessage: "تغییرات ذخیره‌نشده‌ای در تنظیمات دارید. آیا مطمئن هستید که می‌خواهید آن‌ها را نادیده بگیرید؟"
       unsavedChangesLeave: "نادیده گرفتن تغییرات"
       unsavedChangesStay: "ادامه ویرایش"
-      readOnlyPreview: "این پیش‌نمایشی از تنظیمات ماد است. برای پیکربندی تنظیمات، ماد را نصب کنید."
-      compactView: ~
-      wordWrap: ~
-      expand: ~
-      collapse: ~
-      expandSetting: ~
-      collapseSetting: ~
-      foldedItems_one: ~
-      foldedItems_other: ~
-      foldedSettings_one: ~
-      foldedSettings_other: ~
+      readOnlyPreview: "این یک پیش‌نمایش از تنظیمات ماد است. برای پیکربندی تنظیمات، ماد را نصب کنید."
+      compactView: "نمای فشرده"
+      wordWrap: "شکستن خطوط"
+      expand: "باز کردن"
+      collapse: "جمع کردن"
+      expandSetting: "باز کردن {{name}}"
+      collapseSetting: "جمع کردن {{name}}"
+      foldedItems_one: "{{count}} مورد"
+      foldedItems_other: "{{count}} مورد"
+      foldedSettings_one: "{{count}} تنظیم"
+      foldedSettings_other: "{{count}} تنظیم"
     code:
       title: "کد منبع"
-      noData: "منبع ماد موجود نیست."
-      collapseExtra: "بستن راهنما و تنظیمات"
-      copy: ~
-      copied: ~
+      noData: "کد منبع ماد موجود نیست."
+      collapseExtra: "جمع کردن توضیحات و تنظیمات"
+      copy: "کپی کد منبع"
+      copied: "کپی شد"
       editor:
-        find: ~
-        next: ~
-        previous: ~
-        matchCase: ~
-        regexp: ~
-        byWord: ~
-        close: ~
-        currentMatch: ~
-        onLine: ~
-        goToLine: ~
-        go: ~
-        controlCharacter: ~
+        find: "جستجو"
+        next: "بعدی"
+        previous: "قبلی"
+        matchCase: "تطابق حروف کوچک و بزرگ"
+        regexp: "عبارت باقاعده (Regex)"
+        byWord: "واژه کامل"
+        close: "بستن"
+        currentMatch: "مورد منطبق فعلی"
+        onLine: "در خط"
+        goToLine: "رفتن به خط"
+        go: "برو"
+        controlCharacter: "نویسه کنترلی"
     changelog:
-      title: "لیست تغییرات"
-      loadingFailed: "بارگذاری لیست تغییرات ناموفق بود. <0>اینجا کلیک کنید</0> تا آن را در گیت‌هاب ببینید."
-      olderEntries: ~
+      title: "تاریخچه تغییرات"
+      loadingFailed: "بارگذاری تاریخچه تغییرات ناموفق بود. برای مشاهده در گیت‌هاب <0>اینجا کلیک کنید</0>."
+      olderEntries: "ورودی‌های قدیمی‌تر"
     advanced:
       title: "پیشرفته"
       debugLogging:
-        title: "ثبت وقایع دیباگ"
+        title: "ثبت گزارش اشکال‌زدایی"
         description: "می‌تواند برای عیب‌یابی مشکلات ماد مفید باشد."
-        none: "هیچ"
-        modLogs: "لاگ‌های ماد"
-        detailedLogs: "لاگ‌های دیباگ با جزئیات"
-        showLogButton: "نمایش خروجی لاگ"
+        none: "هیچ‌کدام"
+        modLogs: "گزارش‌های ماد"
+        detailedLogs: "گزارش‌های دقیق اشکال‌زدایی"
+        showLogButton: "نمایش خروجی گزارش"
       modSettings:
         title: "تنظیمات ماد"
-        description: "به راحتی تنظیمات ماد خود را صادر (Export) کرده یا به اشتراک بگذارید."
+        description: "به‌آسانی از تنظیمات ماد خود خروجی بگیرید یا آن را به اشتراک بگذارید."
         loadButton: "بارگذاری"
-        loadFormattedButton: "بارگذاری فرمت‌شده"
-        invalidData: "داده‌های JSON نامعتبر"
+        loadFormattedButton: "بارگذاری با قالب‌بندی"
+        invalidData: "داده JSON نامعتبر است"
       customList:
-        titleInclusion: "لیست سفارشی شمول پردازش‌ها"
-        descriptionInclusion: "یک لیست سفارشی از نام/مسیر فایل‌های اجرایی اضافی که ماد آن‌ها را هدف قرار می‌دهد. این لیست به لیست شمولی که نویسنده ماد تعریف کرده اضافه می‌شود تا مشخص شود کدام پردازش‌ها هدف قرار گیرند. برای هر پردازش، اگر مسیر فایل اجرایی با یکی از ورودی‌های شمول مطابقت داشته باشد و با هیچ ورودی حذفی مطابقت نداشته باشد، ماد بارگذاری می‌شود."
-        titleExclusion: "لیست سفارشی عدم شمول پردازش‌ها"
-        descriptionExclusion: "یک لیست سفارشی از نام/مسیر فایل‌های اجرایی اضافی که ماد آن‌ها را نادیده می‌گیرد. این لیست به لیست حذفی که نویسنده ماد تعریف کرده اضافه می‌شود. برای هر پردازش، اگر مسیر فایل اجرایی با یکی از ورودی‌های شمول مطابقت داشته باشد و با هیچ ورودی حذفی مطابقت نداشته باشد، ماد بارگذاری می‌شود."
-        processListPlaceholder: "نام/مسیر پردازش‌ها، هر کدام در یک خط، برای مثال:"
-        invalidCharactersWarning: "لیست پردازش حاوی کاراکترهای نامعتبری است که حذف خواهند شد: {{invalidCharacters}}"
+        titleInclusion: "فهرست سفارشی شمول فرایند"
+        descriptionInclusion: "فهرستی سفارشی از نام‌ها یا مسیرهای فایل اجرایی اضافی که ماد آن‌ها را هدف قرار می‌دهد. این فهرست به فهرست شمول تعریف‌شده توسط سازنده ماد اضافه می‌شود تا مشخص شود کدام فرایندها هدف قرار گیرند. برای هر فرایند، ماد زمانی بارگذاری می‌شود که مسیر فایل اجرایی با یکی از موارد شمول مطابقت داشته باشد و با هیچ‌یک از موارد استثنا مطابقت نکند."
+        titleExclusion: "فهرست سفارشی استثنای فرایند"
+        descriptionExclusion: "فهرستی سفارشی از نام‌ها یا مسیرهای فایل اجرایی اضافی که ماد آن‌ها را از هدف‌گیری مستثنا می‌کند. این فهرست به فهرست استثنای تعریف‌شده توسط سازنده ماد اضافه می‌شود تا مشخص شود کدام فرایندها هدف قرار گیرند. برای هر فرایند، ماد زمانی بارگذاری می‌شود که مسیر فایل اجرایی با یکی از موارد شمول مطابقت داشته باشد و با هیچ‌یک از موارد استثنا مطابقت نکند."
+        processListPlaceholder: "نام یا مسیر فرایندها، هر کدام در یک خط، برای مثال:"
+        invalidCharactersWarning: "فهرست فرایندها شامل نویسه‌های نامعتبری است که حذف خواهند شد: {{invalidCharacters}}"
       includeExcludeCustomOnly:
-        title: "نادیده گرفتن لیست‌های شمول/عدم شمول ماد"
-        description: "نادیده گرفتن لیست‌های شمول/عدم شمول تعریف شده توسط ماد و استفاده فقط از لیست‌های سفارشی بالا."
+        title: "نادیده گرفتن فهرست‌های شمول/استثنای ماد"
+        description: "فهرست‌های شمول/استثنای فرایند خود ماد نادیده گرفته شده و فقط از فهرست‌های سفارشی بالا استفاده می‌شود."
       patternsMatchCriticalSystemProcesses:
-        title: "در نظر گرفتن الگوهای لیست شمول برای پردازش‌های حیاتی سیستم"
-        description: "به‌طور پیش‌فرض، ویندهاک مادها را در پردازش‌های حیاتی سیستم تنها در صورتی بارگذاری می‌کند که پردازش بدون الگو (Wildcard) ذکر شده باشد، مثلاً <0>critical.exe</0>، نه <0>*</0> یا <0>*.exe</0>. برای جزئیات بیشتر درباره پردازش‌های حیاتی سیستم، لطفاً به <1>مستندات</1> مراجعه کنید."
+        title: "در نظر گرفتن الگوهای فهرست شمول برای فرایندهای حیاتی سیستم"
+        description: "به‌طور پیش‌فرض، Windhawk مادها را در فرایندهای حیاتی سیستم فقط زمانی بارگذاری می‌کند که نام فرایند بدون الگو ذکر شده باشد، مثلاً <0>critical.exe</0> و نه <0>*</0> یا <0>*.exe</0>. برای جزئیات بیشتر درباره فرایندهای حیاتی سیستم، لطفاً به <1>مستندات</1> مراجعه کنید."
       userScope:
-        title: ~
-        description: ~
-        currentUser: ~
-        confirmTitle: ~
-        confirmDescription: ~
-        confirmDescriptionOthers: ~
-        confirmOk: ~
-        delete: ~
-        deleteConfirm: ~
-        deleteConfirmOk: ~
+        title: "پیکربندی جداگانه برای کاربر فعلی"
+        description: "این گزینه را فعال کنید تا تنظیمات ماد، وضعیت فعال بودن آن و سایر گزینه‌های این زبانه به‌صورت جداگانه برای کاربر فعلی ویندوز پیکربندی شوند، بدون اینکه بر سایر کاربران تأثیری بگذارد."
+        currentUser: "کاربر فعلی: {{userName}}"
+        confirmTitle: "استفاده از پیکربندی جداگانه برای کاربر فعلی؟"
+        confirmDescription: "تنظیمات ماد، وضعیت فعال بودن آن و سایر گزینه‌های این زبانه فقط برای کاربر فعلی ویندوز اعمال خواهند شد. پیکربندی سراسری به‌عنوان نقطه شروع کپی می‌شود."
+        confirmDescriptionOthers: "سایر کاربران همچنان از پیکربندی سراسری استفاده خواهند کرد و تا زمانی که این گزینه روشن است، تغییرات آن بر کاربر فعلی تأثیری نخواهد داشت. ماد در برنامه‌های در حال اجرای کاربر فعلی مجدداً بارگذاری خواهد شد."
+        confirmOk: "استفاده از پیکربندی جداگانه"
+        delete: "حذف پیکربندی کاربر فعلی"
+        deleteConfirm: "آیا مطمئن هستید که می‌خواهید پیکربندی کاربر فعلی را برای این ماد حذف کنید؟ تنظیمات و گزینه‌های آن از دست خواهند رفت و از پیکربندی سراسری استفاده خواهد شد."
+        deleteConfirmOk: "حذف پیکربندی"
     changes:
       title: "تغییرات کد منبع"
-      noData: "نسخه نصب شده با نسخه انتخاب شده یکسان است."
-      splitView: "نمای دو قسمتی"
-      oldSource: ~
-      newSource: ~
-      expandLines_one: "باز کردن یک خط پنهان"
-      expandLines_other: "باز کردن {{count}} خط پنهان"
+      noData: "نسخه نصب‌شده با نسخه انتخاب‌شده یکسان است."
+      splitView: "نمای دوتایی"
+      oldSource: "کد منبع نصب‌شده"
+      newSource: "کد منبع برای نصب"
+      expandLines_one: "نمایش یک خط پنهان"
+      expandLines_other: "نمایش {{count}} خط پنهان"
     external:
-      unlisted: ~
-      viewSubmission: ~
-      switchToCatalog: ~
-      switchTitle: ~
-      switchNote: ~
-      switchOk: ~
-      replaceCatalog: ~
-      replaceCatalogNote: ~
-      replaceExternal: ~
-      replaceExternalNote: ~
+      unlisted: "این ماد دیگر در فهرست نیست. همچنان به کار خود ادامه می‌دهد، اما به‌روزرسانی جدیدی برای آن ارائه نمی‌شود."
+      viewSubmission: "مشاهده درخواست ثبت در گیت‌هاب"
+      switchToCatalog: "تغییر به نسخه کاتالوگ"
+      switchTitle: "تغییر {{mod}} به نسخه کاتالوگ"
+      switchNote: "کاتالوگ مادهای Windhawk اکنون این ماد را فهرست کرده است. نسخه کاتالوگ جایگزین نسخه خارجی خواهد شد و تنظیمات ماد حفظ می‌شوند."
+      switchOk: "تغییر نسخه"
+      replaceCatalog: "جایگزینی نسخه کاتالوگ"
+      replaceCatalogNote: "نسخه کاتالوگ این ماد نصب است. این نسخه جایگزین آن خواهد شد و تنظیمات ماد حفظ می‌شوند."
+      replaceExternal: "جایگزینی نسخه خارجی"
+      replaceExternalNote: "نسخه خارجی این ماد نصب است. این نسخه جایگزین آن خواهد شد و تنظیمات ماد حفظ می‌شوند."
   modUpdates:
     bar:
-      message_one: ~
-      message_other: ~
-      openButton: ~
-    title: ~
-    selectAll: ~
+      message_one: "یک به‌روزرسانی برای یک ماد در دسترس است"
+      message_other: "به‌روزرسانی برای {{count}} ماد در دسترس است"
+      openButton: "بررسی به‌روزرسانی‌ها"
+    title: "به‌روزرسانی مادها"
+    selectAll: "انتخاب همه"
     columns:
-      mod: ~
-      installed: ~
-      new: ~
-    sourceFailed: ~
-    updateButton_one: ~
-    updateButton_other: ~
-    runningStatus: ~
+      mod: "ماد"
+      installed: "نصب‌شده"
+      new: "جدید"
+    sourceFailed: "بارگذاری به‌روزرسانی این ماد ناموفق بود"
+    updateButton_one: "به‌روزرسانی {{count}} ماد"
+    updateButton_other: "به‌روزرسانی {{count}} ماد"
+    runningStatus: "در حال به‌روزرسانی ماد {{current}} از {{total}}"
     modStatus:
-      updated: ~
-      failed: ~
-      aborted: ~
-    doneTitle: ~
-    doneWithFailuresTitle: ~
-    doneSubtitle: ~
-    abortedTitle: ~
-    abortedSubtitle: ~
-    failedTitle: ~
-    failedSubtitle: ~
+      updated: "به‌روزرسانی شد"
+      failed: "ناموفق"
+      aborted: "به‌روزرسانی نشد"
+    doneTitle: "به‌روزرسانی کامل شد"
+    doneWithFailuresTitle: "به‌روزرسانی با خطاهایی به پایان رسید"
+    doneSubtitle: "{{updated}} مورد به‌روزرسانی شد، {{failed}} مورد ناموفق بود."
+    abortedTitle: "به‌روزرسانی لغو شد"
+    abortedSubtitle: "به‌روزرسانی پس از {{done}} از {{total}} ماد لغو شد. بقیه مادها بدون تغییر باقی ماندند."
+    failedTitle: "به‌روزرسانی ناموفق بود"
+    failedSubtitle: "به‌روزرسانی قابل تکمیل نبود. کامپایل کردن ماد روی این سیستم به ابزارهای توسعه نیاز دارد که نصب نیستند. آن‌ها را نصب کرده و دوباره به‌روزرسانی را اجرا کنید."
   modSelection:
-    selected_one: ~
-    selected_other: ~
-    selectMod: ~
-    selectAll: ~
-    clear: ~
-    enableCount_one: ~
-    enableCount_other: ~
-    disableCount_one: ~
-    disableCount_other: ~
-    removeCount_one: ~
-    removeCount_other: ~
-    nothingToEnable: ~
-    nothingToDisable: ~
-    removeConfirm_one: ~
-    removeConfirm_other: ~
-    removeConfirmOk: ~
+    selected_one: "{{count}} ماد انتخاب شده"
+    selected_other: "{{count}} ماد انتخاب شده"
+    selectMod: "انتخاب {{name}}"
+    selectAll: "انتخاب همه"
+    clear: "لغو انتخاب"
+    enableCount_one: "فعال کردن {{count}} ماد"
+    enableCount_other: "فعال کردن {{count}} ماد"
+    disableCount_one: "غیرفعال کردن {{count}} ماد"
+    disableCount_other: "غیرفعال کردن {{count}} ماد"
+    removeCount_one: "حذف {{count}} ماد"
+    removeCount_other: "حذف {{count}} ماد"
+    nothingToEnable: "هیچ‌یک از مادهای انتخاب‌شده قابل فعال‌سازی نیستند"
+    nothingToDisable: "هیچ‌یک از مادهای انتخاب‌شده قابل غیرفعال‌سازی نیستند"
+    removeConfirm_one: "آیا مطمئن هستید که می‌خواهید ماد انتخاب‌شده را حذف کنید؟"
+    removeConfirm_other: "آیا مطمئن هستید که می‌خواهید {{count}} ماد را حذف کنید؟"
+    removeConfirmOk: "حذف مادها"
   modGroups:
-    moveToGroup: ~
-    moveTitle_one: ~
-    moveTitle_other: ~
-    moveOk: ~
-    noGroup: ~
-    newGroup: ~
-    groupName: ~
-    nameTaken: ~
-    selectGroup: ~
-    expandGroup: ~
-    collapseGroup: ~
-    groupActions: ~
-    modCount_one: ~
-    modCount_other: ~
-    empty: ~
-    moveUp: ~
-    moveDown: ~
-    rename: ~
-    renameTitle: ~
-    renameOk: ~
-    delete: ~
-    deleteConfirm_one: ~
-    deleteConfirm_other: ~
-    deleteConfirmEmpty: ~
-    deleteOk: ~
+    moveToGroup: "انتقال به گروه"
+    moveTitle_one: "انتقال یک ماد به یک گروه"
+    moveTitle_other: "انتقال {{count}} ماد به یک گروه"
+    moveOk: "انتقال"
+    noGroup: "بدون گروه"
+    newGroup: "گروه جدید"
+    groupName: "نام گروه"
+    nameTaken: "گروهی با این نام از قبل وجود دارد"
+    selectGroup: "انتخاب {{name}}"
+    expandGroup: "باز کردن {{name}}"
+    collapseGroup: "جمع کردن {{name}}"
+    groupActions: "عملیات برای {{name}}"
+    modCount_one: "{{count}} ماد"
+    modCount_other: "{{count}} ماد"
+    empty: "هیچ مادی در این گروه نیست"
+    moveUp: "انتقال گروه به بالا"
+    moveDown: "انتقال گروه به پایین"
+    rename: "تغییر نام گروه"
+    renameTitle: "تغییر نام گروه"
+    renameOk: "تغییر نام"
+    delete: "حذف گروه"
+    deleteConfirm_one: "این گروه حذف شود؟ یک ماد دوباره بدون گروه خواهد شد."
+    deleteConfirm_other: "این گروه حذف شود؟ {{count}} ماد دوباره بدون گروه خواهند شد."
+    deleteConfirmEmpty: "این گروه حذف شود؟"
+    deleteOk: "حذف گروه"
   modSearch:
     placeholder: "جستجوی مادها..."
-    placeholderWithHint: ~
-    autoFocus: ~
+    placeholderWithHint: "جستجوی مادها... برای تمرکز، '/' را بزنید"
+    autoFocus: "تمرکز خودکار"
     noResults: "هیچ مادی با فیلترهای فعلی مطابقت ندارد"
   home:
     browse: "مرور مادها"
     filter:
       enabled: "مادهای فعال"
       disabled: "مادهای غیرفعال"
-      updateAvailable: "مادهای دارای بروزرسانی"
+      updateAvailable: "مادهای دارای به‌روزرسانی"
       clearFilters: "پاک کردن فیلترها"
     installedMods:
-      title: "مادهای نصب شده"
+      title: "مادهای نصب‌شده"
       noMods: "هیچ مادی نصب نشده است"
       grid:
         name: "نام"
         description: "توضیحات"
-        author: "نویسنده"
+        author: "سازنده"
         version: "نسخه"
         status: "وضعیت"
     featuredMods:
-      title: "مادهای ویژه"
-      noMods: "هیچ ماد ویژه‌ای که هنوز نصب نشده باشد وجود ندارد"
+      title: "مادهای برگزیده"
+      noMods: "هیچ ماد برگزیده‌ای که هنوز نصب نشده باشد وجود ندارد"
       explore: "کاوش سایر مادها"
   explore:
     search:
-      popularAndTopRated: "محبوب و پرامتیاز"
-      trending: ~
+      popularAndTopRated: "محبوب و دارای بیشترین امتیاز"
+      trending: "پرطرفدار"
       popular: "محبوب"
-      topRated: "پرامتیاز"
+      topRated: "دارای بیشترین امتیاز"
       newest: "جدیدترین"
-      lastUpdated: "آخرین بروزرسانی"
-      alphabeticalOrder: "ترتیب الفبا"
+      lastUpdated: "آخرین به‌روزرسانی"
+      alphabeticalOrder: "ترتیب الفبایی"
     filter:
       installationStatus: "وضعیت نصب"
-      installed: "نصب شده"
-      notInstalled: "نصب نشده"
+      installed: "نصب‌شده"
+      notInstalled: "نصب‌نشده"
       source:
-        title: ~
-        catalog: ~
-        external: ~
-      author: "نویسنده ماد"
-      process: "پردازش هدف"
+        title: "منبع"
+        catalog: "کاتالوگ"
+        external: "خارجی"
+      author: "سازنده ماد"
+      process: "فرایند هدف"
       showMore: "نمایش بیشتر..."
       clearFilters: "پاک کردن فیلترها"
-    externalCatalogError: ~
+    externalCatalogError: "بارگذاری مادهای خارجی ناموفق بود. فقط مادهای کاتالوگ فهرست شده‌اند."
   settings:
     language:
       title: "زبان"
-      description: "زبان نمایش مورد نظر خود را برای ویندهاک انتخاب کنید."
+      description: "زبان نمایش دلخواه خود را برای Windhawk انتخاب کنید."
       contribute: "<0>مشارکت در ترجمه جدید</0>."
-      credits: "ترجمه فارسی توسط <0>دانیال شیرالی</0>."
+      credits: "ترجمه فارسی توسط <0>دانیال شیرالی</0> و مهدی اکبری."
       creditsLink: "mailto:danialshirali16@gmail.com"
     theme:
-      title: ~
-      description: ~
-      dark: ~
-      light: ~
-      system: ~
+      title: "پوسته"
+      description: "طرح رنگ روشن یا تیره را انتخاب کنید، یا از تنظیمات سیستم پیروی کنید."
+      dark: "تیره"
+      light: "روشن"
+      system: "سیستم"
     updates:
-      title: "بررسی بروزرسانی‌ها"
-      description: "بررسی خودکار و اطلاع‌رسانی درباره نسخه‌های جدید ویندهاک و مادهای نصب شده."
+      title: "بررسی به‌روزرسانی‌ها"
+      description: "بررسی و اطلاع‌رسانی خودکار درباره نسخه‌های جدید Windhawk و مادهای نصب‌شده."
     runAtStartup:
-      title: ~
-      description: ~
-      replaceTitle: ~
-      replaceDescription: ~
-      replaceQuestion: ~
-      replaceOk: ~
+      title: "اجرا هنگام راه‌اندازی ویندوز"
+      description: "اجرای Windhawk در پس‌زمینه هنگام ورود به ویندوز. برخلاف سایر گزینه‌های نسخه پرتابل، این گزینه در پوشه Windhawk ذخیره نمی‌شود و یک میان‌بُر در پوشه Startup ویندوز ایجاد می‌کند."
+      replaceTitle: "جایگزینی میان‌بُر راه‌اندازی؟"
+      replaceDescription: "پوشه Startup ویندوز هم‌اکنون دارای یک میان‌بُر برای Windhawk است که به فایل متفاوتی اشاره می‌کند."
+      replaceQuestion: "آیا آن را با میان‌بُری که این نسخه از Windhawk را اجرا می‌کند جایگزین می‌کنید؟"
+      replaceOk: "جایگزینی"
     devMode:
       title: "حالت توسعه‌دهنده"
-      description: "نمایش عملیات برای توسعه‌دهندگان، مانند ایجاد و تغییر مادها."
+      description: "نمایش قابلیت‌های ویژه توسعه‌دهندگان، مانند ساخت و ویرایش مادها."
     showExternalMods:
-      title: ~
-      description: ~
-      warningTitle: ~
-      warningNotReviewed: ~
-      warningRisk: ~
-      warningResponsibility: ~
-      warningOk: ~
+      title: "نمایش مادهای خارجی (آزمایشی)"
+      description: "نمایش مادهایی که در کاتالوگ مادها در انتظار بررسی هستند."
+      warningTitle: "نمایش مادهایی که هیچ‌کس آن‌ها را بررسی نکرده است؟"
+      warningNotReviewed: "مادهای خارجی به Windhawk ارسال شده‌اند و در انتظار بررسی هستند. هیچ‌کس کد آن‌ها را بازبینی نکرده است."
+      warningRisk: "یک ماد درون سایر برنامه‌ها و با سطح دسترسی شما اجرا می‌شود و می‌تواند هر کاری را که آن‌ها قادر به انجامش هستند انجام دهد."
+      warningResponsibility: "مسئولیت نصب هر ماد خارجی بر عهده شماست. فقط مادهایی را نصب کنید که به سازندگان آن‌ها در مورد امنیت رایانه خود اعتماد دارید."
+      warningOk: "نمایش مادهای خارجی"
     advancedSettings: "تنظیمات پیشرفته"
     hideTrayIcon:
-      title: "مخفی کردن آیکون سینی سیستم (Tray Icon)"
-      description: "برای خروج از ویندهاک باید این گزینه را غیرفعال کنید."
+      title: "پنهان کردن آیکون سینی سیستم"
+      description: "برای خروج از Windhawk باید این گزینه را غیرفعال کنید."
     alwaysCompileModsLocally:
-      title: "همیشه کامپایل مادها به صورت محلی"
-      description: "به‌طور پیش‌فرض، ویندهاک باینری‌های از پیش کامپایل شده ماد را در صورت موجود بودن از سرور ویندهاک دانلود می‌کند. این گزینه را فعال کنید تا مادها همیشه به‌صورت محلی کامپایل شوند."
+      title: "کامپایل همیشگی مادها به‌صورت محلی"
+      description: "به‌طور پیش‌فرض، Windhawk در صورت در دسترس بودن، فایل‌های باینری از پیش کامپایل‌شده ماد را از سرور Windhawk دانلود می‌کند. این گزینه را فعال کنید تا مادها همیشه به‌صورت محلی کامپایل شوند."
     requireElevation:
-      title: "نیاز به دسترسی مدیر (UAC) برای اجرای ویندهاک"
-      description: "ویندهاک نیاز به دسترسی Administrator دارد، اما برای کامپیوترهای تک‌کاربره، دریافت هشدار UAC در هر بار اجرا می‌تواند آزاردهنده باشد، بنابراین ویندهاک آن را دور می‌زند. این گزینه را فعال کنید تا برای اجرای ویندهاک تاییدیه UAC درخواست شود."
+      title: "الزام تأیید UAC برای اجرای Windhawk"
+      description: "Windhawk به دسترسی مدیر سیستم نیاز دارد، اما در رایانه‌های تک‌کاربره، نمایش مکرر پنجره تأیید UAC می‌تواند آزاردهنده باشد؛ بنابراین Windhawk آن را دور می‌زند. این گزینه را فعال کنید تا برای اجرای Windhawk تأیید UAC الزامی باشد."
     dontAutoShowToolkit:
-      title: "عدم نمایش خودکار پنجره جعبه‌ابزار"
-      description: "به‌طور پیش‌فرض، وقتی ویندهاک تشخیص دهد که نوار وظیفه (Taskbar) در دسترس نیست (به دلیل ناپایداری سیستم یا دلایل دیگر)، پنجره جعبه‌ابزار را به‌صورت خودکار نمایش می‌دهد. پنجره جعبه‌ابزار به شما امکان می‌دهد از ویندهاک خارج شوید، به حالت ایمن بروید و عملیات دیگر را انجام دهید. پنجره جعبه‌ابزار همچنین با کلید میانبر Ctrl+Win+W قابل نمایش است."
+      title: "عدم نمایش خودکار پنجره جعبه ابزار"
+      description: "به‌طور پیش‌فرض، Windhawk هنگامی که تشخیص دهد نوار وظیفه در دسترس نیست (به‌دلیل ناپایداری سیستم یا علتی دیگر)، پنجره جعبه ابزار را به‌صورت خودکار نمایش می‌دهد. پنجره جعبه ابزار به شما امکان می‌دهد از Windhawk خارج شوید، به حالت ایمن بروید و عملیات دیگری انجام دهید. این پنجره را همچنین می‌توان با کلیدهای میان‌بُر Ctrl+Win+W باز کرد."
     disableToolkitHotkey:
-      title: ~
-      description: ~
+      title: "غیرفعال کردن میان‌بُر صفحه‌کلید جعبه ابزار"
+      description: "به‌طور پیش‌فرض، پنجره جعبه ابزار با کلیدهای میان‌بُر Ctrl+Win+W نمایش داده می‌شود. این گزینه را فعال کنید تا این میان‌بُر ثبت نشود؛ مثلاً در صورتی که با برنامه دیگری تداخل دارد."
     modInitDialogDelay:
-      title: "تاخیر پنجره راه‌اندازی ماد"
-      description: "تعداد میلی‌ثانیه‌هایی که باید صبر کرد قبل از اینکه پنجره پیشرفت برای راه‌اندازی ماد نمایش داده شود."
+      title: "تأخیر نمایش پنجره آماده‌سازی ماد"
+      description: "تعداد میلی‌ثانیه انتظار پیش از نمایش پنجره پیشرفت برای آماده‌سازی ماد."
     moreAdvancedSettings:
-      title: "تنظیمات پیشرفته بیشتر"
-      restartNotice: "ویندهاک برای اعمال تنظیمات مجدداً راه‌اندازی خواهد شد."
-      saveButton: "ذخیره و راه‌اندازی مجدد ویندهاک"
-      unsavedChangesTitle: ~
-      unsavedChangesMessage: ~
-      unsavedChangesLeave: ~
-      unsavedChangesStay: ~
+      title: "تنظیمات پیشرفته‌تر"
+      restartNotice: "برای اعمال تنظیمات، Windhawk مجدداً راه‌اندازی خواهد شد."
+      saveButton: "ذخیره و راه‌اندازی مجدد Windhawk"
+      unsavedChangesTitle: "تنظیمات ذخیره‌نشده"
+      unsavedChangesMessage: "تغییرات ذخیره‌نشده‌ای در تنظیمات پیشرفته دارید. آیا مطمئن هستید که می‌خواهید آن‌ها را نادیده بگیرید؟"
+      unsavedChangesLeave: "نادیده گرفتن تغییرات"
+      unsavedChangesStay: "ادامه ویرایش"
     loggingVerbosity:
-      appLoggingTitle: "جزئیات لاگ ویندهاک"
-      engineLoggingTitle: "جزئیات لاگ موتور ویندهاک"
-      description: "لاگ‌ها را می‌توان با ابزاری مانند DebugView مشاهده کرد."
-      none: "هیچ"
+      appLoggingTitle: "سطح جزئیات گزارش‌گیری Windhawk"
+      engineLoggingTitle: "سطح جزئیات گزارش‌گیری موتور Windhawk"
+      description: "گزارش‌ها را می‌توان با ابزاری مانند DebugView مشاهده کرد."
+      none: "هیچ‌کدام"
       error: "خطا"
-      verbose: "پرتوضیح (Verbose)"
+      verbose: "کامل (جزئیات کامل)"
     processList:
-      titleExclusion: "لیست عدم شمول پردازش‌ها"
-      descriptionExclusion: "لیستی از نام/مسیر پردازش‌هایی که ویندهاک در آن‌ها تزریق کد انجام نخواهد داد. این می‌تواند برای مواردی که ویندهاک با یک برنامه خاص سازگار نیست مفید باشد. توجه داشته باشید که افزودن یک پردازش به این لیست نه تنها از شخصی‌سازی آن توسط ویندهاک جلوگیری می‌کند، بلکه مانع از رهگیری پردازش‌های فرزندی می‌شود که این پردازش ایجاد می‌کند. این مورد باعث می‌شود ویندهاک مادها را با تأخیر کمی در چنین مواردی بارگذاری کند."
-      descriptionExclusionWiki: "برای جزئیات بیشتر درباره مستثنی کردن پردازش‌ها و لیست‌های داخلی عدم شمول، لطفاً به <0>مستندات</0> مراجعه کنید."
-      excludeCriticalProcesses: "مستثنی کردن پردازش‌های حیاتی سیستم"
-      excludeIncompatiblePrograms: "مستثنی کردن برنامه‌های ناسازگار شناخته شده"
-      excludeGames: "مستثنی کردن بازی‌های مشهور"
-      titleInclusion: "لیست شمول پردازش‌ها"
-      descriptionInclusion: "لیستی از نام/مسیر پردازش‌هایی که ویندهاک در آن‌ها تزریق کد انجام می‌دهد، حتی اگر در لیست عدم شمول باشند."
-      inclusionWithoutExclusionNotice: "لیست شمول پردازش‌ها در صورت خالی بودن لیست عدم شمول، تأثیری ندارد."
-      inclusionWithoutTotalExclusionNotice: "اگر قصد داشتید همه پردازش‌ها به جز این موارد را مستثنی کنید، می‌توانید \"*\" را در لیست عدم شمول قرار دهید."
-      processListPlaceholder: "نام/مسیر پردازش‌ها، هر کدام در یک خط، برای مثال:"
-      invalidCharactersWarning: "لیست پردازش حاوی کاراکترهای نامعتبری است که حذف خواهند شد: {{invalidCharacters}}"
+      titleExclusion: "فهرست استثنای فرایندها"
+      descriptionExclusion: "فهرستی از نام‌ها یا مسیرهای فرایندهایی که Windhawk به آن‌ها کد تزریق نخواهد کرد. این گزینه زمانی مفید است که Windhawk با برنامه خاصی سازگار نباشد. توجه داشته باشید که افزودن یک فرایند به این فهرست نه‌تنها مانع شخصی‌سازی آن توسط Windhawk می‌شود، بلکه از رهگیری فرایندهای فرزند ایجادشده توسط آن نیز جلوگیری می‌کند. این موضوع باعث می‌شود Windhawk در چنین مواردی مادها را با اندکی تأخیر بارگذاری کند."
+      descriptionExclusionWiki: "برای جزئیات بیشتر درباره مستثنا کردن فرایندها و فهرست‌های استثنای داخلی، لطفاً به <0>مستندات</0> مراجعه کنید."
+      excludeCriticalProcesses: "مستثنا کردن فرایندهای حیاتی سیستم"
+      excludeIncompatiblePrograms: "مستثنا کردن برنامه‌های ناسازگار شناخته‌شده"
+      excludeGames: "مستثنا کردن بازی‌های معروف"
+      titleInclusion: "فهرست شمول فرایندها"
+      descriptionInclusion: "فهرستی از نام‌ها یا مسیرهای فرایندهایی که Windhawk حتی در صورت حضور در فهرست استثنا، به آن‌ها کد تزریق خواهد کرد."
+      inclusionWithoutExclusionNotice: "فهرست شمول فرایندها زمانی که فهرست استثنای فرایندها خالی باشد، تأثیری ندارد."
+      inclusionWithoutTotalExclusionNotice: "اگر منظورتان مستثنا کردن همه فرایندها به‌جز این موارد بوده، می‌توانید \"*\" را در فهرست استثنای فرایندها قرار دهید."
+      processListPlaceholder: "نام یا مسیر فرایندها، هر کدام در یک خط، برای مثال:"
+      invalidCharactersWarning: "فهرست فرایندها شامل نویسه‌های نامعتبری است که حذف خواهند شد: {{invalidCharacters}}"
     userData:
-      title: ~
-      description: ~
-      exportAction: ~
-      importAction: ~
-      appSettings: ~
-      notInArchive: ~
-      mods: ~
-      settings: ~
-      config: ~
-      applyToAll: ~
-      noMods: ~
-      local: ~
-      external: ~
-      alreadyInstalled: ~
+      title: "پشتیبان‌گیری و بازیابی"
+      description: "از چیدمان Windhawk خود — شامل تنظیمات برنامه و مادها به همراه تنظیمات و پیکربندی هر ماد — در یک فایل نسخه پشتیبان بگیرید یا آن را از روی فایل بازیابی کنید."
+      exportAction: "برون‌ریزی..."
+      importAction: "درون‌ریزی..."
+      appSettings: "تنظیمات برنامه"
+      notInArchive: "در این بایگانی وجود ندارد"
+      mods: "مادها"
+      settings: "تنظیمات"
+      config: "پیکربندی"
+      applyToAll: "اعمال برای همه"
+      noMods: "هیچ مادی برای گنجاندن وجود ندارد."
+      local: "محلی"
+      external: "خارجی"
+      alreadyInstalled: "هم‌اکنون نصب است — درون‌ریزی آن جایگزین تنظیمات و پیکربندی فعلی‌اش می‌شود: بخش‌های تیک‌خورده مقادیر بایگانی را می‌گیرند و بخش‌های بدون تیک به مقادیر پیش‌فرض ماد بازنشانی می‌شوند."
       export:
-        title: ~
-        description: ~
-        exportButton: ~
-        doneButton: ~
-        doneTitle: ~
-        doneSubtitle: ~
-        warningsTitle: ~
-        offlineTitle: ~
-        offlineDescription: ~
+        title: "برون‌ریزی داده‌های کاربر"
+        description: "موارد دلخواه برای گنجاندن را انتخاب کنید. برای هر ماد، «تنظیمات» شامل گزینه‌های قابل تنظیم آن است و «پیکربندی» شامل وضعیت فعال بودن و گزینه‌های پیشرفته مانند فهرست‌های سفارشی شمول/استثنای فرایند و ثبت گزارش اشکال‌زدایی می‌شود."
+        exportButton: "برون‌ریزی"
+        doneButton: "انجام شد"
+        doneTitle: "برون‌ریزی کامل شد"
+        doneSubtitle: "داده‌های کاربری Windhawk شما در فایل انتخاب‌شده ذخیره شد."
+        warningsTitle: "برخی داده‌ها نادیده گرفته شدند"
+        offlineTitle: "گنجاندن کد منبع برای بازیابی آفلاین"
+        offlineDescription: "کد منبع هر ماد را در بایگانی بگنجانید تا بدون اتصال اینترنت نیز بازیابی شود. این گزینه حجم فایل را افزایش می‌دهد. مادهای محلی همیشه در بایگانی گنجانده می‌شوند."
       importSource:
-        description: ~
-        fileOption: ~
-        textOption: ~
-        textPlaceholder: ~
-        browseButton: ~
-        continueButton: ~
+        description: "نسخه پشتیبان مورد نظر برای درون‌ریزی را انتخاب کنید."
+        fileOption: "از فایل پشتیبان"
+        textOption: "از متن"
+        textPlaceholder: "محتوای فایل پشتیبان را اینجا بچسبانید"
+        browseButton: "مرور..."
+        continueButton: "ادامه"
       import:
-        title: ~
-        trustTitle: ~
-        trustDescription: ~
-        importButton: ~
-        overwriteWarning_one: ~
-        overwriteWarning_other: ~
-        installedUnknownWarning: ~
-        noPrecompiledTitle: ~
-        noPrecompiledDescription: ~
+        title: "درون‌ریزی داده‌های کاربر"
+        trustTitle: "با احتیاط ادامه دهید"
+        trustDescription: "درون‌ریزی باعث نصب و اجرای تک‌تک مادهای موجود در این فایل روی رایانه شما می‌شود، دقیقاً مثل زمانی که خودتان آن‌ها را نصب می‌کنید. مادهای مخرب می‌توانند به رایانه شما آسیب برسانند یا حریم خصوصی‌تان را نقض کنند؛ بنابراین فقط فایل‌هایی را درون‌ریزی کنید که به آن‌ها اعتماد دارید."
+        importButton: "درون‌ریزی"
+        overwriteWarning_one: "یک ماد انتخاب‌شده هم‌اکنون نصب است و بازنویسی خواهد شد."
+        overwriteWarning_other: "{{count}} ماد انتخاب‌شده هم‌اکنون نصب هستند و بازنویسی خواهند شد."
+        installedUnknownWarning: "بررسی مادهای نصب‌شده امکان‌پذیر نبود، بنابراین ممکن است برخی مادها بدون هشدار بازنویسی شوند."
+        noPrecompiledTitle: "کامپایل محلی مادها"
+        noPrecompiledDescription: "به‌جای دانلود نسخه از پیش کامپایل‌شده، هر ماد به‌صورت محلی کامپایل شود."
         network:
-          none: ~
-          source: ~
-          precompiled: ~
-          sourceAndPrecompiled: ~
-        runningStatus: ~
-        compilingFor: ~
+          none: "درون‌ریزی نیازی به اتصال اینترنت ندارد"
+          source: "درون‌ریزی برای دانلود کد منبع ماد به اتصال اینترنت نیاز دارد"
+          precompiled: "درون‌ریزی برای دانلود فایل‌های باینری از پیش کامپایل‌شده ماد به اتصال اینترنت نیاز دارد"
+          sourceAndPrecompiled: "درون‌ریزی برای دانلود کد منبع و فایل‌های باینری از پیش کامپایل‌شده ماد به اتصال اینترنت نیاز دارد"
+        runningStatus: "در حال درون‌ریزی ماد {{current}} از {{total}}"
+        compilingFor: "در حال کامپایل {{mod}} برای {{target}}..."
         modStatus:
-          installed: ~
-          skipped: ~
-          aborted: ~
-          failed: ~
+          installed: "نصب شد"
+          skipped: "رد شد"
+          aborted: "لغو شد"
+          failed: "ناموفق"
         appSettingsStatus:
-          pending: ~
-          applying: ~
-          applied: ~
-          aborted: ~
-        doneTitle: ~
-        doneWithFailuresTitle: ~
-        doneSubtitle: ~
-        abortedTitle: ~
-        abortedSubtitle: ~
-        failedTitle: ~
-        failedSubtitle: ~
+          pending: "در انتظار"
+          applying: "در حال اعمال..."
+          applied: "اعمال شد"
+          aborted: "اعمال نشد"
+        doneTitle: "درون‌ریزی کامل شد"
+        doneWithFailuresTitle: "درون‌ریزی با خطاهایی به پایان رسید"
+        doneSubtitle: "{{installed}} مورد نصب شد، {{skipped}} مورد رد شد، {{failed}} مورد ناموفق بود."
+        abortedTitle: "درون‌ریزی لغو شد"
+        abortedSubtitle: "درون‌ریزی پس از {{done}} از {{total}} ماد لغو شد. بقیه موارد درون‌ریزی نشدند. مواردی که قبلاً نصب شده بودند حفظ شدند."
+        failedTitle: "درون‌ریزی ناموفق بود"
+        failedSubtitle: "درون‌ریزی قابل تکمیل نبود. برای جزئیات، خطا را بررسی کنید."
   about:
-    title: "ویندهاک نسخه v{{version}}"
+    title: "Windhawk نسخه {{version}}"
     beta: "بتا"
     subtitle: "بازارچه شخصی‌سازی برای ویندوز و برنامه‌ها"
-    credit: "توسط <0>{{author}}</0>"
+    credit: "ساخته <0>{{author}}</0>"
     update:
-      title: "یک بروزرسانی موجود است"
-      subtitle: "برای دریافت آخرین ویژگی‌ها و رفع اشکال‌ها، ویندهاک را بروزرسانی کنید"
-      changelogButton: "لیست تغییرات"
+      title: "به‌روزرسانی جدیدی در دسترس است"
+      subtitle: "برای دریافت جدیدترین ویژگی‌ها و رفع اشکالات، Windhawk را به‌روزرسانی کنید"
+      changelogButton: "تاریخچه تغییرات"
       modal:
-        title: "در حال بروزرسانی ویندهاک"
-        downloading: "در حال دانلود بروزرسانی..."
-        installing: "در حال نصب بروزرسانی..."
-        installingNote: "ویندهاک پس از اتمام نصب به‌صورت خودکار مجدداً راه‌اندازی می‌شود."
-        failed: "بروزرسانی ناموفق بود"
+        title: "در حال به‌روزرسانی Windhawk"
+        downloading: "در حال دانلود به‌روزرسانی..."
+        installing: "در حال نصب به‌روزرسانی..."
+        installingNote: "پس از پایان نصب، Windhawk به‌صورت خودکار مجدداً راه‌اندازی خواهد شد."
+        failed: "به‌روزرسانی ناموفق بود"
     changelog:
-      title: "چه چیزی در ویندهاک جدید است"
+      title: "تازه‌های Windhawk"
     links:
-      title: "لینک‌ها"
-      homepage: "صفحه اصلی"
+      title: "پیوندها"
+      homepage: "وب‌سایت"
       documentation: "مستندات"
     builtWith:
-      title: "ساخته شده با"
-      tauri: ~
-      vscodium: "توزیعی از ویرایشگر VSCode مایکروسافت که توسط جامعه هدایت می‌شود"
-      llvmMingw: "یک زنجیره ابزار mingw-w64 مبتنی بر LLVM/Clang/LLD"
-      minHook: "کتابخانه هوک API مینیمالیستی برای ویندوز"
-      others: "سایر ابزارها و کتابخانه‌ها، و کمی کدنویسی"
+      title: "ساخته‌شده با"
+      tauri: "فریم‌ورکی برای ساخت برنامه‌های کم‌حجم و سریع با رابط کاربری وب"
+      vscodium: "توزیع جامعه‌محور از ویرایشگر VSCode مایکروسافت"
+      llvmMingw: "زنجیره ابزار mingw-w64 مبتنی بر LLVM/Clang/LLD"
+      minHook: "کتابخانه سبک قلاب‌زنی API برای ویندوز"
+      others: "سایر ابزارها، کتابخانه‌ها و کمی هم کدنویسی"
   installModal:
     title: "نصب {{mod}}"
     warningTitle: "با احتیاط ادامه دهید"
-    warningDescription: "مادهای مخرب می‌توانند به کامپیوتر شما آسیب برسانند یا حریم خصوصی شما را نقض کنند. مادها را فقط از نویسندگانی که به آن‌ها اعتماد دارید نصب کنید."
-    externalWarningTitle: ~
-    externalWarningDescription: ~
-    externalViewSubmission: ~
-    verified: "تایید شده"
-    verifiedTooltip: "ما تایید کردیم که این پروفایل متعلق به نویسنده ماد است، اما توجه داشته باشید که <0>تایید شده</0> به معنای <0>قابل اعتماد</0> نیست. مطمئن شوید که به نویسنده ماد اعتماد دارید، یا قبل از نصب، کد منبع را با دقت بررسی کنید."
-    acceptButton: "پذیرش ریسک و نصب"
-    externalAcceptButton: ~
+    warningDescription: "مادهای مخرب می‌توانند به رایانه شما آسیب برسانند یا حریم خصوصی‌تان را نقض کنند. فقط مادهای سازندگانی را نصب کنید که به آن‌ها اعتماد دارید."
+    externalWarningTitle: "هیچ‌کس این ماد را بررسی نکرده است"
+    externalWarningDescription: "این یک ماد خارجی است: به Windhawk ارسال شده و در انتظار بررسی است. مسئولیت نصب آن بر عهده شماست."
+    externalViewSubmission: "<0>مشاهده درخواست ثبت در گیت‌هاب</0>."
+    verified: "تأییدشده"
+    verifiedTooltip: "ما تأیید کرده‌ایم که این نمایه متعلق به سازنده ماد است، اما توجه داشته باشید که <0>تأییدشده</0> به معنای <0>مورد اعتماد</0> نیست. پیش از نصب، مطمئن شوید که به سازنده ماد اعتماد دارید یا کد منبع را با دقت بررسی کنید."
+    acceptButton: "پذیرش خطر و نصب"
+    externalAcceptButton: "نصب با مسئولیت خودم"
   createNewModButton:
-    title: "ایجاد یک ماد جدید"
+    title: "ساخت ماد جدید"
   devTools:
     install:
-      description: ~
-      installButton: ~
+      description: "ابزارهای توسعه نصب نیستند. برای ساخت، ویرایش و فورک کردن مادها آن‌ها را نصب کنید."
+      installButton: "نصب ابزارهای توسعه"
       modal:
-        title: ~
-        downloading: ~
-        installing: ~
-        installingNote: ~
-        failed: ~
+        title: "نیاز به ابزارهای توسعه"
+        downloading: "در حال دانلود ابزارهای توسعه..."
+        installing: "در حال نصب ابزارهای توسعه..."
+        installingNote: "پس از پایان نصب، Windhawk به‌صورت خودکار مجدداً راه‌اندازی خواهد شد."
+        failed: "نصب ناموفق بود"
   devModeAction:
-    message: "ایجاد و تغییر مادها نیاز به دانش توسعه C/C++ برای ویندوز دارد. اگر مطمئن نیستید این به چه معناست، شاید این گزینه‌ها برای شما مناسب نباشند."
-    hideOptionsCheckbox: "مخفی کردن تمام گزینه‌های مربوط به توسعه"
-    hideOptionsButton: "مخفی کردن گزینه‌ها"
+    message: "ساخت و ویرایش مادها نیازمند آشنایی با برنامه‌نویسی C/C++ برای ویندوز است. اگر مطمئن نیستید این به چه معناست، احتمالاً این گزینه‌ها مناسب شما نیستند."
+    hideOptionsCheckbox: "پنهان کردن همه گزینه‌های مرتبط با توسعه"
+    hideOptionsButton: "پنهان کردن گزینه‌ها"
     beginCodingButton: "شروع کدنویسی"
   safeMode:
-    alert: "ویندهاک در حالت ایمن اجرا می‌شود، تمام قابلیت‌های تزریق کد غیرفعال هستند."
-    offButton: "خاموش کردن حالت ایمن"
-    offConfirm: "ویندهاک برای اعمال تنظیمات مجدداً راه‌اندازی خواهد شد."
-    offConfirmOk: "راه‌اندازی مجدد ویندهاک"
+    alert: "Windhawk در حالت ایمن در حال اجراست و تمام قابلیت‌های تزریق کد غیرفعال شده‌اند."
+    offButton: "خروج از حالت ایمن"
+    offConfirm: "برای اعمال تنظیمات، Windhawk مجدداً راه‌اندازی خواهد شد."
+    offConfirmOk: "راه‌اندازی مجدد Windhawk"
   modPreview:
-    notCompiled: "ماد باید قبل از پیش‌نمایش کامپایل شود"
+    notCompiled: "برای پیش‌نمایش ماد، ابتدا باید آن را کامپایل کرد"
   sidebar:
     modId: "شناسه ماد"
-    enableMod: "فعال‌سازی ماد"
-    enableLogging: "فعال‌سازی لاگ"
-    notCompiled: "ماد نیاز به کامپایل دارد"
+    enableMod: "فعال کردن ماد"
+    enableLogging: "فعال کردن گزارش‌گیری"
+    notCompiled: "این ماد نیاز به کامپایل دارد"
     compile: "کامپایل ماد"
     compilationFailed: "کامپایل ناموفق بود"
     stopCompilation: "توقف کامپایل"
     preview: "پیش‌نمایش ماد"
-    showLogOutput: "نمایش خروجی لاگ"
-    remove: ~
+    showLogOutput: "نمایش خروجی گزارش"
+    remove: "حذف ماد"
     exit: "خروج از حالت ویرایش"
-    exitConfirmation: "تغییرات از آخرین کامپایل موفق از دست خواهند رفت"
+    exitConfirmation: "تغییرات اعمال‌شده پس از آخرین کامپایل موفق از دست خواهند رفت"
     exitButtonOk: "خروج"
     exitButtonCancel: "ماندن"
   website:
     appHeader:
       mods: "مادها"
-      links: "لینک‌ها"
-      language: ~
-      toggleTheme: ~
+      links: "پیوندها"
+      language: "زبان"
+      toggleTheme: "تغییر پوسته روشن/تیره"
       contributeTranslation: "مشارکت در ترجمه جدید"
     home:
       tagline: "بازارچه شخصی‌سازی برای ویندوز و برنامه‌ها"
       getInvolved: "مشارکت کنید"
-      joinDiscord: "به جامعه ویندهاک در دیسکورد بپیوندید"
-      discussWindhawk: "بحث درباره ویندهاک در GitHub Discussions"
-      discussMods: "بحث درباره مادهای ویندهاک در GitHub Discussions"
-      browseLinks: "مرور سایر لینک‌های مفید"
-      highlights: "نکات برجسته"
-      robust: "مستحکم"
-      robustDescription: "پایداری و عملکرد اولویت بسیار بالایی برای ویندهاک دارند. این برنامه طوری طراحی شده که دائماً در پس‌زمینه اجرا شود بدون اینکه تأثیر محسوسی بر سیستم داشته باشد."
+      joinDiscord: "عضویت در جامعه Windhawk در دیسکورد"
+      discussWindhawk: "گفتگو درباره Windhawk در بخش Discussions گیت‌هاب"
+      discussMods: "گفتگو درباره مادهای Windhawk در بخش Discussions گیت‌هاب"
+      browseLinks: "مرور سایر پیوندهای مفید"
+      highlights: "ویژگی‌های برجسته"
+      robust: "پایدار و قدرتمند"
+      robustDescription: "پایداری و کارایی اولویت بسیار بالایی برای Windhawk دارند. این برنامه به‌گونه‌ای طراحی شده است که به‌طور پیوسته در پس‌زمینه اجرا شود، بدون آنکه تأثیر محسوسی بر عملکرد سیستم بگذارد."
       simple: "ساده"
-      simpleDescription: "نیازی نیست متخصص کامپیوتر باشید تا از ویندهاک استفاده کنید، این برنامه برای همه قابل استفاده است. مادهای پیچیده را می‌توان تنها با چند کلیک نصب و از طریق گزینه‌های کاربرپسند شخصی‌سازی کرد."
+      simpleDescription: "برای استفاده از Windhawk نیازی نیست متخصص رایانه باشید؛ همه می‌توانند از آن استفاده کنند. مادهای پیشرفته را می‌توان تنها با چند کلیک نصب کرد و از طریق گزینه‌های کاربرپسند شخصی‌سازی نمود."
       transparent: "شفاف"
-      transparentDescription: "مادهایی که ویندهاک ارائه می‌دهد جعبه سیاه نیستند. هر ماد به شکل کد منبع ارائه می‌شود که می‌توان آن را بررسی کرد تا مطمئن شد دقیقاً همان کاری را انجام می‌دهد که گفته شده."
+      transparentDescription: "مادهایی که Windhawk ارائه می‌دهد جعبه‌های سیاه نیستند. هر ماد در قالب کد منبع عرضه می‌شود و می‌توان آن را بررسی کرد تا مطمئن شد دقیقاً همان کاری را انجام می‌دهد که ادعا می‌کند."
     modDetails:
-      getWindhawk: "دریافت ویندهاک برای نصب این ماد"
-      openInWindhawk: ~
-      notInstalled: ~
+      getWindhawk: "برای نصب این ماد، Windhawk را دریافت کنید"
+      openInWindhawk: "باز کردن در Windhawk"
+      notInstalled: "به نظر می‌رسد Windhawk نصب نیست. برای نصب این ماد، <0>Windhawk را دریافت کنید</0>."
     links:
       news: "اخبار"
-      windhawkNews: "اخبار ویندهاک - Ramen Software"
-      windhawkChangelog: "لیست تغییرات ویندهاک"
-      community: "جامعه کاربری"
+      windhawkNews: "اخبار Windhawk - Ramen Software"
+      windhawkChangelog: "تاریخچه تغییرات Windhawk"
+      community: "انجمن"
       discord: "دیسکورد"
-      windhawkDiscussions: "ویندهاک - گفتگوهای گیت‌هاب"
-      modsDiscussions: "مادهای ویندهاک - گفتگوهای گیت‌هاب"
+      windhawkDiscussions: "Windhawk - گفتگوهای گیت‌هاب"
+      modsDiscussions: "مادهای Windhawk - گفتگوهای گیت‌هاب"
       documentation: "مستندات"
-      creatingNewMod: "ایجاد یک ماد جدید"
+      creatingNewMod: "ساخت یک ماد جدید"
       otherTopics: "سایر موضوعات"
       feedback: "بازخورد"
       reportIssue: "گزارش مشکل"
       contactRamenSoftware: "تماس با Ramen Software"
     download:
-      title: "بروزرسانی ویندهاک"
-      newVersionAvailable: "نسخه جدیدی از ویندهاک موجود است"
-      whatsNew: "تغییرات جدید"
+      title: "به‌روزرسانی Windhawk"
+      newVersionAvailable: "نسخه جدیدی از Windhawk در دسترس است"
+      whatsNew: "تغییرات جدید چیست"
     footer:
-      copyright: "حق کپی‌رایت"
+      copyright: "حق نشر"
