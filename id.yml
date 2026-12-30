@@ -12,8 +12,8 @@ setup:
   INSTALLED_HEADER: "Sudah Terpasang"
   INSTALLED_TEXT: "Pilih tindakan yang akan dilakukan."
   INSTALLED_SAME: "$(^NameDA) v${VERSION_DISPLAY} Sudah terpasang. Pilih tindakan yang ingin Anda lakukan."
-  INSTALLED_OLD: "Versi lama $(^NameDA) sudah terpasang di sistem anda. Pilih tindakan yang ingin anda lakukan."
-  INSTALLED_NEW: "Versi baru $(^NameDA) sudah terpasang! Tidak direkomendasikan untuk memasang versi lama. Jika anda yakin ingin memasang versi lama, sebaiknya copot pemasangan versi saat ini. Pilih tindakan yang ingin anda lakukan."
+  INSTALLED_OLD: "Versi lama $(^NameDA) sudah terpasang di sistem Anda. Pilih tindakan yang ingin Anda lakukan."
+  INSTALLED_NEW: "Versi baru $(^NameDA) sudah terpasang! Tidak direkomendasikan untuk memasang versi lama. Jika Anda yakin ingin memasang versi lama, sebaiknya copot pemasangan versi saat ini. Pilih tindakan yang ingin Anda lakukan."
   REINSTALL: "&Pasang ulang"
   UPDATE: "Per&barui"
   UNINSTALL: "&Copot Pemasangan"
@@ -21,7 +21,7 @@ setup:
   NO_UNINSTALL: "&Jangan copot pemasangan"
   INSTTYPE_HEADER: "Tipe pemasangan"
   INSTTYPE_TEXT: "Pilih tipe pemasangan untuk melanjutkan."
-  INSTTYPE_INTRO: "Selamat datang di wisaya pemasangan $(^NameDA). Untuk memulai, silahkan pilih tipe pemasangan yang anda inginkan."
+  INSTTYPE_INTRO: "Selamat datang di wisaya pemasangan $(^NameDA). Untuk memulai, silakan pilih tipe pemasangan yang Anda inginkan."
   INSTTYPE_STANDARD: "&Pemasangan Standar (direkomendasikan)"
   INSTTYPE_STANDARD_DESC: "Pasang $(^NameDA) untuk semua pengguna di mesin ini."
   INSTTYPE_PORTABLE: "&Pemasangan Portable"
@@ -40,7 +40,7 @@ tray:
   TRAY_TOOLKIT: "&Toolkit"
   TRAY_EXIT: "T&utup"
   EXITDLG_TITLE: "Tutup Windhawk"
-  EXITDLG_CONTENT: "Windhawk akan ditutup dan semua mods tidak akan dimuat. Windhawk akan dimulai otomatis di startup sistem berikutnya, kecuali opsi di bawah ini dicentang."
+  EXITDLG_CONTENT: "Windhawk akan ditutup dan semua mod tidak akan dimuat. Windhawk akan dimulai otomatis di startup sistem berikutnya, kecuali opsi di bawah ini dicentang."
   EXITDLG_CHECKBOX_AUTOSTART: "Jangan mulai otomatis di startup sistem berikutnya"
   EXITDLG_BUTTON_EXIT: "T&utup Windhawk"
   EXITDLG_BUTTON_CANCEL: "Batal"
@@ -62,11 +62,11 @@ tray:
   TASKDLG_STATUS_UNLOADED: "Tidak Dimuat"
   TASKDLG_TASK_INITIALIZING: "Menginisialisasi..."
   TASKDLG_TASK_LOADING_SYMBOLS: "Memuat simbol..."
-  TASKDLG_TASK_WAITING_FOR_SYMBOLS: ~
-  TASKDLG_TASK_UNINITIALIZING: ~
+  TASKDLG_TASK_WAITING_FOR_SYMBOLS: "Menunggu untuk simbol..."
+  TASKDLG_TASK_UNINITIALIZING: "Deinisialisasi..."
   TASKDLG_PROCESS_SUSPENDED: "(ditangguhkan)"
   TOOLKITDLG_TITLE: "Toolkit Windhawk"
-  TOOLKITDLG_EXPLANATION_CRASH: ~
+  TOOLKITDLG_EXPLANATION_CRASH: "Ketidakstabilan sistem terdeteksi, yang mungkin disebabkan oleh salah satu mod Windhawk. Keluar dari Windhawk atau meluncurkannya ulang di mode aman mungkin dapat membantu mengatasi masalah ini."
   TOOLKITDLG_BUTTON_OPEN: "&Buka Windhawk"
   TOOLKITDLG_BUTTON_LOADED_MODS: "Mod &dimuat"
   TOOLKITDLG_BUTTON_EXIT: "T&utup Windhawk"
@@ -75,20 +75,20 @@ tray:
   SAFE_MODE_TITLE: "Luncurkan ulang di mode aman"
   SAFE_MODE_TEXT: "Windhawk akan diluncurkan ulang dengan semua fungsi kode injeksi dimatikan."
   SAFE_MODE_DETECTED_TITLE: "Mode aman"
-  SAFE_MODE_DETECTED_TEXT: "Windows berjalan di mode aman. Apakah anda ingin untuk mengaktifkan mode aman di Windhawk? Semua fungsi kode injeksi akan dimatikan."
+  SAFE_MODE_DETECTED_TEXT: "Windows berjalan di mode aman. Apakah Anda ingin untuk mengaktifkan mode aman di Windhawk? Semua fungsi kode injeksi akan dimatikan."
 app:
   general:
     status:
       loading: "Memuat..."
-      loadingFailed: "Gagal dimuat, silahkan periksa koneksi internet anda"
+      loadingFailed: "Gagal dimuat, silakan periksa koneksi internet Anda"
       loadingFailedTitle: "Gagal dimuat"
-      loadingFailedSubtitle: "Silahkan periksa koneksi internet anda dan coba lagi"
+      loadingFailedSubtitle: "Silakan periksa koneksi internet Anda dan coba lagi"
       tryAgain: "Coba lagi"
       updating: "Memperbarui..."
       installing: "Memasang..."
       compiling: "Kompiling..."
-      canceling: ~
-      loggingEnabled: ~
+      canceling: "Membatalkan..."
+      loggingEnabled: "Debug logging diaktifkan"
     contextMenu:
       cut: "Potong"
       copy: "Salin"
@@ -96,34 +96,34 @@ app:
       selectAll: "Pilih semua"
     actions:
       cancel: "Batal"
-      close: ~
+      close: "Tutup"
       save: "Simpan"
       update: "Perbarui"
-      download: ~
+      download: "Unduh"
     modAuthor:
       title: "Pembuat Mod"
       homepage: "Homepage"
       github: "GitHub"
       twitter: "X (Twitter)"
   errors:
-    commandFailed: ~
+    commandFailed: "Terjadi kesalahan"
   appHeader:
     home: "Beranda"
     explore: "Jelajahi"
     settings: "Pengaturan"
     about: "Tentang"
   logPane:
-    title: ~
-    clear: ~
-    wrapOn: ~
-    wrapOff: ~
-    autoScrollOn: ~
-    autoScrollOff: ~
+    title: "Log debug"
+    clear: "Hapus output"
+    wrapOn: "Nyalakan word wrap"
+    wrapOff: "Matikan word wrap"
+    autoScrollOn: "Nyalakan auto-gulir"
+    autoScrollOff: "Matikan auto-gulir"
   mod:
     updateAvailable: "Pembaruan tersedia"
     installed: "Terpasang"
     details: "Rincian"
-    downgrade: ~
+    downgrade: "Turunkan"
     install: "Pasang"
     compile: "Kompilasi"
     disable: "Nonaktifkan"
@@ -131,82 +131,82 @@ app:
     edit: "Sunting"
     fork: "Fork"
     remove: "Hapus"
-    removeConfirm: "Apakah anda yakin ingin menghapus mod ini?"
+    removeConfirm: "Apakah Anda yakin ingin menghapus mod ini?"
     removeConfirmOk: "Hapus mod"
-    donate: ~
-    notCompiled: "Mod needs to be compiled"
+    donate: "Donasi"
+    notCompiled: "Mod harus dikompilasi"
     editedLocally: "Mod sudah disunting lokal"
-    external: ~
+    external: "Mod eksternal: belum ditinjau. Gunakan dengan risiko Anda sendiri."
     noDescription: "(tidak ada deskripsi)"
     users_other: "{{formattedCount}} pengguna"
-    reviews_other: ~
+    reviews_other: "{{formattedCount}} ulasan"
     reviews:
-      label: ~
-      title: ~
-      none: ~
-      showMore: ~
-      loadFailed: ~
-      write: ~
-      reply: ~
-      collapse: ~
-      expand: ~
-      vote: ~
-      voted: ~
-      voteFailed: ~
-      undo: ~
-      undoFailed: ~
+      label: "Ulasan"
+      title: "Ulasan untuk {{name}}"
+      none: "Tidak ada ulasan"
+      showMore: "Tampilkan lebih banyak"
+      loadFailed: "Ulasan tidak dapat dimuat"
+      write: "Tulis ulasan"
+      reply: "Balas"
+      collapse: "Ciutkan ulasan dari {{name}}"
+      expand: "Perluas ulasan dari {{name}}"
+      vote: "Membantu"
+      voted: "Anda menemukan ulasan yang membantu"
+      voteFailed: "Vote tidak dapat direkam"
+      undo: "Klik lagi untuk mengembalikan"
+      undoFailed: "Vote tidak dapat dibatalkan"
       sort:
-        label: ~
-        top: ~
-        newest: ~
+        label: "Urutkan berdasarkan"
+        top: "Teratas"
+        newest: "Terbaru"
       form:
-        name: ~
-        email: ~
-        emailHint: ~
-        contentHint: ~
-        submit: ~
-        nameRequired: ~
-        nameTooLong: ~
-        emailInvalid: ~
+        name: "Nama"
+        email: "Surel"
+        emailHint: "Tidak ditampilkan secara publik"
+        contentHint: "Formatting markdown didukung"
+        submit: "Kirim"
+        nameRequired: "Silakan masukkan nama Anda"
+        nameTooLong: "Nama terlalu panjang"
+        emailInvalid: "Silakan masukkan alamat surel yang valid"
         review:
-          purpose: ~
-          content: ~
-          version: ~
-          posted: ~
-          failed: ~
-          contentRequired: ~
-          contentTooShort: ~
-          contentTooLong: ~
-          contentInvalid: ~
+          purpose: "Bagikan pengalaman Anda dengan mod ini untuk membantu yang lain menentukan apakah akan menginstalnya. Menemukan bug atau punya ide untuk fitur? Silakan <0>buka isu di GitHub</0> sebagai gantinya."
+          content: "Ulasan"
+          version: "Mengulas versi {{version}}"
+          posted: "Terima kasih - ulasan Anda akan ditampilkan setelah ditinjau"
+          failed: "Ulasan tidak dapat diposting"
+          contentRequired: "Silakan tulis ulasan Anda"
+          contentTooShort: "Silakan tambah detail agar ulasan Anda lebih membantu, atau beri penilaian atau vote untuk ulasan yang Anda setujui"
+          contentTooLong: "Ulasan terlalu panjang"
+          contentInvalid: "Ulasan ini mengandung karakter yang tidak dapat diposting"
         reply:
-          content: ~
-          version: ~
-          posted: ~
-          failed: ~
-          contentRequired: ~
-          contentTooShort: ~
-          contentTooLong: ~
-          contentInvalid: ~
-    notRated: ~
-    loggingEnabledInAdvancedTab: ~
-    sourceHashMismatch: ~
+          content: "Balas"
+          version: "Membalas dengan versi {{version}} yang terpasang"
+          posted: "Terima kasih - balasan Anda akan ditampilkan setelah ditinjau"
+          failed: "Balasan tidak dapat diposting"
+          contentRequired: "Silakan tulis balasan Anda"
+          contentTooShort: "Silakan tambah detail agar balasan Anda lebih membantu, atau cukup beri vote untuk ulasan ini jika Anda setuju"
+          contentTooLong: "Balasan terlalu panjang"
+          contentInvalid: "Balasan ini mengandung karakter yang tidak dapat diposting"
+    notRated: "Mod ini belum dinilai"
+    loggingEnabledInAdvancedTab: "Debug logging diaktifkan di tab lanjutan mod"
+    sourceHashMismatch: "Kode yang diunduh tidak cocok dengan versi yang didaftarkan di mod ini. Penulis mungkin sudah memperbaruinya atau menghapusnya."
     nuked:
-      badge: ~
-      title: ~
-      versionUnavailable: ~
-      restoredByUpdate: ~
-      staysDisabled: ~
+      badge: "Dinonaktifkan oleh katalog"
+      title: "Dinonaktifkan oleh katalog mod Windhawk"
+      versionUnavailable: "Versi mod ini dinonaktifkan dan tidak bisa dilihat."
+      restoredByUpdate: "Memperbarui ke versi terbaru akan memulihkan mod."
+      staysDisabled: "Mod ini tidak bisa diaktifkan sampai masalah ini diperbaiki."
   modDetails:
     header:
       installedVersion: "Versi yang terpasang"
       latestVersion: "Versi saat ini"
       loading: "memuat..."
       loadingFailed: "gagal dimuat"
-      otherVersions: ~
-      selectedVersion: ~
+      otherVersions: "Versi lainnya"
+      selectedVersion: "Dipilih: {{version}}"
       modId: "Pengenal Mod"
       modVersion: "Versi Mod"
-      lastUpdated: ~
+      lastUpdated: "Terakhir diperbarui"
       processes:
         all: "Semua proses"
         allBut: "Semua tapi {{list}}"
@@ -214,124 +214,126 @@ app:
         tooltip:
           targets: "Target pemrosesan"
           excluded: "Dikecualikan"
-          customListsNote: ~
-          patternsMatchCriticalSystemProcessesNote: ~
+          customListsNote: "Kustom daftar proses termasuk/pengecualian yang ditentukan untuk mod ini di tab Lanjutan"
+          patternsMatchCriticalSystemProcessesNote: "Pola daftar inklusi dipertimbangkan untuk proses sistem kritis untuk mod ini (diatur di tab Lanjutan)"
     userConfig:
-      label: ~
-      tooltip: ~
-      unknownUserName: ~
+      label: "Konfigurasi pengguna"
+      tooltip: "Pengaturan dan konfigurasi yang ditampilkan untuk mod ini hanya diterapkan untuk pengguna saat ini: {{userName}}"
+      unknownUserName: "(tidak diketahui)"
     version:
-      title: ~
-      preRelease: ~
-      select: ~
+      title: "Pilih versi"
+      preRelease: "pra-rilis"
+      select: "Pilih"
     updates:
-      disableForVersion: ~
-      disableAll: ~
-      allow: ~
+      disableForVersion: "Lewati versi {{version}}"
+      disableAll: "Jangan tawarkan pembaruan"
+      allow: "Izinkan pembaruan"
     details:
       title: "Rincian"
       noData: "Rincian mod hilang."
     modLink:
-      openInBrowser: ~
-      copyLink: ~
-      copied: ~
-      share: ~
-      linkCopied: ~
+      openInBrowser: "Buka di peramban"
+      copyLink: "Salin tautan"
+      copied: "Disalin"
+      share: "Bagikan"
+      linkCopied: "Tautan disalin"
     settings:
       title: "Pengaturan"
       noData: "Tidak ada pengaturan mod yang tersedia."
       saveButton: "Simpan pengaturan"
       sampleValue: "Contoh value"
-      pickColor: ~
-      browseFile: ~
-      browseFolder: ~
-      colorExpected: ~
-      pathExpected: ~
-      integerExpected: ~
-      numberExpected: ~
-      numberExpectedBetween: ~
-      numberExpectedAtLeast: ~
-      numberExpectedAtMost: ~
-      hotkeyEmpty: ~
-      hotkeyNotSet: ~
-      hotkeyPressKey: ~
-      hotkeyClear: ~
-      hotkeyEdit: ~
-      hotkeyKey: ~
-      hotkeyStoredAs: ~
-      hotkeyNotRecorded: ~
-      hotkeyCaptureUnavailable: ~
+      pickColor: "Pilih warna"
+      browseFile: "Jelajahi berkas"
+      browseFolder: "Jelajahi folder"
+      colorExpected: "Masukkan warna sebagai {{layout}}, atau biarkan kosong"
+      pathExpected: "Masukkan jalur absolut, atau biarkan kosong"
+      integerExpected: "Masukkan bilangan bulat dari {{min}} hingga {{max}}"
+      numberExpected: "Masukkan angka"
+      numberExpectedBetween: "Masukkan angka dari {{min}} hingga {{max}}"
+      numberExpectedAtLeast: "Masukkan angka minimal {{min}}"
+      numberExpectedAtMost: "Masukkan angka maksimal {{max}}"
+      hotkeyEmpty: "Klik untuk mengatur pintasan"
+      hotkeyNotSet: "Belum diatur"
+      hotkeyPressKey: "Pencet pintasan..."
+      hotkeyClear: "Hapus"
+      hotkeyEdit: "Ubah pintasan"
+      hotkeyKey: "Tombol"
+      hotkeyStoredAs: "Disimpan sebagai"
+      hotkeyNotRecorded: "Tidak ada pintasan yang direkam"
+      hotkeyCaptureUnavailable: "Pintasan tidak dapat direkam. Silakan atur manual."
       arrayItemAdd: "Tambahkan item baru"
-      arrayItemMoveUp: ~
-      arrayItemMoveDown: ~
+      arrayItemMoveUp: "Pindahkan item ke atas"
+      arrayItemMoveDown: "Pindahkan item ke bawah"
       arrayItemRemove: "Hapus item"
-      arrayItemCollapse: ~
-      arrayItemExpand: ~
-      arrayItemNumber: ~
-      arrayItemsRemoveAll: ~
-      arrayItemsRemoveAllConfirm: ~
-      nonDefault: ~
-      unsaved: ~
-      nonDefaultUnsaved: ~
-      descriptionOf: ~
-      resetToDefault: ~
-      resetToDefaultValue: ~
-      resetToDefaultOf: ~
-      resetToDefaultValueOf: ~
-      resetAll: ~
-      resetAllConfirm: ~
-      yamlMode: ~
-      uiMode: ~
-      yamlInvalid: ~
-      yamlParseError: ~
-      yamlInvalidKey: ~
-      yamlTypeMismatch: ~
-      yamlExpectedBoolean: ~
-      yamlExpectedInt32: ~
-      yamlExpectedIntegerBetween: ~
-      yamlExpectedIntegerAtLeast: ~
-      yamlExpectedIntegerAtMost: ~
-      yamlExpectedNumberBetween: ~
-      yamlExpectedNumberAtLeast: ~
-      yamlExpectedNumberAtMost: ~
-      yamlExpectedColor: ~
-      yamlExpectedPath: ~
-      unsavedChangesTitle: ~
-      unsavedChangesMessage: ~
-      unsavedChangesLeave: ~
-      unsavedChangesStay: ~
-      readOnlyPreview: ~
-      compactView: ~
-      wordWrap: ~
-      expand: ~
-      collapse: ~
-      expandSetting: ~
-      collapseSetting: ~
-      foldedItems_other: ~
-      foldedSettings_other: ~
+      arrayItemCollapse: "Ciutkan item {{number}}"
+      arrayItemExpand: "Perluas item {{number}}"
+      arrayItemNumber: "Item {{number}}"
+      arrayItemsRemoveAll: "Hapus semua item"
+      arrayItemsRemoveAllConfirm: "Apakah Anda yakin ingin menghapus semua item pengaturan ini?"
+      nonDefault: "Bukan bawaan"
+      unsaved: "Belum tersimpan"
+      nonDefaultUnsaved: "Bukan bawaan, belum tersimpan"
+      descriptionOf: "Deskripsi {{name}}"
+      resetToDefault: "Kembalikan ke bawaan"
+      resetToDefaultValue: "Kembalikan ke bawaan: {{value}}"
+      resetToDefaultOf: "Kembalikan {{name}} ke bawaan"
+      resetToDefaultValueOf: "Kembalikan {{name}} ke bawaan: {{value}}"
+      resetAll: "Kembalikan semua ke bawaan"
+      resetAllConfirm: "Anda yakin ingin mengembalikan semua pengaturan mod ke bawaan?"
+      yamlMode: "Mode teks"
+      uiMode: "Mode visual"
+      yamlInvalid: "Format YAML tidak valid"
+      yamlParseError: "Kesalahan saat memparse YAML: {{error}}"
+      yamlInvalidKey: "Kesalahan key di YAML: '{{key}}' ini bukan pengaturan valid"
+      yamlTypeMismatch: "Tipe tidak sesuai untuk '{{key}}': seharusnya {{expected}}, tetapi hasilnya {{actual}}"
+      yamlExpectedBoolean: "{{val1}}, {{val2}}, {{val3}} atau {{val4}}"
+      yamlExpectedInt32: "32-bit integer"
+      yamlExpectedIntegerBetween: "integer antara {{min}} dan {{max}}"
+      yamlExpectedIntegerAtLeast: "integer setidaknya {{min}}"
+      yamlExpectedIntegerAtMost: "integer paling banyak {{max}}"
+      yamlExpectedNumberBetween: "angka di antara {{min}} dan {{max}}"
+      yamlExpectedNumberAtLeast: "angka minimal {{min}}"
+      yamlExpectedNumberAtMost: "angka maksimal {{max}}"
+      yamlExpectedColor: "kosong atau warna {{layout}}"
+      yamlExpectedPath: "kosong atau jalur absolut"
+      unsavedChangesTitle: "Pengaturan belum disimpan"
+      unsavedChangesMessage: "Anda memiliki perubahan pengaturan yang belum tersimpan. Yakin ingin membatalkannya?"
+      unsavedChangesLeave: "Batalkan perubahan"
+      unsavedChangesStay: "Tetap mengedit"
+      readOnlyPreview: "Ini adalah pratinjau pengaturan mod. Instal mod untuk mengkonfigurasi pengaturan."
+      compactView: "Tampilan kompak"
+      wordWrap: "Word wrap"
+      expand: "Perluas"
+      collapse: "Ciutkan"
+      expandSetting: "Perluas {{name}}"
+      collapseSetting: "Ciutkan {{name}}"
+      foldedItems_one: "{{count}} item"
+      foldedItems_other: "{{count}} item"
+      foldedSettings_one: "{{count}} pengaturan"
+      foldedSettings_other: "{{count}} pengaturan"
     code:
       title: "Kode Sumber"
       noData: "Sumber mod hilang."
       collapseExtra: "Perluas Readme dan Pengaturan"
-      copy: ~
-      copied: ~
+      copy: "Salin kode sumber"
+      copied: "Disalin"
       editor:
-        find: ~
-        next: ~
-        previous: ~
-        matchCase: ~
-        regexp: ~
-        byWord: ~
-        close: ~
-        currentMatch: ~
-        onLine: ~
-        goToLine: ~
-        go: ~
-        controlCharacter: ~
+        find: "Cari"
+        next: "Berikutnya"
+        previous: "Sebelumnya"
+        matchCase: "Cocokkan huruf besar/kecil"
+        regexp: "Regex"
+        byWord: "Kata yang utuh"
+        close: "Tutup"
+        currentMatch: "kecocokan saat ini"
+        onLine: "di baris"
+        goToLine: "Menuju baris"
+        go: "Menuju"
+        controlCharacter: "Kontrol karakter"
     changelog:
       title: "Catatan perubahan"
       loadingFailed: "Gagal memuat catatan perubahan. <0>Klik disini</0> untuk melihat di Github."
-      olderEntries: ~
+      olderEntries: "Entri lama"
     advanced:
       title: "Lanjutan"
       debugLogging:
@@ -343,7 +345,7 @@ app:
         showLogButton: "Tampilkan output catatan"
       modSettings:
         title: "Pengaturan Mod"
-        description: "Ekspor mudah atau bagikan pengaturan mod anda."
+        description: "Ekspor mudah atau bagikan pengaturan mod Anda."
         loadButton: "Muat"
         loadFormattedButton: "Muat diformat"
         invalidData: "Data JSON tidak valid"
@@ -353,122 +355,133 @@ app:
         titleExclusion: "Daftar proses pengecualian kustom"
         descriptionExclusion: "Daftar kustom berisi nama/jalur file yang dapat dieksekusi tambahan yang akan dikecualikan mod dari penargetan. Daftar tersebut ditambahkan ke daftar pengecualian yang ditetapkan oleh pembuat mod untuk menentukan proses mana yang akan ditargetkan. Untuk setiap proses, mod dimuat jika jalur file yang dapat dieksekusi cocok dengan salah satu entri yang disertakan dan tidak cocok dengan entri yang dikecualikan."
         processListPlaceholder: "Nama proses/jalur, satu per baris, sebagai contoh:"
-        invalidCharactersWarning: ~
+        invalidCharactersWarning: "Daftar proses berisi karakter tidak valid yang akan dihapus: {{invalidCharacters}}"
       includeExcludeCustomOnly:
         title: "Abaikan daftar penyertaan/pengecualian mod"
         description: "Abaikan daftar penyertaan/pengecualian proses mod dan gunakan hanya daftar kustom di atas."
       patternsMatchCriticalSystemProcesses:
-        title: ~
-        description: ~
+        title: "Pertimbangkan pola daftar inklusi untuk proses sistem kritis"
+        description: "Secara bawaan, Windhawk hanya memuat mod di proses sistem kritis jika proses tersebut dicantumkan tanpa pola, misalnya <0>critical.exe</0>, bukan <0>*</0> atau <0>*.exe</0>. Untuk lebih lanjut tentang proses sistem kritis, silakan menuju ke <1>dokumentasi</1>."
       userScope:
-        title: ~
-        description: ~
-        currentUser: ~
-        confirmTitle: ~
-        confirmDescription: ~
-        confirmDescriptionOthers: ~
-        confirmOk: ~
-        delete: ~
-        deleteConfirm: ~
-        deleteConfirmOk: ~
+        title: "Konfigurasi terpisah untuk pengguna saat ini"
+        description: "Aktifkan opsi ini untuk mengonfigurasi pengaturan mod, status aktifnya, dan opsi lain di tab ini secara terpisah untuk pengguna Windows saat ini, tanpa memengaruhi pengguna lainnya."
+        currentUser: "Pengguna saat ini: {{userName}}"
+        confirmTitle: "Gunakan konfigurasi terpisah untuk pengguna saat ini?"
+        confirmDescription: "Pengaturan mod, status aktifnya, dan opsi lainnya di tab ini hanya akan berlaku untuk pengguna Windows saat ini. Konfigurasi global akan disalin sebagai titik awal."
+        confirmDescriptionOthers: "Pengguna lainnya akan tetap menggunakan konfigurasi global, dan selama opsi ini aktif, perubahan tidak akan berpengaruh pada pengguna saat ini. Mod akan dimuat ulang di program yang sedang berjalan milik pengguna saat ini."
+        confirmOk: "Gunakan konfigurasi terpisah"
+        delete: "Hapus konfigurasi pengguna saat ini"
+        deleteConfirm: "Apakah Anda yakin ingin menghapus konfigurasi pengguna saat ini di mod ini? Pengaturan dan opsi akan hilang, dan konfigurasi global akan digunakan."
+        deleteConfirmOk: "Hapus konfigurasi"
     changes:
-      title: "Perubahan Versi Saat Ini"
+      title: "Kode sumber yang diubah"
       noData: "Versi yang terpasang identik dengan versi yang dipilih."
-      splitView: "Tampilan berbagi"
-      oldSource: ~
-      newSource: ~
-      expandLines_other: "Perlebar {{count}} baris tersembunyi"
+      splitView: "Tampilan terpisah"
+      oldSource: "Kode sumber terpasang"
+      newSource: "Kode sumber untuk diinstal"
+      expandLines_one: "Perluas satu baris yang disembunyikan"
+      expandLines_other: "Perluas {{count}} baris yang disembunyikan"
     external:
-      unlisted: ~
-      viewSubmission: ~
-      switchToCatalog: ~
-      switchTitle: ~
-      switchNote: ~
-      switchOk: ~
-      replaceCatalog: ~
-      replaceCatalogNote: ~
-      replaceExternal: ~
-      replaceExternalNote: ~
+      unlisted: "Mod ini saat ini tidak ada di dalam daftar. Tapi tetap berjalan, dan tidak ada pembaruan."
+      viewSubmission: "Lihat submisi di GitHub"
+      switchToCatalog: "Beralih ke versi katalog"
+      switchTitle: "Alihkan {{mod}} ke versi katalog"
+      switchNote: "Katalog mod Windhawk kini mencantumkan mod ini. Versi katalog akan menggantikan versi eksternal, dan pengaturan mod akan dipertahankan."
+      switchOk: "Beralih"
+      replaceCatalog: "Timpa versi katalog"
+      replaceCatalogNote: "Versi katalog untuk mod ini terinstal. Versi ini akan menimpanya, dan pengaturan mod akan dipertahankan."
+      replaceExternal: "Timpa versi eksternal"
+      replaceExternalNote: "Versi eksternal dari mod ini terinstal. Versi ini akan menimpanya, dan pengaturan mod akan dipertahankan."
   modUpdates:
     bar:
-      message_other: ~
-      openButton: ~
-    title: ~
-    selectAll: ~
+      message_one: "Pembaruan untuk salah satu mod tersedia"
+      message_other: "Pembaruan tersedia untuk {{count}} mod"
+      openButton: "Tinjau pembaruan"
+    title: "Perbarui mod"
+    selectAll: "Pilih semua"
     columns:
-      mod: ~
-      installed: ~
-      new: ~
-    sourceFailed: ~
-    updateButton_other: ~
-    runningStatus: ~
+      mod: "Mod"
+      installed: "Terpasang"
+      new: "Baru"
+    sourceFailed: "Tidak dapat memuat pembaruan mod ini"
+    updateButton_one: "Perbarui satu mod"
+    updateButton_other: "Perbarui {{count}} mod"
+    runningStatus: "Memperbarui mod {{current}} dari {{total}}"
     modStatus:
-      updated: ~
-      failed: ~
-      aborted: ~
-    doneTitle: ~
-    doneWithFailuresTitle: ~
-    doneSubtitle: ~
-    abortedTitle: ~
-    abortedSubtitle: ~
-    failedTitle: ~
-    failedSubtitle: ~
+      updated: "Diperbarui"
+      failed: "Gagal"
+      aborted: "Tidak diperbarui"
+    doneTitle: "Pembaruan selesai"
+    doneWithFailuresTitle: "Pembaruan selesai dengan kesalahan"
+    doneSubtitle: "{{updated}} diperbarui, {{failed}} gagal."
+    abortedTitle: "Pembaruan dibatalkan"
+    abortedSubtitle: "Pembaruan dibatalkan setelah {{done}} dari {{total}} mod. Sisanya dibiarkan."
+    failedTitle: "Pembaruan gagal"
+    failedSubtitle: "Pembaruan tidak dapat diselesaikan. Kompilasi mod di mesin ini membutuhkan alat pengembangan, yang tidak terinstal. Instal dan jalankan pembaruan lagi."
   modSelection:
-    selected_other: ~
-    selectMod: ~
-    selectAll: ~
-    clear: ~
-    enableCount_other: ~
-    disableCount_other: ~
-    removeCount_other: ~
-    nothingToEnable: ~
-    nothingToDisable: ~
-    removeConfirm_other: ~
-    removeConfirmOk: ~
+    selected_one: "{{count}} mod dipilih"
+    selected_other: "{{count}} mod dipilih"
+    selectMod: "Pilih {{name}}"
+    selectAll: "Pilih semua"
+    clear: "Batalkan pilihan"
+    enableCount_one: "Aktifkan mod {{count}}"
+    enableCount_other: "Aktifkan {{count}} mod"
+    disableCount_one: "Nonaktifkan mod {{count}}"
+    disableCount_other: "Nonaktifkan {{count}} mod"
+    removeCount_one: "Hapus mod {{count}}"
+    removeCount_other: "Hapus {{count}} mod"
+    nothingToEnable: "Tidak ada mod yang dipilih yang bisa diaktifkan"
+    nothingToDisable: "Tidak ada mod yang dipilih yang bisa dimatikan"
+    removeConfirm_one: "Apakah Anda yakin ingin menghapus mod yang dipilih?"
+    removeConfirm_other: "Apakah Anda yakin ingin menghapus {{count}} mod?"
+    removeConfirmOk: "Hapus mod"
   modGroups:
-    moveToGroup: ~
-    moveTitle_other: ~
-    moveOk: ~
-    noGroup: ~
-    newGroup: ~
-    groupName: ~
-    nameTaken: ~
-    selectGroup: ~
-    expandGroup: ~
-    collapseGroup: ~
-    groupActions: ~
-    modCount_other: ~
-    empty: ~
-    moveUp: ~
-    moveDown: ~
-    rename: ~
-    renameTitle: ~
-    renameOk: ~
-    delete: ~
-    deleteConfirm_other: ~
-    deleteConfirmEmpty: ~
-    deleteOk: ~
+    moveToGroup: "Pindahkan ke grup"
+    moveTitle_one: "Pindah salah satu mod ke grup"
+    moveTitle_other: "Pindahkan {{count}} mod ke grup"
+    moveOk: "Pindah"
+    noGroup: "Tidak ada grup"
+    newGroup: "Grup baru"
+    groupName: "Nama grup"
+    nameTaken: "Grup dengan nama ini sudah ada"
+    selectGroup: "Pilih {{name}}"
+    expandGroup: "Perluas {{name}}"
+    collapseGroup: "Ciutkan {{name}}"
+    groupActions: "Tindakan untuk {{name}}"
+    modCount_one: "{{count}} mod"
+    modCount_other: "{{count}} mod"
+    empty: "Tidak ada mod di grup ini"
+    moveUp: "Pindahkan grup ke atas"
+    moveDown: "Pindahkan grup ke bawah"
+    rename: "Namai ulang grup"
+    renameTitle: "Namai ulang grup"
+    renameOk: "Namai ulang"
+    delete: "Hapus grup"
+    deleteConfirm_one: "Hapus grup ini? Satu mod kembali menjadi tidak digrup."
+    deleteConfirm_other: "Hapus grup ini? {{count}} mod akan kembali tanpa grup."
+    deleteConfirmEmpty: "Hapus grup ini?"
+    deleteOk: "Hapus grup"
   modSearch:
     placeholder: "Cari untuk mod..."
-    placeholderWithHint: ~
-    autoFocus: ~
-    noResults: ~
+    placeholderWithHint: "Cari mod... ketik '/' untuk memfokuskan"
+    autoFocus: "Otomatis terfokus"
+    noResults: "Tidak ada mod yang cocok dengan filter saat ini"
   home:
     browse: "Jelajahi untuk Mod"
     filter:
-      enabled: ~
-      disabled: ~
-      updateAvailable: ~
-      clearFilters: ~
+      enabled: "Mod aktif"
+      disabled: "Mod nonaktif"
+      updateAvailable: "Mod dengan pembaruan tersedia"
+      clearFilters: "Bersihkan filter"
     installedMods:
       title: "Mod yang terpasang"
       noMods: "Tidak ada mod yang terpasang"
       grid:
-        name: ~
-        description: ~
-        author: ~
-        version: ~
-        status: ~
+        name: "Nama"
+        description: "Deskripsi"
+        author: "Pembuat"
+        version: "Versi"
+        status: "Status"
     featuredMods:
       title: "Mod yang difiturkan"
       noMods: "Tidak ada mod difiturkan yang belum terpasang"
@@ -476,75 +489,75 @@ app:
   explore:
     search:
       popularAndTopRated: "Populer dan rating tertinggi"
-      trending: ~
+      trending: "Yang sedang hangat"
       popular: "Populer"
       topRated: "Rating tertinggi"
       newest: "Terbaru"
       lastUpdated: "Terakhir diperbarui"
       alphabeticalOrder: "Urutkan secara abjad"
     filter:
-      installationStatus: ~
-      installed: ~
-      notInstalled: ~
+      installationStatus: "Status pemasangan"
+      installed: "Terpasang"
+      notInstalled: "Tidak terpasang"
       source:
-        title: ~
-        catalog: ~
-        external: ~
-      author: ~
-      process: ~
-      showMore: ~
-      clearFilters: ~
-    externalCatalogError: ~
+        title: "Sumber"
+        catalog: "Katalog"
+        external: "Eksternal"
+      author: "Pembuat mod"
+      process: "Proses target"
+      showMore: "Lihat selengkapnya..."
+      clearFilters: "Bersihkan filter"
+    externalCatalogError: "Mod eksternal tidak bisa dimuat. Hanya mod katalog yang terdaftar."
   settings:
     language:
       title: "Bahasa"
-      description: "Pilih bahasa tampilan yang anda sukai untuk Windhawk."
+      description: "Pilih bahasa tampilan yang Anda sukai untuk Windhawk."
       contribute: "<0>Kontribusi untuk terjemahan Baru</0>."
-      credits: "Indonesian translation by <0>Lieba Natur Brilian (naturbrilian)</0>."
+      credits: "Diterjemahkan oleh <0>Lieba Natur Brilian (naturbrilian)</0>."
       creditsLink: "https://github.com/naturbrilian"
     theme:
-      title: ~
-      description: ~
-      dark: ~
-      light: ~
-      system: ~
+      title: "Tema"
+      description: "Pilih warna skema terang atau gelap, atau mengikuti pengaturan sistem."
+      dark: "Gelap"
+      light: "Terang"
+      system: "Sistem"
     updates:
       title: "Periksa pembaruan"
-      description: "Periksa secara berkala versi baru Windhawk dan mod yang terinstal."
+      description: "Secara otomatis memeriksa dan memberi tahu jika ada versi baru Windhawk dan mod yang terinstal."
     runAtStartup:
-      title: ~
-      description: ~
-      replaceTitle: ~
-      replaceDescription: ~
-      replaceQuestion: ~
-      replaceOk: ~
+      title: "Jalankan saat memulai"
+      description: "Mulai Windhawk di latar belakang ketika Anda masuk ke Windows. Tidak seperti opsi lainnya di versi portabel, ini tidak tersimpan di folder Windhawk: ini akan membuat pintasan di folder Startup Windows."
+      replaceTitle: "Timpa pintasan startup?"
+      replaceDescription: "Folder Windows Startup sudah memiliki pintasan Windhawk, dan akan memulai berkas yang berbeda."
+      replaceQuestion: "Timpa dengan pintasan yang menjalankan salinan Windhawk ini?"
+      replaceOk: "Timpa"
     devMode:
       title: "Mode pengembang"
-      description: "Lihat tindakan untuk pengembang, termasuk pembuatan dan memodifikasi mod."
+      description: "Tampilkan tindakan untuk pengembang, termasuk membuat atau mengubah mod."
     showExternalMods:
-      title: ~
-      description: ~
-      warningTitle: ~
-      warningNotReviewed: ~
-      warningRisk: ~
-      warningResponsibility: ~
-      warningOk: ~
+      title: "Tampilkan mod eksternal (eksperimental)"
+      description: "Tampilkan mod yang menunggu untuk ditinjau di katalog mod."
+      warningTitle: "Tampilkan mod yang belum ditinjau siapa pun?"
+      warningNotReviewed: "Mod eksternal sudah disubmit ke Windhawk dan menunggu untuk ditinjau. Belum ada yang meninjau kodenya."
+      warningRisk: "Mod berjalan di dalam program lain dengan hak akses Anda, dan dapat melakukan apa pun yang dapat dilakukan program tersebut."
+      warningResponsibility: "Anda bertanggung jawab untuk mod eksternal mana pun yang Anda instal. Instal hanya mod yang pembuatnya Anda percayai untuk mengakses komputer Anda."
+      warningOk: "Tampilkan mod eksternal"
     advancedSettings: "Pengaturan lanjutan"
     hideTrayIcon:
       title: "Sembunyikan ikon baki"
       description: "Anda akan menonaktifkan opsi ini untuk menutup Windhawk."
     alwaysCompileModsLocally:
-      title: ~
-      description: ~
+      title: "Selalu kompilasi mod secara lokal"
+      description: "Secara bawaan, Windhawk mengunduh biner mod prakompilasi dari peladen Windhawk ketika tersedia. Aktifkan opsi ini untuk selalu mengompilasi mod secara lokal."
     requireElevation:
       title: "Dibutuhkan elevasi UAC untuk menjalankan Windhawk"
       description: "Windhawk memerlukan administrator, tetapi untuk komputer single-user, mendapatkan prompt UAC setiap waktu bisa jadi menyebalkan, jadi Windhawk melewatinya. Aktifkan opsi ini untuk membutuhkan elevasi UAC untuk menjalankan Windhawk."
     dontAutoShowToolkit:
       title: "Otomatis jangan tampilkan dialog toolkit"
-      description: "Secara default, Windhawk otomatis menampilkan dialog toolkit ketika mendeteksi taskbar tidak bisa diakses, baik karena ketidakstabilan sistem atau karena alasan lain. Dialog toolkit mengizinkan untuk menutup Windhawk, beralih ke mode aman, dan buat tindakan lain. Dialog toolkit juga bisa ditampilkan dengan pintasan keyboard Ctrl+Win+W."
+      description: "Secara bawaan, Windhawk otomatis menampilkan dialog toolkit ketika mendeteksi taskbar tidak bisa diakses, baik karena ketidakstabilan sistem atau karena alasan lain. Dialog toolkit mengizinkan untuk menutup Windhawk, beralih ke mode aman, dan buat tindakan lain. Dialog toolkit juga bisa ditampilkan dengan pintasan keyboard Ctrl+Win+W."
     disableToolkitHotkey:
-      title: ~
-      description: ~
+      title: "Nonaktifkan pintasan keyboard dialog toolkit"
+      description: "Secara bawaan, dialog toolkit bisa ditampilkan dengan pintasan keyboard Ctrl+Win+W. Aktifkan opsi ini agar pintasan tersebut tidak didaftarkan, sebagai contoh jika bertabrakan dengan program lain."
     modInitDialogDelay:
       title: "Penundaan dialog inisialisasi mod"
       description: "Jumlah milidetik untuk menunggu sebelum menampilkan dialog kemajuan untuk inisialisasi mod."
@@ -552,10 +565,10 @@ app:
       title: "Pengaturan lanjutan lainnya"
       restartNotice: "Windhawk akan dimulai ulang untuk menerapkan pengaturan."
       saveButton: "Simpan dan memulai ulang Windhawk"
-      unsavedChangesTitle: ~
-      unsavedChangesMessage: ~
-      unsavedChangesLeave: ~
-      unsavedChangesStay: ~
+      unsavedChangesTitle: "Pengaturan belum disimpan"
+      unsavedChangesMessage: "Anda masih memiliki perubahan pengaturan yang belum disimpan. Anda yakin ingin membatalkannya?"
+      unsavedChangesLeave: "Batalkan perubahan"
+      unsavedChangesStay: "Tetap mengedit"
     loggingVerbosity:
       appLoggingTitle: "Verbositas pencatatan Windhawk"
       engineLoggingTitle: "Verbositas pencatatan mesin Windhawk"
@@ -566,105 +579,105 @@ app:
     processList:
       titleExclusion: "Proses pengecualian daftar"
       descriptionExclusion: "Daftar nama/jalur proses yang tidak akan diinject Windhawk. Dapat berguna untuk kasus-kasus ketika Windhawk tidak kompatibel dengan program tertentu. Perhatikan bahwa menambahkan proses ke daftar ini tidak hanya akan mencegah Windhawk untuk menyesuaikannya, tetapi juga akan mencegah Windhawk untuk mencegat proses anak yang dibuat oleh proses ini. Ini akan menyebabkan Windhawk memuat mod dengan sedikit keterlambatan dalam kasus-kasus seperti itu."
-      descriptionExclusionWiki: ~
-      excludeCriticalProcesses: ~
-      excludeIncompatiblePrograms: ~
-      excludeGames: ~
+      descriptionExclusionWiki: "Untuk detail selengkapnya tentang proses pengecualian dan tentang daftar proses pengecualian bawaan, silakan menuju ke <0>dokumentasi</0>."
+      excludeCriticalProcesses: "Kecualikan proses sistem kritis"
+      excludeIncompatiblePrograms: "Kecualikan program yang diketahui tidak kompatibel"
+      excludeGames: "Kecualikan gim yang dikenal"
       titleInclusion: "Proses penyertaan daftar"
       descriptionInclusion: "Daftar nama proses/jalur yang akan diinject Windhawk, bahkan jika mereka ada dalam daftar pengecualian."
       inclusionWithoutExclusionNotice: "Proses penyertaan daftar tidak berefek dengan proses kosong daftar pengecualian."
-      inclusionWithoutTotalExclusionNotice: "Jika anda bermaksud untuk mengecualikan semua proses kecuali ini, anda bisa mengatur \"*\" di daftar proses pengecualian."
+      inclusionWithoutTotalExclusionNotice: "Jika Anda bermaksud untuk mengecualikan semua proses kecuali ini, Anda bisa mengatur \"*\" di daftar proses pengecualian."
       processListPlaceholder: "Nama proses/jalur, satu per baris, sebagai contoh:"
-      invalidCharactersWarning: ~
+      invalidCharactersWarning: "Daftar proses berisi karakter tidak valid yang akan dihapus: {{invalidCharacters}}"
     userData:
-      title: ~
-      description: ~
-      exportAction: ~
-      importAction: ~
-      appSettings: ~
-      notInArchive: ~
-      mods: ~
-      settings: ~
-      config: ~
-      applyToAll: ~
-      noMods: ~
-      local: ~
-      external: ~
-      alreadyInstalled: ~
+      title: "Cadangkan & pulihkan"
+      description: "Cadangkan setup Windhawk Anda - pengaturan aplikasi dan mod Anda dengan masing-masing pengaturan mod dan konfigurasi - ke sebuah berkas, atau pulihkan dari berkas tersebut."
+      exportAction: "Ekspor..."
+      importAction: "Impor..."
+      appSettings: "Pengaturan aplikasi"
+      notInArchive: "Tidak ada di arsip ini"
+      mods: "Mod"
+      settings: "Pengaturan"
+      config: "Konfigurasi"
+      applyToAll: "Terapkan ke semua"
+      noMods: "Tidak ada mod yang disertakan."
+      local: "Lokal"
+      external: "Eksternal"
+      alreadyInstalled: "Sudah terpasang - mengimpornya akan menimpa pengaturan saat ini dan konfigurasi: bagian yang dicentang memakai nilai dari arsip, dan bagian yang belum dicentang akan dikembalikan ke nilai bawaan mod."
       export:
-        title: ~
-        description: ~
-        exportButton: ~
-        doneButton: ~
-        doneTitle: ~
-        doneSubtitle: ~
-        warningsTitle: ~
-        offlineTitle: ~
-        offlineDescription: ~
+        title: "Ekspor data pengguna"
+        description: "Pilih apa yang ingin disertakan. Untuk masing-masing mod, Pengaturan adalah opsi yang bisa disesuaikan, dan Konfigurasi adalah status aktif serta opsi lanjutannya, seperti proses kustom daftar termasuk/pengecualian dan debug logging."
+        exportButton: "Ekspor"
+        doneButton: "Selesai"
+        doneTitle: "Ekspor selesai"
+        doneSubtitle: "Data pengguna Windhawk sudah disimpan di berkas yang dipilih."
+        warningsTitle: "Beberapa data dilewati"
+        offlineTitle: "Sematkan sumber untuk pemulihan luring"
+        offlineDescription: "Sertakan kode sumber dari masing-masing mod di dalam arsip, agar dapat dipulihkan tanpa koneksi internet. Ukuran berkas akan lebih besar. Mod lokal selalu disematkan."
       importSource:
-        description: ~
-        fileOption: ~
-        textOption: ~
-        textPlaceholder: ~
-        browseButton: ~
-        continueButton: ~
+        description: "Pilih cadangan untuk mengimpor."
+        fileOption: "Dari berkas cadangan"
+        textOption: "Dari teks"
+        textPlaceholder: "Tempel isi berkas cadangan disini"
+        browseButton: "Jelajah..."
+        continueButton: "Selanjutnya"
       import:
-        title: ~
-        trustTitle: ~
-        trustDescription: ~
-        importButton: ~
-        overwriteWarning_other: ~
-        installedUnknownWarning: ~
-        noPrecompiledTitle: ~
-        noPrecompiledDescription: ~
+        title: "Impor data pengguna"
+        trustTitle: "Lanjutkan dengan hati-hati"
+        trustDescription: "Impor akan memasang dan menjalankan setiap mod di berkas ini di komputer Anda, seperti halnya menginstalnya sendiri. Mod berbahaya dapat merusak komputer Anda atau melanggar privasi Anda, jadi hanya impor berkas yang Anda percayai."
+        importButton: "Impor"
+        overwriteWarning_other: "{{count}} mod yang dipilih sudah terpasang dan akan ditimpa."
+        installedUnknownWarning: "Tidak dapat memeriksa setiap mod yang sudah terinstal, sehingga beberapa mod mungkin ditimpa tanpa peringatan."
+        noPrecompiledTitle: "Kompilasi mod secara lokal"
+        noPrecompiledDescription: "Kompilasi setiap mod secara lokal, daripada mengunduh versi yang sudah dikompilasi sebelumnya."
         network:
-          none: ~
-          source: ~
-          precompiled: ~
-          sourceAndPrecompiled: ~
-        runningStatus: ~
-        compilingFor: ~
+          none: "Mengimpor tidak membutuhkan koneksi internet"
+          source: "Mengimpor ini membutuhkan koneksi internet untuk mengunduh kode sumber mod"
+          precompiled: "Pengimporan ini membutuhkan koneksi internet untuk mengunduh biner prakompilasi mod"
+          sourceAndPrecompiled: "Pengimporan ini membutuhkan koneksi internet untuk mengunduh kode sumber dan biner prakompilasi mod"
+        runningStatus: "Mengimpor mod {{current}} dari {{total}}"
+        compilingFor: "Mengompilasi {{mod}} untuk {{target}}..."
         modStatus:
-          installed: ~
-          skipped: ~
-          aborted: ~
-          failed: ~
+          installed: "Terpasang"
+          skipped: "Dilewati"
+          aborted: "Dibatalkan"
+          failed: "Gagal"
         appSettingsStatus:
-          pending: ~
-          applying: ~
-          applied: ~
-          aborted: ~
-        doneTitle: ~
-        doneWithFailuresTitle: ~
-        doneSubtitle: ~
-        abortedTitle: ~
-        abortedSubtitle: ~
-        failedTitle: ~
-        failedSubtitle: ~
+          pending: "Menunggu"
+          applying: "Menerapkan..."
+          applied: "Diterapkan"
+          aborted: "Tidak diterapkan"
+        doneTitle: "Impor selesai"
+        doneWithFailuresTitle: "Impor selesai dengan kesalahan"
+        doneSubtitle: "{{installed}} terpasang, {{skipped}} dilewati, {{failed}} gagal."
+        abortedTitle: "Impor dibatalkan"
+        abortedSubtitle: "Impor dibatalkan setelah {{done}} dari {{total}} mod. Sisanya tidak diimpor. Yang sudah terinstal tetap dipertahankan."
+        failedTitle: "Impor gagal"
+        failedSubtitle: "Pengimporan tidak dapat diselesaikan, lihat pesan kesalahan untuk lebih lanjut."
   about:
     title: "Windhawk v{{version}}"
     beta: "beta"
     subtitle: "Marketplace kustomisasi untuk Windows dan program"
-    credit: "By <0>{{author}}</0>"
+    credit: "Oleh <0>{{author}}</0>"
     update:
       title: "Pembaruan tersedia"
       subtitle: "Pastikan memperbarui Windhawk untuk mendapatkan fitur terbaru dan perbaikan bug"
-      changelogButton: ~
+      changelogButton: "Catatan perubahan"
       modal:
-        title: ~
-        downloading: ~
-        installing: ~
-        installingNote: ~
-        failed: ~
+        title: "Memperbarui Windhawk"
+        downloading: "Mengunduh pembaruan..."
+        installing: "Menginstal pembaruan..."
+        installingNote: "Windhawk akan memulai ulang secara otomatis ketika penginstalan selesai."
+        failed: "Pembaruan gagal"
     changelog:
-      title: ~
+      title: "Apa yang baru di Windhawk"
     links:
       title: "Tautan"
       homepage: "Homepage"
       documentation: "Dokumentasi"
     builtWith:
       title: "dibuat dengan"
-      tauri: ~
+      tauri: "Sebuah framework untuk membangun aplikasi ringan, cepat dengan frontend web"
       vscodium: "Distribusi editor VSCode Microsoft yang digerakkan oleh komunitas"
       llvmMingw: "Toolchain mingw--wg4 berbasis LLVM/Clang/LLD"
       minHook: "Pustaka hooking API minimalis untuk Windows"
@@ -673,27 +686,27 @@ app:
     title: "Pasang {{mod}}"
     warningTitle: "Lanjutkan dengan hati-hati"
     warningDescription: "Mod berbahaya dapat merusak komputer atau melanggar privasi Anda. Instal mod hanya dari pembuat yang Anda percaya."
-    externalWarningTitle: ~
-    externalWarningDescription: ~
-    externalViewSubmission: ~
+    externalWarningTitle: "Tidak ada yang meninjau mod ini"
+    externalWarningDescription: "Ini adalah mod eksternal: ini sudah disubmit ke Windhawk dan menunggu untuk ditinjau. Anda bertanggung jawab untuk memasangnya."
+    externalViewSubmission: "<0>Lihat submisi di GitHub</0>."
     verified: "terverifikasi"
-    verifiedTooltip: "Kami memverifikasi bahwa profil ini milik pembuat mod, perlu dicatat <0>verifikasi</0> tidak sama dengan <0>terpercaya</0>. Pastikan anda percaya pembuat mod, atau hati-hati menginspect kode sumber sebelum memasang."
+    verifiedTooltip: "Kami memverifikasi bahwa profil ini milik pembuat mod, perlu dicatat <0>verifikasi</0> tidak sama dengan <0>terpercaya</0>. Pastikan Anda percaya pembuat mod, atau hati-hati menginspect kode sumber sebelum memasang."
     acceptButton: "Terima dengan Hati-hati dan Pasang"
-    externalAcceptButton: ~
+    externalAcceptButton: "Pasang dengan risiko sendiri"
   createNewModButton:
     title: "Buat Mod Baru"
   devTools:
     install:
-      description: ~
-      installButton: ~
+      description: "Alat pengembangan tidak terinstal. Instal untuk membuat, edit, dan fork mod."
+      installButton: "Instal alat pengembangan"
       modal:
-        title: ~
-        downloading: ~
-        installing: ~
-        installingNote: ~
-        failed: ~
+        title: "Alat pengembangan diperlukan"
+        downloading: "Mengunduh alat pengembangan..."
+        installing: "Menginstal alat pengembangan..."
+        installingNote: "Windhawk akan memulai ulang otomatis ketika penginstalan selesai."
+        failed: "Penginstalan gagal"
   devModeAction:
-    message: "Membuat dan memodifikasi mod membutuhkan beberapa keahlian pengembangan C/C++ untuk Windows. Jika anda tidak yakin apa yang dimaksud, mungkin opsi ini bukan untuk Anda."
+    message: "Membuat dan memodifikasi mod membutuhkan beberapa keahlian pengembangan C/C++ untuk Windows. Jika Anda tidak yakin apa yang dimaksud, mungkin opsi ini bukan untuk Anda."
     hideOptionsCheckbox: "Sembunyikan semua opsi yang terkait dengan pengembangan"
     hideOptionsButton: "Sembunyikan opsi"
     beginCodingButton: "Mulai mengoding"
@@ -708,59 +721,59 @@ app:
     modId: "Identifikasi mod"
     enableMod: "Aktifkan mod"
     enableLogging: "Aktifkan pencatatan"
-    notCompiled: "Mod harus di kompilasi"
+    notCompiled: "Mod harus dikompilasi"
     compile: "Kompilasi Mod"
     compilationFailed: "Kompilasi gagal"
-    stopCompilation: ~
+    stopCompilation: "Hentikan kompilasi"
     preview: "Pratinjau Mod"
     showLogOutput: "Tampilkan Log Output"
-    remove: ~
+    remove: "Hapus mod"
     exit: "Tutup Mode Penyuntingan"
     exitConfirmation: "Perubahan sejak kompilasi terakhir yang berhasil akan hilang"
     exitButtonOk: "Tutup"
-    exitButtonCancel: "Stay"
+    exitButtonCancel: "Tetap di sini"
   website:
     appHeader:
-      mods: ~
+      mods: "Mod"
       links: "Tautan"
-      language: ~
-      toggleTheme: ~
+      language: "Bahasa"
+      toggleTheme: "Ganti tema terang/gelap"
       contributeTranslation: "Kontribusi untuk terjemahan Baru"
     home:
       tagline: "Marketplace kustomisasi untuk Windows dan program"
-      getInvolved: ~
-      joinDiscord: ~
-      discussWindhawk: ~
-      discussMods: ~
-      browseLinks: ~
-      highlights: ~
-      robust: ~
-      robustDescription: ~
-      simple: ~
-      simpleDescription: ~
-      transparent: ~
-      transparentDescription: ~
+      getInvolved: "Ikut berkontribusi"
+      joinDiscord: "Gabung ke Discord komunitas Windhawk"
+      discussWindhawk: "Diskusi Windhawk di GitHub Discussions"
+      discussMods: "Diskusi mod Windhawk di GitHub Discussions"
+      browseLinks: "Jelajahi untuk tautan berguna lainnya"
+      highlights: "Sorotan"
+      robust: "Tangguh"
+      robustDescription: "Stabilitas dan performa merupakan prioritas yang sangat tinggi untuk Windhawk. Windhawk dirancang untuk terus berjalan di latar belakang tanpa dampak yang terasa pada sistem."
+      simple: "Sederhana"
+      simpleDescription: "Tidak perlu ahli komputer untuk menggunakan Windhawk, bisa digunakan oleh semua orang. Mod canggih dapat diinstal hanya dengan beberapa klik, dan disesuaikan melalui opsi yang mudah digunakan."
+      transparent: "Transparan"
+      transparentDescription: "Mod yang ditawarkan Windhawk bukanlah kotak hitam. Setiap mod hadir dalam bentuk kode sumber, yang dapat ditinjau untuk memastikan bahwa mod tersebut melakukan persis seperti yang dijanjikan."
     modDetails:
-      getWindhawk: ~
-      openInWindhawk: ~
-      notInstalled: ~
+      getWindhawk: "Dapatkan Windhawk untuk menginstal mod ini"
+      openInWindhawk: "Buka di Windhawk"
+      notInstalled: "Sepertinya Windhawk belum terpasang. <0>Dapatkan Windhawk</0> untuk menginstal mod ini."
     links:
-      news: ~
-      windhawkNews: ~
-      windhawkChangelog: ~
-      community: ~
-      discord: ~
-      windhawkDiscussions: ~
-      modsDiscussions: ~
-      documentation: ~
-      creatingNewMod: ~
-      otherTopics: ~
-      feedback: ~
-      reportIssue: ~
-      contactRamenSoftware: ~
+      news: "Kabar"
+      windhawkNews: "Kabar Windhawk - Ramen Software"
+      windhawkChangelog: "Log perubahan Windhawk"
+      community: "Komunitas"
+      discord: "Discord"
+      windhawkDiscussions: "Windhawk - GitHub Discussions"
+      modsDiscussions: "Windhawk Mods - GitHub Discussions"
+      documentation: "Dokumentasi"
+      creatingNewMod: "Membuat Mod Baru"
+      otherTopics: "Topik Lainnya"
+      feedback: "Umpan balik"
+      reportIssue: "Laporkan masalah"
+      contactRamenSoftware: "Hubungi Ramen Software"
     download:
-      title: ~
-      newVersionAvailable: ~
-      whatsNew: ~
+      title: "Perbarui Windhawk"
+      newVersionAvailable: "Versi baru Windhawk tersedia"
+      whatsNew: "Apa yang baru"
     footer:
-      copyright: ~
+      copyright: "Hak cipta"
