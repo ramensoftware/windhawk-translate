@@ -406,7 +406,7 @@ app:
       installed: "نصب‌شده"
       new: "جدید"
     sourceFailed: "بارگذاری به‌روزرسانی این ماد ناموفق بود"
-    updateButton_one: "به‌روزرسانی یک ماد"
+    updateButton_one: "به‌روزرسانی {{count}} ماد"
     updateButton_other: "به‌روزرسانی {{count}} ماد"
     runningStatus: "در حال به‌روزرسانی ماد {{current}} از {{total}}"
     modStatus:
@@ -515,8 +515,8 @@ app:
       title: "زبان"
       description: "زبان نمایش دلخواه خود را برای Windhawk انتخاب کنید."
       contribute: "<0>مشارکت در ترجمه جدید</0>."
-      credits: "ترجمه فارسی توسط <0>مهدی اکبری</0>."
-      creditsLink: "mailto:your.email@example.com"
+      credits: "ترجمه فارسی توسط <0>دانیال شیرالی</0> و مهدی اکبری."
+      creditsLink: "mailto:danialshirali16@gmail.com"
     theme:
       title: "پوسته"
       description: "طرح رنگ روشن یا تیره را انتخاب کنید، یا از تنظیمات سیستم پیروی کنید."
