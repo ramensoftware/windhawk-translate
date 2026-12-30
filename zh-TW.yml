@@ -1,93 +1,93 @@
 setup:
-  ^SetupCaption: "$(^Name) v${VERSION_DISPLAY} 安裝"
-  ^UninstallCaption: "$(^Name) v${VERSION_DISPLAY} 移除"
-  SECTION_MAIN: "$(^NameDA)（必需）"
-  SECTION_STARTMENU: "開始選單捷徑"
+  ^SetupCaption: "$(^Name) v${VERSION_DISPLAY} 安裝程式"
+  ^UninstallCaption: "$(^Name) v${VERSION_DISPLAY} 解除安裝程式"
+  SECTION_MAIN: "$(^NameDA)（必選）"
+  SECTION_STARTMENU: "「開始」功能表捷徑"
   SECTION_DESKTOP: "桌面捷徑"
   SECTION_DEVTOOLS: "開發工具"
   INSTALLER_RUNNING: "$(^Name) 安裝程式已在執行中"
-  NON_EMPTY_FOLDER_ERROR: "$(^Name) 無法安裝在非空資料夾中"
+  NON_EMPTY_FOLDER_ERROR: "無法將 $(^Name) 安裝至非空資料夾"
   OPEN_PROGRAM: "開啟 $(^NameDA)(&O)"
   CLEANCONFIRM: "移除程式設定(&R)"
   INSTALLED_HEADER: "已安裝"
-  INSTALLED_TEXT: "選擇要執行的操作。"
-  INSTALLED_SAME: "$(^NameDA) v${VERSION_DISPLAY} 已經安裝。選擇要執行的操作。"
-  INSTALLED_OLD: "系統中已安裝舊版本的 $(^NameDA)。選擇要執行的操作。"
-  INSTALLED_NEW: "系統中已安裝較新的版本 $(^NameDA)！建議不要安裝舊版本。如果您確實要安裝此舊版本，最好先卸載目前的版本。選擇要執行的操作。"
+  INSTALLED_TEXT: "請選擇要執行的操作。"
+  INSTALLED_SAME: "已安裝 $(^NameDA) v${VERSION_DISPLAY}。請選擇要執行的操作。"
+  INSTALLED_OLD: "這部電腦已安裝舊版 $(^NameDA)。請選擇要執行的操作。"
+  INSTALLED_NEW: "這部電腦已安裝較新版本的 $(^NameDA)！不建議降級。如果確實要安裝這個舊版，建議先解除安裝目前的版本。請選擇要執行的操作。"
   REINSTALL: "重新安裝(&R)"
   UPDATE: "更新(&D)"
-  UNINSTALL: "移除安裝(&U)"
-  UNINSTALL_CURRENT: "移除目前版本(&U)"
-  NO_UNINSTALL: "不要移除安裝(&D)"
+  UNINSTALL: "解除安裝(&U)"
+  UNINSTALL_CURRENT: "解除安裝目前的版本(&U)"
+  NO_UNINSTALL: "不解除安裝(&D)"
   INSTTYPE_HEADER: "安裝類型"
-  INSTTYPE_TEXT: "選擇要執行的安裝類型。"
-  INSTTYPE_INTRO: "歡迎使用 $(^NameDA) 安裝精靈。請選擇所需的安裝類型以開始。"
-  INSTTYPE_STANDARD: "標準安裝（推薦）(&S)"
-  INSTTYPE_STANDARD_DESC: "為這台機器上的所有使用者安裝 $(^NameDA)。"
+  INSTTYPE_TEXT: "請選擇安裝類型。"
+  INSTTYPE_INTRO: "歡迎使用 $(^NameDA) 安裝精靈。請先選擇安裝類型。"
+  INSTTYPE_STANDARD: "標準安裝（建議）(&S)"
+  INSTTYPE_STANDARD_DESC: "為這部電腦的所有使用者安裝 $(^NameDA)。"
   INSTTYPE_PORTABLE: "可攜式安裝(&P)"
-  INSTTYPE_PORTABLE_DESC: "提取 $(^NameDA) 的可攜式版本。在可攜模式下，所有配置資料都存儲在應用程式資料夾中，且不會寫入登錄編輯程式。"
-  EXTRACTING_FILES: "正在提取檔案... %s"
+  INSTTYPE_PORTABLE_DESC: "解壓縮 $(^NameDA) 可攜版。在可攜模式下，所有組態資料都會儲存在應用程式資料夾中，不會將任何資訊寫入登錄檔。"
+  EXTRACTING_FILES: "正在解壓縮檔案… %s"
   INETC_DOWNLOADING: "正在下載 %s"
-  INETC_CONNECTING: "正在連接..."
+  INETC_CONNECTING: "正在連線…"
   INETC_SECOND: "秒"
   INETC_MINUTE: "分鐘"
   INETC_HOUR: "小時"
-  INETC_PROGRESS: "%dkB (%d%%) / %dkB @ %d.%01dkB/s"
-  INETC_REMAINING: "（剩餘 %d %s%s）"
+  INETC_PROGRESS: "已下載 %d kB (%d%%)，共 %d kB，速度 %d.%01d kB/s"
+  INETC_REMAINING: " （剩餘 %d %s%s）"
 tray:
   TRAY_OPEN: "開啟 Windhawk(&W)"
   TRAY_LOADED_MODS: "已載入的模組(&M)"
   TRAY_TOOLKIT: "工具箱(&T)"
-  TRAY_EXIT: "退出(&E)"
-  EXITDLG_TITLE: "退出 Windhawk"
-  EXITDLG_CONTENT: "Windhawk 將退出並卸載所有模組。Windhawk 將在下一次系統啟動時自動啟動，除非選擇下方的選項。"
-  EXITDLG_CHECKBOX_AUTOSTART: "不要在下次系統啟動時自動啟動"
-  EXITDLG_BUTTON_EXIT: "退出 Windhawk(&E)"
+  TRAY_EXIT: "結束(&X)"
+  EXITDLG_TITLE: "結束 Windhawk"
+  EXITDLG_CONTENT: "Windhawk 即將結束，所有模組都會從處理程序中卸載。若未勾選下方選項，Windhawk 會在下次開機時自動啟動。"
+  EXITDLG_CHECKBOX_AUTOSTART: "下次開機時不自動啟動"
+  EXITDLG_BUTTON_EXIT: "結束 Windhawk(&X)"
   EXITDLG_BUTTON_CANCEL: "取消"
-  NOTIFICATION_UPDATE_APP: "有新版本的 Windhawk 可供更新"
-  NOTIFICATION_UPDATE_APP_MOD: "有新版本的 Windhawk 可供更新，且有一個模組可以更新"
-  NOTIFICATION_UPDATE_APP_MODS: "有新版本的 Windhawk 可供更新，且有 %d 個模組可以更新"
-  NOTIFICATION_UPDATE_MOD: "有一個 Windhawk 模組可以更新"
-  NOTIFICATION_UPDATE_MODS: "有 %d 個 Windhawk 模組可以更新"
+  NOTIFICATION_UPDATE_APP: "Windhawk 有新版本"
+  NOTIFICATION_UPDATE_APP_MOD: "Windhawk 有新版本，另有 1 個模組可更新"
+  NOTIFICATION_UPDATE_APP_MODS: "Windhawk 有新版本，另有 %d 個模組可更新"
+  NOTIFICATION_UPDATE_MOD: "有 1 個 Windhawk 模組可更新"
+  NOTIFICATION_UPDATE_MODS: "有 %d 個 Windhawk 模組可更新"
   TASKDLG_TITLE_LOADED_MODS: "已載入的模組"
   TASKDLG_TITLE_TASKS_IN_PROGRESS: "正在進行的模組任務"
   TASKDLG_BUTTON_OPEN_APP: "開啟 Windhawk(&W)"
   TASKDLG_COLUMN_MOD: "模組"
-  TASKDLG_COLUMN_PROCESS: "程序"
+  TASKDLG_COLUMN_PROCESS: "處理程序"
   TASKDLG_COLUMN_PID: "PID"
   TASKDLG_COLUMN_STATUS: "狀態"
-  TASKDLG_STATUS_PENDING: "待處理中..."
-  TASKDLG_STATUS_LOADING: "正在載入..."
+  TASKDLG_STATUS_PENDING: "等候中…"
+  TASKDLG_STATUS_LOADING: "正在載入…"
   TASKDLG_STATUS_LOADED: "已載入"
-  TASKDLG_STATUS_UNLOADED: "已卸載"
-  TASKDLG_TASK_INITIALIZING: "正在初始化..."
-  TASKDLG_TASK_LOADING_SYMBOLS: "正在載入符號..."
-  TASKDLG_TASK_WAITING_FOR_SYMBOLS: "等待符號中..."
-  TASKDLG_TASK_UNINITIALIZING: "取消初始化中..."
+  TASKDLG_STATUS_UNLOADED: "未載入"
+  TASKDLG_TASK_INITIALIZING: "正在初始化…"
+  TASKDLG_TASK_LOADING_SYMBOLS: "正在載入符號…"
+  TASKDLG_TASK_WAITING_FOR_SYMBOLS: "正在等候符號…"
+  TASKDLG_TASK_UNINITIALIZING: "正在解除初始化…"
   TASKDLG_PROCESS_SUSPENDED: "（已暫停）"
   TOOLKITDLG_TITLE: "Windhawk 工具箱"
-  TOOLKITDLG_EXPLANATION_CRASH: "偵測到系統不穩定，這可能是由其中某個 Mod 導致的。結束 Windhawk 或者在安全模式下重新啟動可能有助於解決該問題。"
+  TOOLKITDLG_EXPLANATION_CRASH: "偵測到系統不穩定，可能是某個 Windhawk 模組所致。結束 Windhawk 或以安全模式重新啟動，可能有助於解決問題。"
   TOOLKITDLG_BUTTON_OPEN: "開啟 Windhawk(&O)"
   TOOLKITDLG_BUTTON_LOADED_MODS: "已載入的模組(&M)"
-  TOOLKITDLG_BUTTON_EXIT: "退出 Windhawk(&E)"
+  TOOLKITDLG_BUTTON_EXIT: "結束 Windhawk(&X)"
   TOOLKITDLG_BUTTON_SAFE_MODE: "安全模式(&S)"
   TOOLKITDLG_BUTTON_CLOSE: "關閉工具箱(&C)"
   SAFE_MODE_TITLE: "以安全模式重新啟動"
-  SAFE_MODE_TEXT: "Windhawk 將以所有程式碼注入功能關閉的狀態重新啟動。"
+  SAFE_MODE_TEXT: "Windhawk 將重新啟動，並停用所有程式碼注入功能。"
   SAFE_MODE_DETECTED_TITLE: "安全模式"
-  SAFE_MODE_DETECTED_TEXT: "Windows 正在安全模式下執行。您是否要在 Windhawk 中啟用安全模式？所有程式碼注入功能將被關閉。"
+  SAFE_MODE_DETECTED_TEXT: "Windows 正在安全模式下執行。是否也要為 Windhawk 啟用安全模式？這會停用所有程式碼注入功能。"
 app:
   general:
     status:
-      loading: "正在載入..."
+      loading: "正在載入…"
       loadingFailed: "載入失敗，請檢查您的網路連線"
       loadingFailedTitle: "載入失敗"
       loadingFailedSubtitle: "請檢查您的網路連線後再試一次"
       tryAgain: "重試"
-      updating: "正在更新..."
-      installing: "正在安裝..."
-      compiling: "正在編譯..."
-      canceling: ~
+      updating: "正在更新…"
+      installing: "正在安裝…"
+      compiling: "正在編譯…"
+      canceling: "正在取消…"
       loggingEnabled: "偵錯記錄已啟用"
     contextMenu:
       cut: "剪下"
@@ -102,23 +102,23 @@ app:
       download: "下載"
     modAuthor:
       title: "模組作者"
-      homepage: "主頁"
+      homepage: "首頁"
       github: "GitHub"
       twitter: "X (Twitter)"
   errors:
-    commandFailed: ~
+    commandFailed: "發生錯誤"
   appHeader:
     home: "首頁"
     explore: "探索"
     settings: "設定"
     about: "關於"
   logPane:
-    title: ~
-    clear: ~
-    wrapOn: ~
-    wrapOff: ~
-    autoScrollOn: ~
-    autoScrollOff: ~
+    title: "偵錯記錄"
+    clear: "清除輸出"
+    wrapOn: "開啟自動換行"
+    wrapOff: "關閉自動換行"
+    autoScrollOn: "開啟自動捲動"
+    autoScrollOff: "關閉自動捲動"
   mod:
     updateAvailable: "有可用更新"
     installed: "已安裝"
@@ -129,336 +129,336 @@ app:
     disable: "停用"
     enable: "啟用"
     edit: "編輯"
-    fork: "分支"
+    fork: "建立副本"
     remove: "移除"
-    removeConfirm: "您確定要移除此模組嗎？"
+    removeConfirm: "確定要移除此模組嗎？"
     removeConfirmOk: "移除模組"
     donate: "贊助"
     notCompiled: "模組需要編譯"
-    editedLocally: "模組已在本地編輯"
-    external: ~
+    editedLocally: "模組已在本機編輯過"
+    external: "外部模組未經審核。使用時需自行承擔風險。"
     noDescription: "（無描述）"
     users_other: "{{formattedCount}} 位使用者"
-    reviews_other: ~
+    reviews_other: "{{formattedCount}} 則評論"
     reviews:
-      label: ~
-      title: ~
-      none: ~
-      showMore: ~
-      loadFailed: ~
-      write: ~
-      reply: ~
-      collapse: ~
-      expand: ~
-      vote: ~
-      voted: ~
-      voteFailed: ~
-      undo: ~
-      undoFailed: ~
+      label: "評論"
+      title: "{{name}} 的評論"
+      none: "尚無評論"
+      showMore: "顯示更多"
+      loadFailed: "無法載入評論"
+      write: "撰寫評論"
+      reply: "回覆"
+      collapse: "收合 {{name}} 的評論"
+      expand: "展開 {{name}} 的評論"
+      vote: "有幫助"
+      voted: "您認為這則評論有幫助"
+      voteFailed: "無法記錄投票"
+      undo: "再按一下即可取消"
+      undoFailed: "無法取消投票"
       sort:
-        label: ~
-        top: ~
-        newest: ~
+        label: "排序方式"
+        top: "得票最多"
+        newest: "最新"
       form:
-        name: ~
-        email: ~
-        emailHint: ~
-        contentHint: ~
-        submit: ~
-        nameRequired: ~
-        nameTooLong: ~
-        emailInvalid: ~
+        name: "署名"
+        email: "電子郵件"
+        emailHint: "不會公開顯示"
+        contentHint: "支援 Markdown 格式"
+        submit: "發表"
+        nameRequired: "請輸入您的署名"
+        nameTooLong: "署名太長"
+        emailInvalid: "請輸入有效的電子郵件地址"
         review:
-          purpose: ~
-          content: ~
-          version: ~
-          posted: ~
-          failed: ~
-          contentRequired: ~
-          contentTooShort: ~
-          contentTooLong: ~
-          contentInvalid: ~
+          purpose: "分享您使用此模組的經驗，幫助他人決定是否安裝。發現程式錯誤或有功能建議？請改為<0>在 GitHub 上提出 Issue</0>。"
+          content: "評論"
+          version: "正在評論的版本：{{version}}"
+          posted: "感謝您的評論！審核通過後就會顯示"
+          failed: "無法發表評論"
+          contentRequired: "請輸入評論"
+          contentTooShort: "請補充細節，讓評論更有幫助。您也可以直接為模組評分，或為您認同的評論投票。"
+          contentTooLong: "評論太長"
+          contentInvalid: "評論含有無法發表的字元"
         reply:
-          content: ~
-          version: ~
-          posted: ~
-          failed: ~
-          contentRequired: ~
-          contentTooShort: ~
-          contentTooLong: ~
-          contentInvalid: ~
-    notRated: "此 Mod 暫無評分"
-    loggingEnabledInAdvancedTab: "已在 Mod 的進階分頁中啟用偵錯記錄"
-    sourceHashMismatch: ~
+          content: "回覆"
+          version: "回覆會附上目前安裝的版本號：{{version}}"
+          posted: "感謝您的回覆！審核通過後就會顯示"
+          failed: "無法發表回覆"
+          contentRequired: "請輸入回覆"
+          contentTooShort: "請補充細節，讓回覆更有幫助。如果您認同這則評論，也可以直接為它投票。"
+          contentTooLong: "回覆太長"
+          contentInvalid: "回覆含有無法發表的字元"
+    notRated: "此模組尚無評分"
+    loggingEnabledInAdvancedTab: "已在此模組的「進階」分頁中啟用偵錯記錄"
+    sourceHashMismatch: "下載的程式碼與此模組所列的版本不符。作者可能已更新或移除該版本。"
     nuked:
-      badge: ~
-      title: ~
-      versionUnavailable: ~
-      restoredByUpdate: ~
-      staysDisabled: ~
+      badge: "已由模組庫停用"
+      title: "已由 Windhawk 模組庫停用"
+      versionUnavailable: "此版本的模組已停用，無法檢視。"
+      restoredByUpdate: "更新至最新版本即可恢復使用此模組。"
+      staysDisabled: "問題解決後才能啟用此模組。"
   modDetails:
     header:
       installedVersion: "已安裝版本"
       latestVersion: "最新版本"
-      loading: "正在載入..."
+      loading: "正在載入…"
       loadingFailed: "載入失敗"
       otherVersions: "其他版本"
-      selectedVersion: "已選：{{version}}"
+      selectedVersion: "已選取：{{version}}"
       modId: "模組識別碼"
       modVersion: "模組版本"
-      lastUpdated: "最後更新"
+      lastUpdated: "上次更新"
       processes:
-        all: "所有程序"
-        allBut: "除了 {{list}} 之外的所有程序"
-        except: "{{included}} 除了 {{excluded}}"
+        all: "所有處理程序"
+        allBut: "除 {{list}} 外的所有處理程序"
+        except: "{{included}}（不含 {{excluded}}）"
         tooltip:
-          targets: "目標程序"
-          excluded: "排除"
-          customListsNote: "已在「進階」分頁中為此 Mod 定義了自訂處理程序包含/排除清單"
-          patternsMatchCriticalSystemProcessesNote: "包含清單模式將應用於此 Mod 的關鍵系統處理程序（在「進階」分頁中設定）"
+          targets: "目標處理程序"
+          excluded: "排除項目"
+          customListsNote: "已為此模組自訂處理程序包含清單或排除清單（在「進階」分頁中設定）"
+          patternsMatchCriticalSystemProcessesNote: "此模組也會使用包含清單中的萬用字元比對關鍵系統處理程序（在「進階」分頁中設定）"
     userConfig:
-      label: ~
-      tooltip: ~
-      unknownUserName: ~
+      label: "使用者組態"
+      tooltip: "此處顯示的模組設定和組態僅適用於目前的使用者：{{userName}}"
+      unknownUserName: "（未知）"
     version:
-      title: ~
-      preRelease: "預覽版"
+      title: "選擇版本"
+      preRelease: "發行前版本"
       select: "選擇"
     updates:
-      disableForVersion: ~
-      disableAll: ~
-      allow: ~
+      disableForVersion: "略過版本 {{version}}"
+      disableAll: "不再主動提供更新"
+      allow: "允許更新"
     details:
       title: "詳細資訊"
-      noData: "模組詳細資訊缺失。"
+      noData: "缺少模組的詳細資訊。"
     modLink:
-      openInBrowser: ~
-      copyLink: ~
-      copied: ~
-      share: ~
-      linkCopied: ~
+      openInBrowser: "在瀏覽器中開啟"
+      copyLink: "複製連結"
+      copied: "已複製"
+      share: "分享"
+      linkCopied: "連結已複製"
     settings:
       title: "設定"
       noData: "沒有可用的模組設定。"
-      saveButton: "保存設定"
+      saveButton: "儲存設定"
       sampleValue: "範例值"
-      pickColor: ~
-      browseFile: ~
-      browseFolder: ~
-      colorExpected: ~
-      pathExpected: ~
-      integerExpected: ~
-      numberExpected: ~
-      numberExpectedBetween: ~
-      numberExpectedAtLeast: ~
-      numberExpectedAtMost: ~
-      hotkeyEmpty: ~
-      hotkeyNotSet: ~
-      hotkeyPressKey: ~
-      hotkeyClear: ~
-      hotkeyEdit: ~
-      hotkeyKey: ~
-      hotkeyStoredAs: ~
-      hotkeyNotRecorded: ~
-      hotkeyCaptureUnavailable: ~
+      pickColor: "選取色彩"
+      browseFile: "選取檔案"
+      browseFolder: "選取資料夾"
+      colorExpected: "請依 {{layout}} 格式輸入色彩值，或留空"
+      pathExpected: "請輸入絕對路徑，或留空"
+      integerExpected: "請輸入 {{min}} 到 {{max}} 之間的整數"
+      numberExpected: "請輸入數值"
+      numberExpectedBetween: "請輸入 {{min}} 到 {{max}} 之間的數值"
+      numberExpectedAtLeast: "請輸入大於或等於 {{min}} 的數值"
+      numberExpectedAtMost: "請輸入小於或等於 {{max}} 的數值"
+      hotkeyEmpty: "按一下以設定快速鍵"
+      hotkeyNotSet: "未設定"
+      hotkeyPressKey: "請按下快速鍵…"
+      hotkeyClear: "清除"
+      hotkeyEdit: "編輯快速鍵"
+      hotkeyKey: "按鍵"
+      hotkeyStoredAs: "儲存為"
+      hotkeyNotRecorded: "無法將目前的值辨識為快速鍵"
+      hotkeyCaptureUnavailable: "無法錄製快速鍵，請手動設定。"
       arrayItemAdd: "新增項目"
-      arrayItemMoveUp: ~
-      arrayItemMoveDown: ~
+      arrayItemMoveUp: "將項目上移"
+      arrayItemMoveDown: "將項目下移"
       arrayItemRemove: "移除項目"
-      arrayItemCollapse: ~
-      arrayItemExpand: ~
-      arrayItemNumber: ~
-      arrayItemsRemoveAll: ~
-      arrayItemsRemoveAllConfirm: ~
-      nonDefault: ~
-      unsaved: ~
-      nonDefaultUnsaved: ~
-      descriptionOf: ~
-      resetToDefault: ~
-      resetToDefaultValue: ~
-      resetToDefaultOf: ~
-      resetToDefaultValueOf: ~
-      resetAll: ~
-      resetAllConfirm: ~
+      arrayItemCollapse: "收合第 {{number}} 項"
+      arrayItemExpand: "展開第 {{number}} 項"
+      arrayItemNumber: "第 {{number}} 項"
+      arrayItemsRemoveAll: "移除所有項目"
+      arrayItemsRemoveAllConfirm: "確定要移除這項設定中的所有項目嗎？"
+      nonDefault: "非預設值"
+      unsaved: "未儲存"
+      nonDefaultUnsaved: "非預設值，未儲存"
+      descriptionOf: "{{name}} 的說明"
+      resetToDefault: "還原為預設值"
+      resetToDefaultValue: "還原為預設值：{{value}}"
+      resetToDefaultOf: "將 {{name}} 還原為預設值"
+      resetToDefaultValueOf: "將 {{name}} 還原為預設值：{{value}}"
+      resetAll: "全部還原為預設值"
+      resetAllConfirm: "確定要將所有設定還原為模組的預設值嗎？"
       yamlMode: "文字模式"
       uiMode: "視覺化模式"
       yamlInvalid: "無效的 YAML 格式"
       yamlParseError: "YAML 解析錯誤：{{error}}"
-      yamlInvalidKey: "YAML 中的鍵無效：'{{key}}' 不是有效的設定項"
-      yamlTypeMismatch: "'{{key}}' 類型不符：預期 {{expected}}，但得到 {{actual}}"
-      yamlExpectedBoolean: ~
-      yamlExpectedInt32: ~
-      yamlExpectedIntegerBetween: ~
-      yamlExpectedIntegerAtLeast: ~
-      yamlExpectedIntegerAtMost: ~
-      yamlExpectedNumberBetween: ~
-      yamlExpectedNumberAtLeast: ~
-      yamlExpectedNumberAtMost: ~
-      yamlExpectedColor: ~
-      yamlExpectedPath: ~
+      yamlInvalidKey: "YAML 鍵名無效：「{{key}}」不是有效的設定項目"
+      yamlTypeMismatch: "「{{key}}」的型別不符：預期為 {{expected}}，實際為 {{actual}}"
+      yamlExpectedBoolean: "{{val1}}、{{val2}}、{{val3}} 或 {{val4}}"
+      yamlExpectedInt32: "32 位元整數"
+      yamlExpectedIntegerBetween: "{{min}} 到 {{max}} 之間的整數"
+      yamlExpectedIntegerAtLeast: "大於或等於 {{min}} 的整數"
+      yamlExpectedIntegerAtMost: "小於或等於 {{max}} 的整數"
+      yamlExpectedNumberBetween: "{{min}} 到 {{max}} 之間的數值"
+      yamlExpectedNumberAtLeast: "大於或等於 {{min}} 的數值"
+      yamlExpectedNumberAtMost: "小於或等於 {{max}} 的數值"
+      yamlExpectedColor: "空字串或 {{layout}} 格式的色彩值"
+      yamlExpectedPath: "空字串或絕對路徑"
       unsavedChangesTitle: "未儲存的設定"
-      unsavedChangesMessage: "您有未儲存的設定變更。確定要放棄它們嗎？"
-      unsavedChangesLeave: "放棄變更"
+      unsavedChangesMessage: "設定變更尚未儲存。確定要捨棄這些變更嗎？"
+      unsavedChangesLeave: "捨棄變更"
       unsavedChangesStay: "繼續編輯"
-      readOnlyPreview: "正在預覽模組設定，請安裝模組以進行配置。"
-      compactView: ~
-      wordWrap: ~
-      expand: ~
-      collapse: ~
-      expandSetting: ~
-      collapseSetting: ~
-      foldedItems_other: ~
-      foldedSettings_other: ~
+      readOnlyPreview: "此處僅供預覽模組設定。安裝模組後即可調整設定。"
+      compactView: "精簡檢視"
+      wordWrap: "自動換行"
+      expand: "展開"
+      collapse: "收合"
+      expandSetting: "展開 {{name}}"
+      collapseSetting: "收合 {{name}}"
+      foldedItems_other: "{{count}} 個項目"
+      foldedSettings_other: "{{count}} 項設定"
     code:
       title: "原始碼"
-      noData: "模組原始碼缺失。"
-      collapseExtra: "折疊 Readme 和設定"
-      copy: ~
-      copied: ~
+      noData: "缺少模組原始碼。"
+      collapseExtra: "收合 README 和設定"
+      copy: "複製原始碼"
+      copied: "已複製"
       editor:
-        find: ~
-        next: ~
-        previous: ~
-        matchCase: ~
-        regexp: ~
-        byWord: ~
-        close: ~
-        currentMatch: ~
-        onLine: ~
-        goToLine: ~
-        go: ~
-        controlCharacter: ~
+        find: "尋找"
+        next: "下一處"
+        previous: "上一處"
+        matchCase: "區分大小寫"
+        regexp: "正規表示式"
+        byWord: "全字相符"
+        close: "關閉"
+        currentMatch: "目前的相符項目"
+        onLine: "所在行"
+        goToLine: "移至指定行"
+        go: "前往"
+        controlCharacter: "控制字元"
     changelog:
-      title: "更新日誌"
-      loadingFailed: "加載更新日誌失敗。<0>點擊這裡</0> 在 GitHub 上查看。"
-      olderEntries: ~
+      title: "更新記錄"
+      loadingFailed: "無法載入更新記錄。<0>按一下這裡</0>在 GitHub 上檢視。"
+      olderEntries: "較早的更新記錄"
     advanced:
       title: "進階"
       debugLogging:
-        title: "除錯日誌"
-        description: "對於解決模組問題可能很有幫助。"
-        none: "無"
-        modLogs: "模組日誌"
-        detailedLogs: "詳細除錯日誌"
-        showLogButton: "顯示日誌輸出"
+        title: "偵錯記錄"
+        description: "可協助排解模組問題。"
+        none: "不記錄"
+        modLogs: "模組記錄"
+        detailedLogs: "詳細偵錯記錄"
+        showLogButton: "顯示記錄輸出"
       modSettings:
         title: "模組設定"
         description: "輕鬆匯出或分享您的模組設定。"
         loadButton: "載入"
-        loadFormattedButton: "載入格式化資料"
+        loadFormattedButton: "載入（含格式）"
         invalidData: "無效的 JSON 資料"
       customList:
-        titleInclusion: "自訂程序包含清單"
-        descriptionInclusion: "模組將目標鎖定的額外可執行檔名稱或路徑的自訂清單。此清單會添加到模組作者定義的包含清單中，以決定要鎖定的程序。對於每個程序，如果可執行檔路徑符合其中一個包含項目且不符合任何排除項目，則會載入模組。"
-        titleExclusion: "自訂程序排除清單"
-        descriptionExclusion: "模組將排除的額外可執行檔名稱或路徑的自訂清單。此清單會添加到模組作者定義的排除清單中，以決定要鎖定的程序。對於每個程序，如果可執行檔路徑符合其中一個包含項目且不符合任何排除項目，則會載入模組。"
-        processListPlaceholder: "程序名稱或路徑，每行一個，例如："
-        invalidCharactersWarning: "處理程序清單包含無效字元，這些字元將會被去除：{{invalidCharacters}}"
+        titleInclusion: "自訂處理程序包含清單"
+        descriptionInclusion: "在此指定模組還要套用到哪些程式，可輸入執行檔名稱或路徑。這些項目會加入模組作者定義的包含清單。只有當處理程序的執行檔路徑符合至少一個包含項目，且不符合任何排除項目時，才會將模組載入該處理程序。"
+        titleExclusion: "自訂處理程序排除清單"
+        descriptionExclusion: "在此指定模組還要排除哪些程式，可輸入執行檔名稱或路徑。這些項目會加入模組作者定義的排除清單。只有當處理程序的執行檔路徑符合至少一個包含項目，且不符合任何排除項目時，才會將模組載入該處理程序。"
+        processListPlaceholder: "請每行輸入一個處理程序名稱或路徑，例如："
+        invalidCharactersWarning: "處理程序清單中包含下列無效字元，將自動移除：{{invalidCharacters}}"
       includeExcludeCustomOnly:
-        title: "忽略模組的包含/排除清單"
-        description: "忽略模組的程序包含/排除清單，僅使用上面的自訂清單。"
+        title: "忽略模組內建的包含與排除清單"
+        description: "忽略模組內建的處理程序包含與排除清單，只使用上方的自訂清單。"
       patternsMatchCriticalSystemProcesses:
-        title: "考慮針對關鍵系統處理程序的包含清單模式"
-        description: "預設情況下，Windhawk 僅在關鍵系統處理程序被包含時才會載入 Mod，例如像 <0>critical.exe</0> 這樣的形式，而不是 <0>*</0> 或者 <0>*.exe</0> 這樣的形式。如需了解有關關鍵系統處理程序的更多詳細資訊，請參閱 <1>文件</1>。"
+        title: "允許使用包含清單中的萬用字元比對關鍵系統處理程序"
+        description: "依預設，只有在包含清單中直接指定關鍵系統處理程序且不使用萬用字元時，Windhawk 才會在該處理程序中載入模組。例如，應寫成 <0>critical.exe</0>，而不能只寫 <0>*</0> 或 <0>*.exe</0>。關鍵系統處理程序的詳細資訊請參閱<1>說明文件</1>。"
       userScope:
-        title: ~
-        description: ~
-        currentUser: ~
-        confirmTitle: ~
-        confirmDescription: ~
-        confirmDescriptionOthers: ~
-        confirmOk: ~
-        delete: ~
-        deleteConfirm: ~
-        deleteConfirmOk: ~
+        title: "為目前使用者啟用獨立組態"
+        description: "開啟後，可為目前的 Windows 使用者單獨調整模組設定、啟用狀態及此分頁上的其他選項，不影響其他使用者。"
+        currentUser: "目前的使用者：{{userName}}"
+        confirmTitle: "要為目前使用者啟用獨立組態嗎？"
+        confirmDescription: "模組的設定、啟用狀態及此分頁上的其他選項僅適用於目前的 Windows 使用者。Windhawk 會複製全域組態作為初始組態。"
+        confirmDescriptionOthers: "其他使用者會繼續使用全域組態。啟用此選項期間，全域組態的變更不會影響目前的使用者。Windhawk 會在目前使用者正在執行的程式中重新載入此模組。"
+        confirmOk: "使用獨立組態"
+        delete: "刪除目前使用者的組態"
+        deleteConfirm: "確定要刪除目前使用者在此模組中的組態嗎？這份組態中的設定和選項將會遺失，之後將使用全域組態。"
+        deleteConfirmOk: "刪除組態"
     changes:
-      title: "最新版本變更"
+      title: "原始碼差異"
       noData: "已安裝的版本與所選版本相同。"
-      splitView: "分割視窗"
-      oldSource: ~
-      newSource: ~
-      expandLines_other: "展開 {{count}} 條隱藏的行"
+      splitView: "並排檢視"
+      oldSource: "已安裝版本的原始碼"
+      newSource: "所選版本的原始碼"
+      expandLines_other: "展開隱藏的 {{count}} 行"
     external:
-      unlisted: ~
-      viewSubmission: ~
-      switchToCatalog: ~
-      switchTitle: ~
-      switchNote: ~
-      switchOk: ~
-      replaceCatalog: ~
-      replaceCatalogNote: ~
-      replaceExternal: ~
-      replaceExternalNote: ~
+      unlisted: "此模組已不在外部模組清單中。它仍會執行，但不再提供更新。"
+      viewSubmission: "在 GitHub 上檢視提交內容"
+      switchToCatalog: "切換至模組庫版本"
+      switchTitle: "將 {{mod}} 切換至模組庫版本"
+      switchNote: "Windhawk 模組庫現已收錄此模組。模組庫版本會取代外部版本，並保留模組設定。"
+      switchOk: "切換"
+      replaceCatalog: "取代模組庫版本"
+      replaceCatalogNote: "外部版本會取代目前安裝的模組庫版本，並保留模組原有的設定。"
+      replaceExternal: "取代外部版本"
+      replaceExternalNote: "模組庫版本會取代目前安裝的外部版本，並保留模組原有的設定。"
   modUpdates:
     bar:
-      message_other: ~
-      openButton: ~
-    title: ~
-    selectAll: ~
+      message_other: "有 {{count}} 個模組可更新"
+      openButton: "檢視更新"
+    title: "更新模組"
+    selectAll: "全選"
     columns:
-      mod: ~
-      installed: ~
-      new: ~
-    sourceFailed: ~
-    updateButton_other: ~
-    runningStatus: ~
+      mod: "模組"
+      installed: "已安裝版本"
+      new: "新版本"
+    sourceFailed: "無法載入此模組的更新"
+    updateButton_other: "更新 {{count}} 個模組"
+    runningStatus: "正在更新第 {{current}} 個模組，共 {{total}} 個"
     modStatus:
-      updated: ~
-      failed: ~
-      aborted: ~
-    doneTitle: ~
-    doneWithFailuresTitle: ~
-    doneSubtitle: ~
-    abortedTitle: ~
-    abortedSubtitle: ~
-    failedTitle: ~
-    failedSubtitle: ~
+      updated: "已更新"
+      failed: "失敗"
+      aborted: "未更新"
+    doneTitle: "更新完成"
+    doneWithFailuresTitle: "更新已結束，但發生問題"
+    doneSubtitle: "已更新 {{updated}} 個，失敗 {{failed}} 個。"
+    abortedTitle: "更新已取消"
+    abortedSubtitle: "取消更新時已處理 {{done}} 個模組，共 {{total}} 個。其餘模組維持原狀。"
+    failedTitle: "更新失敗"
+    failedSubtitle: "無法完成更新。本機尚未安裝編譯模組所需的開發工具。請安裝開發工具後重新執行更新。"
   modSelection:
-    selected_other: ~
-    selectMod: ~
-    selectAll: ~
-    clear: ~
-    enableCount_other: ~
-    disableCount_other: ~
-    removeCount_other: ~
-    nothingToEnable: ~
-    nothingToDisable: ~
-    removeConfirm_other: ~
-    removeConfirmOk: ~
+    selected_other: "已選取 {{count}} 個模組"
+    selectMod: "選取 {{name}}"
+    selectAll: "全選"
+    clear: "取消選取"
+    enableCount_other: "啟用 {{count}} 個模組"
+    disableCount_other: "停用 {{count}} 個模組"
+    removeCount_other: "移除 {{count}} 個模組"
+    nothingToEnable: "所選模組均無法啟用"
+    nothingToDisable: "所選模組均無法停用"
+    removeConfirm_other: "確定要移除 {{count}} 個模組嗎？"
+    removeConfirmOk: "移除模組"
   modGroups:
-    moveToGroup: ~
-    moveTitle_other: ~
-    moveOk: ~
-    noGroup: ~
-    newGroup: ~
-    groupName: ~
-    nameTaken: ~
-    selectGroup: ~
-    expandGroup: ~
-    collapseGroup: ~
-    groupActions: ~
-    modCount_other: ~
-    empty: ~
-    moveUp: ~
-    moveDown: ~
-    rename: ~
-    renameTitle: ~
-    renameOk: ~
-    delete: ~
-    deleteConfirm_other: ~
-    deleteConfirmEmpty: ~
-    deleteOk: ~
+    moveToGroup: "移至群組"
+    moveTitle_other: "將 {{count}} 個模組移至群組"
+    moveOk: "移動"
+    noGroup: "未分組"
+    newGroup: "新增群組"
+    groupName: "群組名稱"
+    nameTaken: "已有同名的群組"
+    selectGroup: "選取 {{name}}"
+    expandGroup: "展開 {{name}}"
+    collapseGroup: "收合 {{name}}"
+    groupActions: "群組「{{name}}」的操作"
+    modCount_other: "{{count}} 個模組"
+    empty: "這個群組沒有模組"
+    moveUp: "將群組上移"
+    moveDown: "將群組下移"
+    rename: "重新命名群組"
+    renameTitle: "重新命名群組"
+    renameOk: "重新命名"
+    delete: "刪除群組"
+    deleteConfirm_other: "要刪除此群組嗎？其中的 {{count}} 個模組將恢復為未分組狀態。"
+    deleteConfirmEmpty: "要刪除此群組嗎？"
+    deleteOk: "刪除群組"
   modSearch:
-    placeholder: "搜尋模組..."
-    placeholderWithHint: "搜尋模組... 按 / 鍵聚焦"
-    autoFocus: ~
+    placeholder: "搜尋模組…"
+    placeholderWithHint: "搜尋模組…（按「/」鍵移至搜尋方塊）"
+    autoFocus: "搜尋方塊自動取得焦點"
     noResults: "沒有模組符合目前的篩選條件"
   home:
     browse: "瀏覽模組"
     filter:
-      enabled: "已啟用的 Mods"
-      disabled: "已停用的 Mods"
-      updateAvailable: "有可用更新的 Mods"
+      enabled: "已啟用的模組"
+      disabled: "已停用的模組"
+      updateAvailable: "可更新的模組"
       clearFilters: "清除篩選"
     installedMods:
       title: "已安裝的模組"
@@ -475,11 +475,11 @@ app:
       explore: "探索其他模組"
   explore:
     search:
-      popularAndTopRated: "熱門與高評價"
-      trending: ~
+      popularAndTopRated: "熱門高分"
+      trending: "近期熱門"
       popular: "熱門"
-      topRated: "高評價"
-      newest: "最新"
+      topRated: "評分最高"
+      newest: "最新發布"
       lastUpdated: "最近更新"
       alphabeticalOrder: "字母順序"
     filter:
@@ -487,220 +487,221 @@ app:
       installed: "已安裝"
       notInstalled: "未安裝"
       source:
-        title: ~
-        catalog: ~
-        external: ~
-      author: "Mods 作者"
+        title: "來源"
+        catalog: "模組庫"
+        external: "外部模組"
+      author: "模組作者"
       process: "目標處理程序"
-      showMore: "顯示更多..."
+      showMore: "顯示更多…"
       clearFilters: "清除篩選"
-    externalCatalogError: ~
+    externalCatalogError: "無法載入外部模組。目前只顯示模組庫已收錄的模組。"
   settings:
     language:
       title: "語言"
       description: "選擇您偏好的 Windhawk 顯示語言。"
-      contribute: "<0>貢獻新的翻譯</0>。"
-      credits: "正體中文翻譯由 <0>abc0922001 和 Kevin Wang</0> 提供。"
+      contribute: "<0>參與翻譯</0>。"
+      credits: "正體中文翻譯由 <0>abc0922001、Kevin Wang</0> 和 <1>Huaye Zhao</1> 提供。"
       creditsLink: "mailto:abc0922001@hotmail.com,wmk153024@gmail.com"
+      creditsLink1: "https://github.com/Zhy54"
     theme:
-      title: ~
-      description: ~
-      dark: ~
-      light: ~
-      system: ~
+      title: "佈景主題"
+      description: "選擇淺色或深色佈景主題，或依照系統設定。"
+      dark: "深色"
+      light: "淺色"
+      system: "依照系統設定"
     updates:
       title: "檢查更新"
-      description: "定期檢查 Windhawk 及已安裝模組的新版本。"
+      description: "自動檢查 Windhawk 和已安裝模組的更新，發現新版本時發出通知。"
     runAtStartup:
-      title: ~
-      description: ~
-      replaceTitle: ~
-      replaceDescription: ~
-      replaceQuestion: ~
-      replaceOk: ~
+      title: "登入時啟動"
+      description: "登入 Windows 時在背景啟動 Windhawk。可攜版的其他設定都儲存在 Windhawk 資料夾中。這項設定例外，會在 Windows 的「啟動」資料夾中建立捷徑。"
+      replaceTitle: "要取代啟動捷徑嗎？"
+      replaceDescription: "Windows 的「啟動」資料夾中已有 Windhawk 捷徑，但指向另一個檔案。"
+      replaceQuestion: "要取代這個捷徑，改為啟動目前使用的 Windhawk 嗎？"
+      replaceOk: "取代"
     devMode:
       title: "開發者模式"
-      description: "顯示開發者操作，例如新建和修改模組。"
+      description: "開啟後，介面上會顯示供開發者使用的操作，例如建立及編輯模組。"
     showExternalMods:
-      title: ~
-      description: ~
-      warningTitle: ~
-      warningNotReviewed: ~
-      warningRisk: ~
-      warningResponsibility: ~
-      warningOk: ~
+      title: "顯示外部模組（實驗性）"
+      description: "在模組清單中顯示已提交、正在等待審核的模組。"
+      warningTitle: "要顯示尚未經過審核的模組嗎？"
+      warningNotReviewed: "外部模組已提交至 Windhawk，正在等待審核。其程式碼尚無人審核。"
+      warningRisk: "模組會以您的權限在其他程式中執行。這些程式能做的事，模組都能做。"
+      warningResponsibility: "您必須為自己安裝的每個外部模組負責。除非您信任作者，願意讓對方的程式碼在您的電腦上執行，否則請勿安裝。"
+      warningOk: "顯示外部模組"
     advancedSettings: "進階設定"
     hideTrayIcon:
       title: "隱藏系統匣圖示"
-      description: "您將需要禁用此選項才能退出 Windhawk。"
+      description: "若要從系統匣結束 Windhawk，請先停用此選項。"
     alwaysCompileModsLocally:
-      title: "始終在本地編譯 Mod"
-      description: "預設情況下，Windhawk 會在可用時從 Windhawk 伺服器下載預編譯的 Mod 二進位檔案。啟用此選項以始終在本地編譯 Mod。"
+      title: "一律在本機編譯模組"
+      description: "如果 Windhawk 伺服器上有預先編譯好的模組二進位檔，Windhawk 預設會下載這些檔案。啟用此選項後，所有模組都會改在本機編譯。"
     requireElevation:
-      title: "需要系統管理員操作來執行 Windhawk"
-      description: "Windhawk 需要系統管理員權限，但對於一般使用者，每次都提示使用者帳戶控制（UAC）或許很影響您的正常使用，所以 Windhawk 繞過了它。啟用此選項需要使用者帳戶控制（UAC）來執行 Windhawk。"
+      title: "執行 Windhawk 時透過 UAC 要求提升權限"
+      description: "Windhawk 需要系統管理員權限才能執行。在單一使用者的電腦上，每次啟動都顯示「使用者帳戶控制」（UAC）提示可能會造成困擾，因此 Windhawk 預設會略過該提示。啟用此選項後，執行 Windhawk 時必須透過 UAC 提升權限。"
     dontAutoShowToolkit:
-      title: "不要自動顯示工具箱對話框"
-      description: "預設情況下，當 Windhawk 檢測到由於系統不穩定或其他原因導致無法訪問任務欄時，會自動顯示工具箱對話框。工具箱對話框允許退出 Windhawk、切換到安全模式以及進行其他操作。工具箱對話框也可以通過 Ctrl+Win+W 鍵盤快捷鍵顯示。"
+      title: "不要自動顯示工具箱"
+      description: "依預設，若 Windhawk 偵測到工作列因系統不穩定或其他原因而無法使用，就會自動顯示工具箱。工具箱可用於結束 Windhawk、切換至安全模式等。也可按 Ctrl+Win+W 開啟工具箱。"
     disableToolkitHotkey:
-      title: ~
-      description: ~
+      title: "停用工具箱快速鍵"
+      description: "預設可按 Ctrl+Win+W 開啟工具箱。啟用此選項後，將不再註冊這組快速鍵，可避免與其他程式的快速鍵衝突。"
     modInitDialogDelay:
-      title: "模組初始化對話框延遲"
-      description: "等待顯示模組初始化進度對話框的毫秒數。"
+      title: "模組初始化視窗顯示延遲"
+      description: "從模組開始初始化到顯示進度視窗的等候時間，單位為毫秒。"
     moreAdvancedSettings:
       title: "更多進階設定"
-      restartNotice: "Windhawk 將重新啟動以應用設定。"
-      saveButton: "保存並重新啟動 Windhawk"
-      unsavedChangesTitle: ~
-      unsavedChangesMessage: ~
-      unsavedChangesLeave: ~
-      unsavedChangesStay: ~
+      restartNotice: "Windhawk 將重新啟動以套用設定。"
+      saveButton: "儲存並重新啟動 Windhawk"
+      unsavedChangesTitle: "未儲存的設定"
+      unsavedChangesMessage: "進階設定中有未儲存的變更。確定要捨棄這些變更嗎？"
+      unsavedChangesLeave: "捨棄變更"
+      unsavedChangesStay: "繼續編輯"
     loggingVerbosity:
-      appLoggingTitle: "Windhawk 日誌詳細程度"
-      engineLoggingTitle: "Windhawk 引擎日誌詳細程度"
-      description: "可以使用 DebugView 等工具查看日誌。"
-      none: "無"
-      error: "錯誤"
+      appLoggingTitle: "Windhawk 記錄的詳細程度"
+      engineLoggingTitle: "Windhawk 引擎記錄的詳細程度"
+      description: "可使用 DebugView 等工具檢視記錄。"
+      none: "不記錄"
+      error: "僅錯誤"
       verbose: "詳細"
     processList:
-      titleExclusion: "排除程序清單"
-      descriptionExclusion: "不希望 Windhawk 注入的程序名稱或路徑清單。當 Windhawk 與特定程式不相容時，可以派上用場。請注意，將程序添加到此清單不僅會阻止 Windhawk 自訂它，還會阻止 Windhawk 攔截該程序建立的子程序。這將導致 Windhawk 在這種情況下稍後載入模組。"
-      descriptionExclusionWiki: "如需了解有關排除處理程序以及內建處理程序排除清單的更多詳細資訊，請參閱 <0>相關文件</0>。"
+      titleExclusion: "處理程序排除清單"
+      descriptionExclusion: "若 Windhawk 與某個程式不相容，可在此輸入處理程序名稱或路徑。Windhawk 不會將程式碼注入清單中的處理程序，模組也就無法在其中生效。此外，Windhawk 無法攔截這些處理程序建立的子處理程序，因此在子處理程序中載入模組時會稍有延遲。"
+      descriptionExclusionWiki: "如需排除處理程序及內建處理程序排除清單的詳細資訊，請參閱<0>說明文件</0>。"
       excludeCriticalProcesses: "排除關鍵系統處理程序"
       excludeIncompatiblePrograms: "排除已知不相容的程式"
       excludeGames: "排除知名遊戲"
-      titleInclusion: "包含程序清單"
-      descriptionInclusion: "即使程序在排除清單中，Windhawk 也會注入的程序名稱或路徑清單。"
-      inclusionWithoutExclusionNotice: "沒有空的程序排除清單時，程序包含清單無效。"
-      inclusionWithoutTotalExclusionNotice: "如果您想要排除所有程序，除了這些程序，可以在程序排除清單中設定 \"*\"。"
-      processListPlaceholder: "程序名稱或路徑，每行一個，例如："
-      invalidCharactersWarning: "處理程序清單中包含無效字元，這些無效字元將會被去除：{{invalidCharacters}}"
+      titleInclusion: "處理程序包含清單"
+      descriptionInclusion: "在此輸入處理程序名稱或路徑。即使這些處理程序也在排除清單中，Windhawk 仍會將程式碼注入其中。"
+      inclusionWithoutExclusionNotice: "如果處理程序排除清單是空的，包含清單就不會生效。"
+      inclusionWithoutTotalExclusionNotice: "若要排除其餘所有處理程序，可在處理程序排除清單中輸入 \"*\"。"
+      processListPlaceholder: "請每行輸入一個處理程序名稱或路徑，例如："
+      invalidCharactersWarning: "處理程序清單中包含下列無效字元，將自動移除：{{invalidCharacters}}"
     userData:
-      title: ~
-      description: ~
-      exportAction: ~
-      importAction: ~
-      appSettings: ~
-      notInArchive: ~
-      mods: ~
-      settings: ~
-      config: ~
-      applyToAll: ~
-      noMods: ~
-      local: ~
-      external: ~
-      alreadyInstalled: ~
+      title: "備份與還原"
+      description: "將 Windhawk 的應用程式設定、模組及各模組的設定和組態備份到檔案，或從檔案還原。"
+      exportAction: "匯出…"
+      importAction: "匯入…"
+      appSettings: "應用程式設定"
+      notInArchive: "備份檔中不含此項"
+      mods: "模組"
+      settings: "設定"
+      config: "組態"
+      applyToAll: "套用至全部"
+      noMods: "沒有可選取的模組。"
+      local: "本機"
+      external: "外部"
+      alreadyInstalled: "已安裝。匯入時會取代目前的設定和組態。勾選的部分會套用備份中的值，未勾選的部分則會還原為模組的預設值。"
       export:
-        title: ~
-        description: ~
-        exportButton: ~
-        doneButton: ~
-        doneTitle: ~
-        doneSubtitle: ~
-        warningsTitle: ~
-        offlineTitle: ~
-        offlineDescription: ~
+        title: "匯出使用者資料"
+        description: "選擇要匯出的項目。各模組的「設定」是指可調整的選項。「組態」則包含模組的啟用狀態及進階選項，例如自訂的處理程序包含清單、排除清單和偵錯記錄。"
+        exportButton: "匯出"
+        doneButton: "完成"
+        doneTitle: "匯出完成"
+        doneSubtitle: "Windhawk 使用者資料已儲存到所選檔案。"
+        warningsTitle: "已略過部分資料"
+        offlineTitle: "內嵌原始碼以便離線還原"
+        offlineDescription: "將各模組的原始碼嵌入備份檔以便離線還原。這會使檔案變大。本機模組的原始碼一律會嵌入備份檔。"
       importSource:
-        description: ~
-        fileOption: ~
-        textOption: ~
-        textPlaceholder: ~
-        browseButton: ~
-        continueButton: ~
+        description: "選擇要匯入的備份。"
+        fileOption: "從備份檔匯入"
+        textOption: "從文字匯入"
+        textPlaceholder: "在此貼上備份檔的內容"
+        browseButton: "瀏覽…"
+        continueButton: "繼續"
       import:
-        title: ~
-        trustTitle: ~
-        trustDescription: ~
-        importButton: ~
-        overwriteWarning_other: ~
-        installedUnknownWarning: ~
-        noPrecompiledTitle: ~
-        noPrecompiledDescription: ~
+        title: "匯入使用者資料"
+        trustTitle: "請謹慎操作"
+        trustDescription: "匯入時，選取的模組都會在您的電腦上安裝並執行，效果與手動安裝相同。惡意模組可能會損害您的電腦或侵犯您的隱私權，請只匯入您信任的檔案。"
+        importButton: "匯入"
+        overwriteWarning_other: "所選模組中有 {{count}} 個已安裝，匯入時會覆寫這些模組。"
+        installedUnknownWarning: "無法確認哪些模組已安裝，部分模組可能會在沒有警告的情況下被覆寫。"
+        noPrecompiledTitle: "在本機編譯模組"
+        noPrecompiledDescription: "所有模組都在本機編譯，不下載預先編譯好的版本。"
         network:
-          none: ~
-          source: ~
-          precompiled: ~
-          sourceAndPrecompiled: ~
-        runningStatus: ~
-        compilingFor: ~
+          none: "匯入時無須連網"
+          source: "匯入時需要連網下載模組原始碼"
+          precompiled: "匯入時需要連網下載預先編譯的模組二進位檔"
+          sourceAndPrecompiled: "匯入時需要連網下載模組原始碼和預先編譯的模組二進位檔"
+        runningStatus: "正在匯入第 {{current}} 個模組，共 {{total}} 個"
+        compilingFor: "正在為 {{target}} 編譯 {{mod}}…"
         modStatus:
-          installed: ~
-          skipped: ~
-          aborted: ~
-          failed: ~
+          installed: "已安裝"
+          skipped: "已略過"
+          aborted: "已取消"
+          failed: "失敗"
         appSettingsStatus:
-          pending: ~
-          applying: ~
-          applied: ~
-          aborted: ~
-        doneTitle: ~
-        doneWithFailuresTitle: ~
-        doneSubtitle: ~
-        abortedTitle: ~
-        abortedSubtitle: ~
-        failedTitle: ~
-        failedSubtitle: ~
+          pending: "等候中"
+          applying: "正在套用…"
+          applied: "已套用"
+          aborted: "未套用"
+        doneTitle: "匯入完成"
+        doneWithFailuresTitle: "匯入已結束，但發生問題"
+        doneSubtitle: "已安裝 {{installed}} 個，略過 {{skipped}} 個，失敗 {{failed}} 個。"
+        abortedTitle: "匯入已取消"
+        abortedSubtitle: "取消匯入時已處理 {{done}} 個模組，共 {{total}} 個。其餘模組未匯入。取消前所做的變更仍然有效。"
+        failedTitle: "匯入失敗"
+        failedSubtitle: "無法完成匯入。請檢視錯誤詳細資訊。"
   about:
     title: "Windhawk v{{version}}"
     beta: "測試版"
-    subtitle: "Windows 程式的客製化市場"
-    credit: "作者：<0>{{author}}</0>"
+    subtitle: "Windows 與應用程式的客製化市集"
+    credit: "由 <0>{{author}}</0> 開發"
     update:
-      title: "有新版本可用"
-      subtitle: "考慮更新 Windhawk 以獲得最新功能和錯誤修正"
-      changelogButton: "更新日誌"
+      title: "有可用更新"
+      subtitle: "建議更新 Windhawk，以取得最新功能和錯誤修正"
+      changelogButton: "更新記錄"
       modal:
         title: "正在更新 Windhawk"
-        downloading: "正在下載更新..."
-        installing: "正在安裝更新..."
+        downloading: "正在下載更新…"
+        installing: "正在安裝更新…"
         installingNote: "安裝完成後，Windhawk 將自動重新啟動。"
         failed: "更新失敗"
     changelog:
-      title: "Windhawk 新版變化"
+      title: "Windhawk 更新內容"
     links:
       title: "連結"
       homepage: "首頁"
-      documentation: "文件"
+      documentation: "說明文件"
     builtWith:
-      title: "開發工具"
-      tauri: ~
-      vscodium: "由社群驅動的 Microsoft VSCode 編輯器版本"
+      title: "使用的專案"
+      tauri: "用於建置輕巧、快速應用程式的框架，前端採用 Web 技術"
+      vscodium: "由社群維護的 Microsoft VS Code 編輯器發行版"
       llvmMingw: "基於 LLVM/Clang/LLD 的 mingw-w64 工具鏈"
-      minHook: "Windows 的極簡 API 攔截庫"
-      others: "其他工具、庫和一些程式碼"
+      minHook: "精簡的 Windows API 攔截程式庫"
+      others: "其他工具和程式庫，外加一點程式碼"
   installModal:
     title: "安裝 {{mod}}"
-    warningTitle: "小心操作"
-    warningDescription: "惡意的模組可能會損壞您的電腦或侵犯您的隱私。僅安裝您信任的作者的模組。"
-    externalWarningTitle: ~
-    externalWarningDescription: ~
-    externalViewSubmission: ~
+    warningTitle: "請謹慎操作"
+    warningDescription: "惡意模組可能會損害您的電腦或侵犯您的隱私權。請只安裝您信任的作者所撰寫的模組。"
+    externalWarningTitle: "此模組尚未經過審核"
+    externalWarningDescription: "這個外部模組已提交至 Windhawk，正在等待審核。安裝此模組的風險由您自行承擔。"
+    externalViewSubmission: "<0>在 GitHub 上檢視提交內容</0>。"
     verified: "已驗證"
-    verifiedTooltip: "我們已驗證此帳戶屬於模組作者，但請注意 <0>已驗證</0> 不等於 <0>信任</0>。請確保您信任模組作者，或在安裝前仔細檢查原始碼。"
+    verifiedTooltip: "我們已確認這個帳號屬於模組作者，但<0>已驗證</0>不代表<0>值得信任</0>。安裝前，請確認您信任模組作者，或仔細檢查原始碼。"
     acceptButton: "接受風險並安裝"
-    externalAcceptButton: ~
+    externalAcceptButton: "自行承擔風險並安裝"
   createNewModButton:
     title: "建立新模組"
   devTools:
     install:
-      description: ~
-      installButton: ~
+      description: "尚未安裝開發工具。安裝後即可建立、編輯模組或建立模組副本。"
+      installButton: "安裝開發工具"
       modal:
-        title: ~
-        downloading: ~
-        installing: ~
-        installingNote: ~
-        failed: ~
+        title: "需要開發工具"
+        downloading: "正在下載開發工具…"
+        installing: "正在安裝開發工具…"
+        installingNote: "安裝完成後，Windhawk 將自動重新啟動。"
+        failed: "安裝失敗"
   devModeAction:
-    message: "建立和修改模組需要一些 Windows C/C++ 開發的知識。如果您不確定是什麼意思，這些選項可能不適合您。"
+    message: "建立和修改模組需要具備一定的 Windows 平台 C/C++ 開發知識。如果您不清楚這是什麼意思，這些選項可能不適合您。"
     hideOptionsCheckbox: "隱藏所有開發相關選項"
     hideOptionsButton: "隱藏選項"
-    beginCodingButton: "開始編碼"
+    beginCodingButton: "開始撰寫程式碼"
   safeMode:
-    alert: "Windhawk 正在安全模式下運行，所有程式碼注入功能已關閉。"
+    alert: "Windhawk 正在安全模式下執行，所有程式碼注入功能均已停用。"
     offButton: "關閉安全模式"
-    offConfirm: "Windhawk 將重新啟動以應用設定。"
+    offConfirm: "Windhawk 將重新啟動以套用設定。"
     offConfirmOk: "重新啟動 Windhawk"
   modPreview:
     notCompiled: "模組需要編譯才能預覽"
@@ -714,45 +715,45 @@ app:
     stopCompilation: "停止編譯"
     preview: "預覽模組"
     showLogOutput: "顯示記錄輸出"
-    remove: ~
-    exit: "退出編輯模式"
-    exitConfirmation: "自上次成功編譯以來的更改將丟失"
-    exitButtonOk: "退出"
-    exitButtonCancel: "保留"
+    remove: "移除模組"
+    exit: "離開編輯模式"
+    exitConfirmation: "上次成功編譯後所做的變更將會遺失"
+    exitButtonOk: "離開"
+    exitButtonCancel: "不離開"
   website:
     appHeader:
       mods: "模組"
       links: "連結"
-      language: ~
-      toggleTheme: ~
-      contributeTranslation: "貢獻新的翻譯"
+      language: "語言"
+      toggleTheme: "切換淺色與深色佈景主題"
+      contributeTranslation: "參與翻譯"
     home:
-      tagline: "Windows 程式的客製化市場"
-      getInvolved: "參與項目"
+      tagline: "Windows 與應用程式的客製化市集"
+      getInvolved: "參與社群"
       joinDiscord: "加入 Windhawk 的 Discord 社群"
-      discussWindhawk: "在 GitHub 儲存庫的 Discussions 版面上討論 Windhawk"
-      discussMods: "在 GitHub 儲存庫的 Discussions 版面上討論 Windhawk 模組"
+      discussWindhawk: "在 GitHub Discussions 討論 Windhawk"
+      discussMods: "在 GitHub Discussions 討論 Windhawk 模組"
       browseLinks: "瀏覽其他實用連結"
-      highlights: "亮點"
-      robust: "穩健"
-      robustDescription: "穩定性與效能是 Windhawk 的首要考量。其設計初衷是在背景持續運作，同時不對系統產生任何明顯的效能影響。"
-      simple: "簡易"
-      simpleDescription: "使用 Windhawk 無需具備專業的電腦知識，它適合所有人。只需點擊幾下即可安裝功能強大的模組，並透過簡潔明瞭的選項進行自訂。"
-      transparent: "透明"
-      transparentDescription: "Windhawk 提供的模組絕非「黑箱」。每個模組都提供原始碼，使用者可以檢視程式碼，確保模組的功能與其描述完全一致。"
+      highlights: "特色"
+      robust: "穩定可靠"
+      robustDescription: "Windhawk 將穩定性和效能放在首位。設計上可在背景持續執行，不會對系統造成明顯影響。"
+      simple: "簡單易用"
+      simpleDescription: "使用 Windhawk 無須精通電腦。功能強大的模組也只需按幾下就能安裝，還能透過簡單易懂的選項自行調整。"
+      transparent: "公開透明"
+      transparentDescription: "Windhawk 提供的模組並非黑箱。每個模組都以原始碼形式發布，可檢查程式碼，確認模組的實際行為是否與說明相符。"
     modDetails:
       getWindhawk: "取得 Windhawk 以安裝此模組"
-      openInWindhawk: ~
-      notInstalled: ~
+      openInWindhawk: "在 Windhawk 中開啟"
+      notInstalled: "似乎尚未安裝 Windhawk。請先<0>取得 Windhawk</0>，再安裝此模組。"
     links:
-      news: "新聞"
-      windhawkNews: "Windhawk 新聞 - Ramen Software"
-      windhawkChangelog: "Windhawk 更新日誌"
+      news: "最新消息"
+      windhawkNews: "Windhawk 最新消息 - Ramen Software"
+      windhawkChangelog: "Windhawk 更新記錄"
       community: "社群"
       discord: "Discord"
       windhawkDiscussions: "Windhawk - GitHub Discussions"
       modsDiscussions: "Windhawk 模組 - GitHub Discussions"
-      documentation: "文件"
+      documentation: "說明文件"
       creatingNewMod: "建立新模組"
       otherTopics: "其他主題"
       feedback: "意見回饋"
@@ -760,7 +761,7 @@ app:
       contactRamenSoftware: "聯絡 Ramen Software"
     download:
       title: "更新 Windhawk"
-      newVersionAvailable: "有新的 Windhawk 版本可供使用"
+      newVersionAvailable: "Windhawk 有新版本"
       whatsNew: "更新內容"
     footer:
       copyright: "版權所有"
